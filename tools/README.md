@@ -183,6 +183,16 @@ teh marbuta to heh; bare hamza dropped; Persian/Urdu yeh and yeh barree to yeh; 
 kaf; heh goal, heh with yeh above and heh with hamza above to heh. A new shape is a
 one-line addition to `asrblock.norm`, not a workaround in the DP.
 
+## Reading the token cache, and never re-reading a part
+
+A token cache is JSON with top-level `_grid` and `_blocks`: `len()` on the parsed file reads 2,
+and the block count is `len(_blocks)`. An empty cache and a stamped-but-empty cache look alike
+otherwise, and two of us have been one step from re-transcribing a whole part over that.
+
+A read pass writes to a named JSON file and resumes from it. Never restart one from scratch
+because a run died: wB lost part 7's read to a 2 GB box and resumed it from
+`/downloads/work/read_p7c.json` instead of paying for 81 files again.
+
 ## Worker branches
 
 Every worker branch must commit its span table (`spans_NNN.json`) alongside the audio,
@@ -218,5 +228,200 @@ branch and its artefacts, never against the cutter's message.
    `read` block, and a file whose transcript stops more than 1.5 s before its last speech
    end counts as unread until it is re-read in overlapping chunks (`readcheck.py`).
 
+8. Every flagged file is classified in the span table's `read` block under one of three
+   names, and the count of each is stated: **recogniser**, meaning the boundary is right
+   and the transcript mangled the edge word; **truncated read**, meaning the ayah's words
+   are present in the file and the transcript simply stopped early, so the file was
+   re-read in chunks; **source gap**, meaning the ayah's closing words are absent from
+   the file AND absent from the master's audio at that point. A source gap is not a
+   cleared flag: it is a hole in the broadcast master, it is named in the merge message
+   with the file and the missing words, and the count of source gaps across the whole
+   build is carried in every merge report.
+
+The closing line is dropped at every part end and retained in the final file of the mushaf,
+deliberately. 114006 ends on صدق الله العظيم and records it as a documented override with the
+block times and the reason; a last file that stops dead on والناس is not how the recording
+ends, and every other file in the build still excludes the line.
+
+The classification lives in an `adjudicated` map keyed by file. `flagged_note` stays legal
+for a block-wide remark that applies to the whole read, and a flag with no `adjudicated`
+entry is an open flag - prose in a note does not close it. A per-file map can be counted
+across the build; free text cannot, and the build-wide count per category is the number that
+says whether the reads are working or only being performed.
+
+## A pause comes from the envelope
+
+A pause named in a span table must come from the envelope, not from the transcript. On
+002060|002061 whisper's word times put the pause at 1393.16-1395.02 and a 10 ms RMS envelope
+of the master puts true silence at 1393.98-1395.93, mean -75.6 dB. Whisper is about 0.9 s
+early at both ends, because the window it calls silence still holds the previous word's decay
+at -35 dB. The cut moved to 1394.96, the real midpoint. A span row that cites a pause which
+is not silent is wrong even when the cut it justifies is safe, and every boundary reasoned
+from word times alone carries that risk.
+
+## Where a boundary must land
+
+Interior joins and the end of a part's last file are two different assertions, and asserting
+the midpoint on both flags every part.
+
+- Every interior join is the midpoint of a measured quiet run in the master's envelope.
+- The last file of a part ends inside a measured pause after its last word and before the
+  closing line. That is a range, not a point. Part 38's last file ends at 1784.725 inside the
+  run 1784.29-1786.07 whose midpoint is 1785.18, and 022025 ends at 1710.18 against a run
+  midpoint of 1710.714, because the closing line follows the last word and the region end is
+  not the file end.
+
+Measured on 106 (part 68): the joins at 1361.935, 1366.04, 1373.99, 1379.585 and 1390.26
+each sit inside a silence detected at -40 dB lasting 0.12 s or more, and within 0.08 s of
+that silence's midpoint, the largest being 0.075 s at 1373.99.
+
+## A repeat by the reciter
+
+107:4 is repeated in the broadcast. The repeat attaches to the earlier file's tail, not the
+next file's head: a file carrying its own ayah twice is redundant and honest, while a file
+whose head carries another ayah's words teaches the wrong opening. When a measured pause
+separates the repeat from the continuation, the join moves to that pause's midpoint and the
+earlier file takes the repeat as a documented override. When there is none, the cut stays as
+it is and the repeat is named in the span table. No boundary is invented in continuous
+speech.
+
+## The source-gap category, after its first three claims
+
+Three claims went into the category in one night and one survived.
+
+- 7:92 survives, on two independent reads: a letter search across all 146 blocks of part 18's
+  cache, best match anywhere 0.444 on an unrelated block, and the master at 318-345 s read
+  three ways, whole and in halves with overlap. All three hear the repeat of the same ayah
+  where the missing words should be, with the gap between 330 and 342 s filled by it.
+- 007160 does not survive. It is a cut defect: part 19 at 190-258 s in three chunkings hears
+  one ayah to 251.00 and the next from 252.36, and 007160 stops at 251.725 in the pause
+  between them, so 007161 opens on the tail of 7:160.
+- 003076 does not survive either: بلى is in the recording and in the file, the recogniser
+  writes a final ى as ا, and the old read that showed otherwise was the previous cut's
+  boundary.
+
+So the rule is two reads with different chunking before the words are written down, and the
+category is the exception, not a normal outcome: two of its first three claims were something
+else wearing its name.
+
+## Next build: one global alignment per part
+
+Every defect in this pipeline has the same shape: a local decision made without knowing what
+the rest of the surah needs. The edge term bought a seam with 48 s of the next ayah because
+1000 outscored a segment's own letters. The repeat in 002:61 anchored the DP because a
+repeated phrase is a second dense local match. A segment ended on its neighbour's tail
+because nothing in the objective knew the next ayah needed those words. Coverage stayed
+blind to a missing short block because that block was a minority of a long ayah's letters.
+Write that sentence down and keep it: the argument against the next proposed edge weight is
+that it is another local score, not that it is badly tuned.
+
+The formulation that has none of these is one global monotone alignment per part:
+
+- Build the reference as the part's ayat in their own order, concatenated, with a marker at
+  every ayah boundary, and a repeat appearing as many times as the text contains it.
+- Build the hypothesis as the block transcripts in order, with a marker at every block
+  boundary.
+- Align them once, word level with letter-level scoring inside words.
+- Read the ayah boundaries off the alignment and snap each to the nearest block boundary.
+
+A repeat cannot be used twice because the alignment is monotone and must consume the whole
+reference, so 002:61's repeated phrase stops being an attractor and becomes what it is - a
+phrase the reference also contains twice. A borrowed tail is not a local choice; the
+alignment has already assigned that stretch of hypothesis to the next ayah. There are no edge
+windows, no EDGE_BIG, no coverage floor, no K words: the only tunable is the substitution
+cost and it is the same everywhere. Coverage and the ayah count become assertions about the
+alignment rather than constraints imposed on it.
+
+The one caveat, and it is small: an alignment boundary lands at a word, and a word is not a
+cut. The cut still has to be the midpoint of a measured quiet run, so the snap chooses which
+block boundary to prefer and the envelope still validates it. Nothing in the alignment
+replaces the quiet-run rule.
+
+The failures cluster at the head of a file. 002060/002061, 039006/039007 and 007160/007161
+each carried a neighbour's words at a head, and all three were found by reading the file,
+none by an objective. That is the strongest argument for this build: a head is exactly where
+a per-segment edge window looks and exactly what a monotone global alignment cannot get
+wrong.
+
+## A coarse grid, and when it is accepted
+
+0.45 s is the default, not the only admissible grid. A part cut on 0.8 s is accepted when
+the cutter reports the shortest measured quiet run at any interior join, and that number
+is at least the grid step: re-decode four seconds around every boundary, rebuild the 10 ms
+envelope at -45 dB, and take the width of the quiet run containing the boundary. 010 passed
+this way, shortest run 0.840 s at the 010068|010069 seam against a 0.8 grid.
+
+Boundary-identity is the weaker evidence - a 0.45 cut that reproduces a 0.8 cut proves only
+that the two grids agreed on that part - so it is accepted only when the per-seam numbers
+are not available. A coarse-grid branch that offers neither is re-cut at 0.45.
+
+## Two gate notes that keep getting re-derived
+
+The ayah-count check is part-aware. Expect only the ayat whose part is merged: part 65 ends
+at 73:19 and part 66, which starts at 73:20, is not merged, so 073 reads one file short on
+main and is correct. Reading 1662.33-1676.09 of part 65 gives ayah 19 alone. Do not spend an
+hour on it.
+
+The sample-delta limit is 48 and the highest passed so far is 42 (029, part 45). Anything
+within 6 samples of the limit gets the encoder looked at rather than waived - a delta that
+large is the encoder rounding, not the cut. The limit is absolute samples, not a fraction of
+the file, so the shortest file in a surah deserves the closer look: 110's worst delta of 38
+is on its basmala file, a few seconds long, where the same 38 on a ninety-second ayah would
+be a different thing.
+
 A branch that arrives without a read count and a grid waits, whatever else is right
 about it.
+
+## A documented override
+
+Overriding the DP's choice is legitimate only when the entry names what the DP did and why
+the measurement beats it. The reference example is 039's `dp_overrides` entry: the seams 6|7
+and 7|8, the old cuts 342.245 and 386.03, the new cuts 346.840 and 392.995, the blocks that
+moved and the quiet runs that carry them, and the reason stated. The old cuts were not
+merely imprecise, they were the midpoints of the wrong quiet runs - 341.51-343.00 and
+384.87-387.21 against real seams at 345.99-347.69 and 392.21-393.78 - so a whole block sat
+on the wrong side of each one. Only the three affected files were re-cut, 039006 to 039008,
+with sample deltas 0, 0 and +1 in both editions, not the part.
+
+## The strict edge read
+
+`tools/strict_edge.py` reports four numbers per file and no verdict: `extra_head`,
+`extra_tail`, `missing_head`, `missing_tail`, with the joined-letter ratio kept as a
+diagnostic and `tail_gap` from `readcheck.last_speech`. `tools/edgecheck.py` runs it over a
+surah directory. The four numbers go into the span table as numbers; `flags()` says what it
+would flag and the reader decides.
+
+Calibration, which is why the numbers stay numbers:
+
+- On 091, a surah on main we consider clean, 15 of 16 files are zero on all four counts and
+  one flags: 091010, extra_tail 4, missing_tail 4, ratio 0.769, on a short ayah whose last
+  letters the recogniser writes as a sound-alike. Expect about one tail flag per sixteen
+  files, and expect it on a short ayah.
+- 051009, a real boundary fault on a merged surah, flags extra_head 6, missing_head 4,
+  ratio 0.815.
+- The side of the count is not its meaning. 038011 is a head-side flag on a file we believe
+  correct: a garbled first word. A garbled edge word fires the same count as a borrowed
+  neighbour, so the discriminating question is whether the file's first words are the ayah's
+  own first words, and only a read answers it.
+
+Controls, run on synthetic faults built from 091's own files, to prove the instrument can
+fail before it is trusted to say a file is fine:
+
+- 2.0 s of the previous ayah's middle prepended to 091012: extra_head 6, flagged.
+- 2.0 s of the next ayah's opening appended to 091003: extra_tail 9, flagged.
+- First 2.5 s dropped from 091015: all four counts 99, no matching block of two letters
+  survives, flagged.
+- First 1.2 s dropped from 091013: missing_head 3, not flagged.
+
+The last control is the gate's limit and it belongs in the gate rather than in a footnote.
+Below about 1.2 s of head loss the count lands on the tolerance of 3 and the gate cannot see
+it. That is a word or two of audio, and it is a read question, not a counting one. It also
+says what the gate is for: catching a boundary that is a phrase out, not a boundary that is a
+syllable out. Those are different failures and only the first one ships silently.
+
+A count above 3 that is not explained by a recogniser mangle on the edge word is worth a
+direct read of that file. The instrument describes; the reader decides.
+
+A read that compares only the first and last two tokens and has no last-speech-end check
+does not show a repeat after the ayah's end that the ASR skipped. Say so in the span note
+rather than leaving the limit implicit.
