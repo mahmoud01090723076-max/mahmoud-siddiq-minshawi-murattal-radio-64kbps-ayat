@@ -1313,6 +1313,7 @@
      "note": "058008.mp3 at 64k: whole-file count 42 against 38 expected, +4; the recogniser repeats \"ويتناجون بالاثم والعدوان\" twice. Last speech 65.68 s of 66.52 s. | count explained from the master: master 11483228 reads the run \"ويتناجون بالاثم والعدوان\" twice, 535.20-540.70 and 543.80-548.46, with 3.1 s of silence between; the delivered file carries both runs, so the 5-token surplus over 38 is a repeat the reciter made and the cut carried faithfully. The head \"هل لم\" for \"الم\" is the same opening-word split seen on 050015, not a second fault, and the read reaches the end of its audio (last word end 65.76, last speech 65.68), so nothing ran past the ayah.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list) + whole-file pass; no row here reaches the cap. 058009 at 64k also has a windowed re-read",
      "transcript": "whole-file",
+<<<<<<< HEAD
      "first_heard": "هل",
      "last_heard": "المصير",
      "first_expected": "الم",
@@ -1330,6 +1331,9 @@
      },
      "head_class": "opening_word_split",
      "count_note": "count explained from the master: master 11483228 reads the run \"ويتناجون بالاثم والعدوان\" twice, 535.20-540.70 and 543.80-548.46, with 3.1 s of silence between; the delivered file carries both runs, so the 5-token surplus over 38 is a repeat the reciter made and the cut carried faithfully. The head \"هل لم\" for \"الم\" is the same opening-word split seen on 050015, not a second fault, and the read reaches the end of its audio (last word end 65.76, last speech 65.68), so nothing ran past the ayah."
+=======
+     "count_basis": "the master repeats the phrase and the file carries both runs at the same offsets; the 5-token surplus is the repeat. This is a fact about the recording, not about the cut."
+>>>>>>> origin/wK-repeat
     }
    },
    "read_counts": {
@@ -3170,6 +3174,10 @@
    "_source": "128k repo"
   }
  },
+<<<<<<< HEAD
  "edge_note": "Every row in this table now carries first_heard, last_heard, first_expected, last_expected, first_ok, last_ok and edge_class. edge_class pass means both edges match the ayah after asrblock.norm; a fail is labelled by kind, because a read that stopped early is a read fault and a file that opens or closes on the wrong word is a cut fault. Rows that already carried both edges were not re-read.",
  "recogniser_class_note": "opening_word_split: the model splits the ayah opening word into two tokens (يا + ايها, الم as هل + لم). One recogniser habit, not a defect in the audio. Instances in this table: 058008 [64], 058009, 058011, 058012."
+=======
+ "master_repeat_note": "058008 at 64k carries a 5-token surplus over its 38-token ayah, and the surplus is a repeat the reciter made, not a reader fault and not an over-count of the cut: master 11483228 reads \"ويتناجون بالاثم والعدوان\" twice, 535.20-540.70 and 543.80-548.46, with 3.1 s of silence between the two runs, and the delivered file carries both runs at the same offsets. A screen that flags this row as an over-count must carry that sentence with it, or someone will re-cut a file that is correct. 053026 in spans_053 is the same shape: a phrase the master holds twice, faithfully cut, read as a surplus."
+>>>>>>> origin/wK-repeat
 }
