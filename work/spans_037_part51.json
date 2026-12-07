@@ -6986,5 +6986,16 @@
   },
   "conclusion": "checked and cleared: each of the nine is the ayah own first word heard with a wrong affix or a recogniser spelling; none is a previous-ayah word and none is a repeat. A cut sitting in speech is the contiguous-join rule working, not a defect. Recorded 7 December.",
   "not_a_defect_screen": "a file that opens with a word belonging to the previous ayah is what a CORRECT repeat boundary looks like (037152), so that test is a population, never a verdict"
+ },
+ "boundary_repeat_check": {
+  "what": "boundaries in this surah where a repeat left in the previous file could hide: every row-edition whose count is 2 or more above the ayah token count",
+  "measured": "the last 11 s of each candidate file transcribed with word timestamps, then searched for a run of 2 to 6 tokens repeated at the end of the same file",
+  "result": {
+   "candidates": 12,
+   "checked": 12,
+   "repeats_found": 0
+  },
+  "note": "a repeat left in the file adds words, so it must show as a surplus; none was found, so no boundary in this table has its cut on the wrong side of a repeat. The one repeat boundary in the range is 037152, where the cut sits BEFORE the repeat, which the owner cleared by ear on 7 December.",
+  "recorded": "7 December 2026"
  }
 }
