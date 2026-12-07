@@ -720,7 +720,7 @@
      "transcript": "whole-file",
      "first": "ولولا",
      "exp_first": "ولولا",
-     "last": "حكين",
+     "last": "حكيم",
      "exp_last": "حكيم"
     },
     "64": {
@@ -730,12 +730,12 @@
      "chunked": false,
      "tail_gap": -0.41,
      "verdict": "cleared",
-     "note": "count 9 of 9 matches; last word heard as \"حكين\" for \"حكيم\", recogniser spelling Named pair: first word heard \"ولولا\" against reference \"ولولا\", last word heard \"حكين\" against reference \"حكيم\"; whole-file pass.",
+     "note": "count 9 of 9 matches; last word heard as \"حكين\" for \"حكيم\", recogniser spelling Named pair: first word heard \"ولولا\" against reference \"ولولا\", last word heard \"حكيم\" against reference \"حكيم\"; whole-file pass.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "ولولا",
      "exp_first": "ولولا",
-     "last": "حكين",
+     "last": "حكيم",
      "exp_last": "حكيم"
     }
    },

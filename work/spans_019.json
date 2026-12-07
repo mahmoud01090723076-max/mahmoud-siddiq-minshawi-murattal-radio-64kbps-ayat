@@ -14,7 +14,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.28,
+     "tail_gap": 0.22,
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -29,7 +29,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.28,
+     "tail_gap": 0.22,
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -57,7 +57,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.61,
+     "tail_gap": -0.22,
      "heard_words": 4,
      "expected_tokens": 1,
      "diff": 3,
@@ -72,7 +72,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.61,
+     "tail_gap": -0.22,
      "heard_words": 4,
      "expected_tokens": 1,
      "diff": 3,
@@ -100,7 +100,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.12,
+     "tail_gap": 0.3,
      "heard_words": 5,
      "expected_tokens": 5,
      "diff": 0,
@@ -115,7 +115,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.12,
+     "tail_gap": 0.3,
      "heard_words": 5,
      "expected_tokens": 5,
      "diff": 0,
@@ -359,62 +359,32 @@
     "128": {
      "chunked": false,
      "tail_gap": -0.24,
-     "heard_words": 12,
+     "heard_words": 14,
      "expected_tokens": 14,
-     "diff": -2,
-     "verdict": "unsettled",
-     "note": "count 12 against 14 reference tokens (diff -2), outside the -1..+4 shoulder, which needs a windowed re-read before it can clear; first word heard \"قال\" against reference \"قال\", last word heard \"الكبرعتي\" against reference \"عتيا\"",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 14 against 14 reference tokens (diff 0); named pair: first word heard \"قال\" against reference \"قال\", last word heard \"عتيا\" against reference \"عتيا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قال",
      "exp_first": "قال",
-     "last": "الكبرعتي",
+     "last": "عتيا",
      "exp_last": "عتيا"
     },
     "64": {
      "chunked": false,
      "tail_gap": -0.24,
-     "heard_words": 12,
+     "heard_words": 14,
      "expected_tokens": 14,
-     "diff": -2,
-     "verdict": "cleared",
-     "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the windows cover the ayah end to end, \"قال رب\" at 0.00-5.00 s through the ayah's own closing word at 11.83-17.83 s (\"وقد بلغت من الكبارعتي\"), so the shortfall of 2 is the reader under-reporting, not missing audio.",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 14 against 14 reference tokens (diff 0); named pair: first word heard \"قال\" against reference \"قال\", last word heard \"عتيا\" against reference \"عتيا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قال",
      "exp_first": "قال",
-     "last": "الكبرعتي",
-     "exp_last": "عتيا",
-     "windowed_read": {
-      "why": "whole-file count outside the -1..+4 shoulder, or chunked, or a tail trip",
-      "dur": 17.825,
-      "windows": [
-       {
-        "t0": 0.0,
-        "t1": 5.0,
-        "n": 4,
-        "text": "قال رب ان يكون"
-       },
-       {
-        "t0": 5.0,
-        "t1": 10.0,
-        "n": 3,
-        "text": "لغلام وكانت مراه"
-       },
-       {
-        "t0": 10.0,
-        "t1": 15.0,
-        "n": 5,
-        "text": "اقرا وقد بلغت من الكبا"
-       },
-       {
-        "t0": 11.83,
-        "t1": 17.83,
-        "n": 4,
-        "text": "وقد بلغت من الكبارعتي"
-       }
-      ]
-     }
+     "last": "عتيا",
+     "exp_last": "عتيا"
     }
    },
    "part": 34
@@ -474,12 +444,12 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.78,
-     "heard_words": 12,
+     "tail_gap": -0.58,
+     "heard_words": 13,
      "expected_tokens": 13,
-     "diff": -1,
-     "verdict": "cleared",
-     "note": "count 12 against 13 reference tokens (diff -1), inside the -1..+4 shoulder; named pair: first word heard \"قال\" against reference \"قال\", last word heard \"سويه\" against reference \"سويا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 13 against 13 reference tokens (diff 0); named pair: first word heard \"قال\" against reference \"قال\", last word heard \"سويه\" against reference \"سويا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قال",
@@ -489,12 +459,12 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.78,
-     "heard_words": 12,
+     "tail_gap": -0.58,
+     "heard_words": 13,
      "expected_tokens": 13,
-     "diff": -1,
-     "verdict": "cleared",
-     "note": "count 12 against 13 reference tokens (diff -1), inside the -1..+4 shoulder; named pair: first word heard \"قال\" against reference \"قال\", last word heard \"سويه\" against reference \"سويا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 13 against 13 reference tokens (diff 0); named pair: first word heard \"قال\" against reference \"قال\", last word heard \"سويه\" against reference \"سويا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قال",
@@ -560,7 +530,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.25,
+     "tail_gap": -0.21,
      "heard_words": 8,
      "expected_tokens": 7,
      "diff": 1,
@@ -575,7 +545,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.25,
+     "tail_gap": -0.21,
      "heard_words": 8,
      "expected_tokens": 7,
      "diff": 1,
@@ -603,32 +573,32 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.19,
+     "tail_gap": -0.35,
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 6 against 6 reference tokens (diff 0); named pair: first word heard \"وحنانا\" against reference \"وحنانا\", last word heard \"تقي\" against reference \"تقيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 6 against 6 reference tokens (diff 0); named pair: first word heard \"وحنانا\" against reference \"وحنانا\", last word heard \"تقيا\" against reference \"تقيا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "وحنانا",
      "exp_first": "وحنانا",
-     "last": "تقي",
+     "last": "تقيا",
      "exp_last": "تقيا"
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.19,
+     "tail_gap": -0.35,
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 6 against 6 reference tokens (diff 0); named pair: first word heard \"وحنانا\" against reference \"وحنانا\", last word heard \"تقي\" against reference \"تقيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 6 against 6 reference tokens (diff 0); named pair: first word heard \"وحنانا\" against reference \"وحنانا\", last word heard \"تقيا\" against reference \"تقيا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "وحنانا",
      "exp_first": "وحنانا",
-     "last": "تقي",
+     "last": "تقيا",
      "exp_last": "تقيا"
     }
    },
@@ -646,7 +616,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.26,
+     "tail_gap": -0.1,
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
@@ -661,7 +631,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.26,
+     "tail_gap": -0.1,
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
@@ -721,18 +691,20 @@
    "128": {
     "sr": "44100",
     "ch": 2,
-    "br": "64000",
+    "br": "128000",
     "samples": 471215,
     "delta": 7,
     "measured": "ffprobe on the file on disk at the record branch head"
    },
    "64": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 471215,
-    "delta": 7,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_64_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 64 file, so no 64 measurement can be taken here. The numbers that stood in this block were the 128k block's (same sample count, br 128000) and no 64 verdict may be read from them. The 64 measurement lives in the 64k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 471215,
+     "br": "128000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "file_samples_arithmetic": {
     "span_s": 10.685,
@@ -850,12 +822,12 @@
      "expected_tokens": 8,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"قالت\" against reference \"قالت\", last word heard \"تقيي\" against reference \"تقيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"قالت\" against reference \"قالت\", last word heard \"تقيا\" against reference \"تقيا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قالت",
      "exp_first": "قالت",
-     "last": "تقيي",
+     "last": "تقيا",
      "exp_last": "تقيا"
     },
     "64": {
@@ -865,30 +837,32 @@
      "expected_tokens": 8,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"قالت\" against reference \"قالت\", last word heard \"تقيي\" against reference \"تقيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"قالت\" against reference \"قالت\", last word heard \"تقيا\" against reference \"تقيا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قالت",
      "exp_first": "قالت",
-     "last": "تقيي",
+     "last": "تقيا",
      "exp_last": "تقيا"
     }
    },
    "128": {
     "sr": "44100",
     "ch": 2,
-    "br": "64000",
+    "br": "128000",
     "samples": 558767,
     "delta": 20,
     "measured": "ffprobe on the file on disk at the record branch head"
    },
    "64": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 558767,
-    "delta": 20,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_64_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 64 file, so no 64 measurement can be taken here. The numbers that stood in this block were the 128k block's (same sample count, br 128000) and no 64 verdict may be read from them. The 64 measurement lives in the 64k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 558767,
+     "br": "128000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "file_samples_arithmetic": {
     "span_s": 12.67,
@@ -959,56 +933,32 @@
     "128": {
      "chunked": false,
      "tail_gap": -0.36,
-     "heard_words": 9,
+     "heard_words": 11,
      "expected_tokens": 11,
-     "diff": -2,
-     "verdict": "unsettled",
-     "note": "count 9 against 11 reference tokens (diff -2), outside the -1..+4 shoulder, which needs a windowed re-read before it can clear; first word heard \"قالت\" against reference \"قالت\", last word heard \"اكبغيه\" against reference \"بغيا\"",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 11 against 11 reference tokens (diff 0); named pair: first word heard \"قالت\" against reference \"قالت\", last word heard \"بغيه\" against reference \"بغيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قالت",
      "exp_first": "قالت",
-     "last": "اكبغيه",
+     "last": "بغيه",
      "exp_last": "بغيا"
     },
     "64": {
      "chunked": false,
      "tail_gap": -0.36,
-     "heard_words": 9,
+     "heard_words": 11,
      "expected_tokens": 11,
-     "diff": -2,
-     "verdict": "cleared",
-     "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the windows cover the ayah end to end, \"قالت اني\" at 0.00-5.00 s through the ayah's own closing words at 6.99-12.99 s (\"امسسني بشر ولم اكون بغيه\"), so the shortfall of 2 is the reader under-reporting, not missing audio.",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 11 against 11 reference tokens (diff 0); named pair: first word heard \"قالت\" against reference \"قالت\", last word heard \"بغيه\" against reference \"بغيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قالت",
      "exp_first": "قالت",
-     "last": "اكبغيه",
-     "exp_last": "بغيا",
-     "windowed_read": {
-      "why": "whole-file count outside the -1..+4 shoulder, or chunked, or a tail trip",
-      "dur": 12.985,
-      "windows": [
-       {
-        "t0": 0.0,
-        "t1": 5.0,
-        "n": 4,
-        "text": "قالت ان يكون لغل"
-       },
-       {
-        "t0": 5.0,
-        "t1": 10.0,
-        "n": 5,
-        "text": "ام ولم يمسسني بشر و"
-       },
-       {
-        "t0": 6.99,
-        "t1": 12.99,
-        "n": 5,
-        "text": "امسسني بشر ولم اكون بغيه"
-       }
-      ]
-     }
+     "last": "بغيه",
+     "exp_last": "بغيا"
     }
    },
    "part": 34
@@ -1116,10 +1066,10 @@
      "expected_tokens": 13,
      "diff": 1,
      "verdict": "cleared",
-     "note": "count 14 against 13 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"فاجا\" against reference \"فاجاها\", last word heard \"منسيه\" against reference \"منسيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "note": "count 14 against 13 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"فاجاها\" against reference \"فاجاها\", last word heard \"منسيه\" against reference \"منسيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "فاجا",
+     "first": "فاجاها",
      "exp_first": "فاجاها",
      "last": "منسيه",
      "exp_last": "منسيا"
@@ -1131,10 +1081,10 @@
      "expected_tokens": 13,
      "diff": 1,
      "verdict": "cleared",
-     "note": "count 14 against 13 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"فاجا\" against reference \"فاجاها\", last word heard \"منسيه\" against reference \"منسيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "note": "count 14 against 13 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"فاجاها\" against reference \"فاجاها\", last word heard \"منسيه\" against reference \"منسيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "فاجا",
+     "first": "فاجاها",
      "exp_first": "فاجاها",
      "last": "منسيه",
      "exp_last": "منسيا"
@@ -1143,18 +1093,20 @@
    "128": {
     "sr": "44100",
     "ch": 2,
-    "br": "64000",
+    "br": "128000",
     "samples": 876719,
     "delta": 11,
     "measured": "ffprobe on the file on disk at the record branch head"
    },
    "64": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 876719,
-    "delta": 11,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_64_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 64 file, so no 64 measurement can be taken here. The numbers that stood in this block were the 128k block's (same sample count, br 128000) and no 64 verdict may be read from them. The 64 measurement lives in the 64k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 876719,
+     "br": "128000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "file_samples_arithmetic": {
     "span_s": 19.88,
@@ -1186,10 +1138,10 @@
      "expected_tokens": 10,
      "diff": 1,
      "verdict": "cleared",
-     "note": "count 11 against 10 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"فنادها\" against reference \"فناديها\", last word heard \"سريه\" against reference \"سريا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "note": "count 11 against 10 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"فناداها\" against reference \"فناديها\", last word heard \"سريه\" against reference \"سريا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "فنادها",
+     "first": "فناداها",
      "exp_first": "فناديها",
      "last": "سريه",
      "exp_last": "سريا"
@@ -1201,10 +1153,10 @@
      "expected_tokens": 10,
      "diff": 1,
      "verdict": "cleared",
-     "note": "count 11 against 10 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"فنادها\" against reference \"فناديها\", last word heard \"سريه\" against reference \"سريا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "note": "count 11 against 10 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"فناداها\" against reference \"فناديها\", last word heard \"سريه\" against reference \"سريا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "فنادها",
+     "first": "فناداها",
      "exp_first": "فناديها",
      "last": "سريه",
      "exp_last": "سريا"
@@ -1271,26 +1223,11 @@
      "heard_words": 23,
      "expected_tokens": 18,
      "diff": 5,
-     "verdict": "unsettled",
-     "note": "count 23 against 18 reference tokens (diff +5), outside the -1..+4 shoulder, which needs a windowed re-read before it can clear; first word heard \"فكلي\" against reference \"فكلي\", last word heard \"انسيه\" against reference \"انسيا\"",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "transcript": "whole-file",
-     "first": "فكلي",
-     "exp_first": "فكلي",
-     "last": "انسيه",
-     "exp_last": "انسيا"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": 0.09,
-     "heard_words": 23,
-     "expected_tokens": 18,
-     "diff": 5,
      "verdict": "cleared",
-     "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the same repeated phrase \"قولي اني نذرت للرحمن صوما\" is heard at 15.00-20.00 s (\"قولي اني نذرتوا للرحم\") and again at 25.00-30.00 s (\"انني نذرت للرحمان\"), with the ayah's closing words at 31.77-37.77 s (\"لن اكلم اليوم انسيه\"). The +5 is a broadcast repeat and stays as broadcast.",
+     "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the file holds the phrase \"قولي اني نذرت للرحمن صوما\" twice, heard at 15.00-20.00 s (\"قولي اني نذرتوا للرحم\") and again at 25.00-30.00 s (\"انني نذرت للرحمان\"), and the ayah's own closing words \"لن اكلم اليوم انسيا\" at 31.77-37.77 s (\"لن اكلم اليوم انسيه\"). The +5 is a broadcast repeat and stays as broadcast.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "فكلي",
+     "first": "فكولي",
      "exp_first": "فكلي",
      "last": "انسيه",
      "exp_last": "انسيا",
@@ -1302,7 +1239,7 @@
         "t0": 0.0,
         "t1": 5.0,
         "n": 3,
-        "text": "فاكولي واشربي وقرعي"
+        "text": "فاكولي وشربي وقرعي"
        },
        {
         "t0": 5.0,
@@ -1331,8 +1268,8 @@
        {
         "t0": 25.0,
         "t1": 30.0,
-        "n": 3,
-        "text": "انني نذرت للرحمان"
+        "n": 4,
+        "text": "انني نذرت للرحمان صحيح"
        },
        {
         "t0": 31.77,
@@ -1342,6 +1279,21 @@
        }
       ]
      }
+    },
+    "64": {
+     "chunked": false,
+     "tail_gap": 0.09,
+     "heard_words": 23,
+     "expected_tokens": 18,
+     "diff": 5,
+     "verdict": "unsettled",
+     "note": "count 23 against 18 reference tokens (diff +5), outside the -1..+4 shoulder, which needs a windowed re-read before it can clear; first word heard \"فكولي\" against reference \"فكلي\", last word heard \"انسيه\" against reference \"انسيا\"",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "transcript": "whole-file",
+     "first": "فكولي",
+     "exp_first": "فكلي",
+     "last": "انسيه",
+     "exp_last": "انسيا"
     }
    },
    "part": 34
@@ -1530,22 +1482,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": 0.21,
-     "heard_words": 9,
-     "expected_tokens": 11,
-     "diff": -2,
-     "verdict": "unsettled",
-     "note": "count 9 against 11 reference tokens (diff -2), outside the -1..+4 shoulder, which needs a windowed re-read before it can clear; first word heard \"وجعلني\" against reference \"وجعلني\", last word heard \"دمتحيا\" against reference \"حيا\"",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "transcript": "whole-file",
-     "first": "وجعلني",
-     "exp_first": "وجعلني",
-     "last": "دمتحيا",
-     "exp_last": "حيا"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": 0.21,
+     "tail_gap": -0.79,
      "heard_words": 9,
      "expected_tokens": 11,
      "diff": -2,
@@ -1553,7 +1490,7 @@
      "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the windows cover the ayah end to end, from \"وجعلني مباركا\" at 0.00-5.00 s to \"ما دمت حيا\" at 10.01-16.01 s (\"اتي و الزكاه مادم تحيا\"), so the whole-file shortfall of 2 is the reader under-reporting, not missing audio.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "وجعلني",
+     "first": "واجعلني",
      "exp_first": "وجعلني",
      "last": "دمتحيا",
      "exp_last": "حيا",
@@ -1565,7 +1502,7 @@
         "t0": 0.0,
         "t1": 5.0,
         "n": 3,
-        "text": "وجعلني مباركا اينا"
+        "text": "وجعلني مباركا اين"
        },
        {
         "t0": 5.0,
@@ -1577,7 +1514,7 @@
         "t0": 10.0,
         "t1": 15.0,
         "n": 3,
-        "text": "اتوزكات مادم تحيا"
+        "text": "وزكاه مادم تحيا"
        },
        {
         "t0": 10.01,
@@ -1587,6 +1524,21 @@
        }
       ]
      }
+    },
+    "64": {
+     "chunked": false,
+     "tail_gap": -0.79,
+     "heard_words": 9,
+     "expected_tokens": 11,
+     "diff": -2,
+     "verdict": "unsettled",
+     "note": "count 9 against 11 reference tokens (diff -2), outside the -1..+4 shoulder, which needs a windowed re-read before it can clear; first word heard \"واجعلني\" against reference \"وجعلني\", last word heard \"دمتحيا\" against reference \"حيا\"",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "transcript": "whole-file",
+     "first": "واجعلني",
+     "exp_first": "وجعلني",
+     "last": "دمتحيا",
+     "exp_last": "حيا"
     }
    },
    "part": 34
@@ -1603,32 +1555,32 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": 0.01,
+     "tail_gap": 0.21,
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 6 against 6 reference tokens (diff 0); named pair: first word heard \"وبرا\" against reference \"وبرا\", last word heard \"شقيا\" against reference \"شقيا\"; named pair, same spelling; whole-file pass",
+     "note": "count 6 against 6 reference tokens (diff 0); named pair: first word heard \"وبر\" against reference \"وبرا\", last word heard \"شقيه\" against reference \"شقيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "وبرا",
+     "first": "وبر",
      "exp_first": "وبرا",
-     "last": "شقيا",
+     "last": "شقيه",
      "exp_last": "شقيا"
     },
     "64": {
      "chunked": false,
-     "tail_gap": 0.01,
+     "tail_gap": 0.21,
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 6 against 6 reference tokens (diff 0); named pair: first word heard \"وبرا\" against reference \"وبرا\", last word heard \"شقيا\" against reference \"شقيا\"; named pair, same spelling; whole-file pass",
+     "note": "count 6 against 6 reference tokens (diff 0); named pair: first word heard \"وبر\" against reference \"وبرا\", last word heard \"شقيه\" against reference \"شقيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "وبرا",
+     "first": "وبر",
      "exp_first": "وبرا",
-     "last": "شقيا",
+     "last": "شقيه",
      "exp_last": "شقيا"
     }
    },
@@ -1904,7 +1856,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.67,
+     "tail_gap": -0.17,
      "heard_words": 12,
      "expected_tokens": 12,
      "diff": 0,
@@ -1919,7 +1871,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.67,
+     "tail_gap": -0.17,
      "heard_words": 12,
      "expected_tokens": 12,
      "diff": 0,
@@ -1995,10 +1947,10 @@
      "expected_tokens": 8,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"واذكر\" against reference \"واذكر\", last word heard \"النبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"وذكر\" against reference \"واذكر\", last word heard \"النبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "واذكر",
+     "first": "وذكر",
      "exp_first": "واذكر",
      "last": "النبي",
      "exp_last": "نبيا"
@@ -2010,10 +1962,10 @@
      "expected_tokens": 8,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"واذكر\" against reference \"واذكر\", last word heard \"النبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"وذكر\" against reference \"واذكر\", last word heard \"النبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "واذكر",
+     "first": "وذكر",
      "exp_first": "واذكر",
      "last": "النبي",
      "exp_last": "نبيا"
@@ -2033,7 +1985,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.14,
+     "tail_gap": 0.1,
      "heard_words": 16,
      "expected_tokens": 15,
      "diff": 1,
@@ -2048,7 +2000,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.14,
+     "tail_gap": 0.1,
      "heard_words": 16,
      "expected_tokens": 15,
      "diff": 1,
@@ -2210,12 +2162,12 @@
      "expected_tokens": 12,
      "diff": 2,
      "verdict": "cleared",
-     "note": "count 14 against 12 reference tokens (diff +2), inside the -1..+4 shoulder; named pair: first word heard \"قال\" against reference \"قال\", last word heard \"مليا\" against reference \"مليا\"; named pair, same spelling; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "note": "count 14 against 12 reference tokens (diff +2), inside the -1..+4 shoulder; named pair: first word heard \"قال\" against reference \"قال\", last word heard \"مليه\" against reference \"مليا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قال",
      "exp_first": "قال",
-     "last": "مليا",
+     "last": "مليه",
      "exp_last": "مليا"
     },
     "64": {
@@ -2225,12 +2177,12 @@
      "expected_tokens": 12,
      "diff": 2,
      "verdict": "cleared",
-     "note": "count 14 against 12 reference tokens (diff +2), inside the -1..+4 shoulder; named pair: first word heard \"قال\" against reference \"قال\", last word heard \"مليا\" against reference \"مليا\"; named pair, same spelling; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "note": "count 14 against 12 reference tokens (diff +2), inside the -1..+4 shoulder; named pair: first word heard \"قال\" against reference \"قال\", last word heard \"مليه\" against reference \"مليا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass, no windowed read needed for a difference inside the shoulder",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "قال",
      "exp_first": "قال",
-     "last": "مليا",
+     "last": "مليه",
      "exp_last": "مليا"
     }
    },
@@ -2420,7 +2372,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.3,
+     "tail_gap": -0.31,
      "heard_words": 10,
      "expected_tokens": 10,
      "diff": 0,
@@ -2435,7 +2387,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.3,
+     "tail_gap": -0.31,
      "heard_words": 10,
      "expected_tokens": 10,
      "diff": 0,
@@ -2506,32 +2458,32 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.11,
+     "tail_gap": -0.17,
      "heard_words": 7,
      "expected_tokens": 7,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 7 against 7 reference tokens (diff 0); named pair: first word heard \"ووهبنا\" against reference \"ووهبنا\", last word heard \"نبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 7 against 7 reference tokens (diff 0); named pair: first word heard \"ووهبنا\" against reference \"ووهبنا\", last word heard \"نبيا\" against reference \"نبيا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "ووهبنا",
      "exp_first": "ووهبنا",
-     "last": "نبي",
+     "last": "نبيا",
      "exp_last": "نبيا"
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.11,
+     "tail_gap": -0.17,
      "heard_words": 7,
      "expected_tokens": 7,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 7 against 7 reference tokens (diff 0); named pair: first word heard \"ووهبنا\" against reference \"ووهبنا\", last word heard \"نبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 7 against 7 reference tokens (diff 0); named pair: first word heard \"ووهبنا\" against reference \"ووهبنا\", last word heard \"نبيا\" against reference \"نبيا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "ووهبنا",
      "exp_first": "ووهبنا",
-     "last": "نبي",
+     "last": "نبيا",
      "exp_last": "نبيا"
     }
    },
@@ -2554,10 +2506,10 @@
      "expected_tokens": 11,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 11 against 11 reference tokens (diff 0); named pair: first word heard \"واذكر\" against reference \"واذكر\", last word heard \"النبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 11 against 11 reference tokens (diff 0); named pair: first word heard \"وذكر\" against reference \"واذكر\", last word heard \"النبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "واذكر",
+     "first": "وذكر",
      "exp_first": "واذكر",
      "last": "النبي",
      "exp_last": "نبيا"
@@ -2569,10 +2521,10 @@
      "expected_tokens": 11,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 11 against 11 reference tokens (diff 0); named pair: first word heard \"واذكر\" against reference \"واذكر\", last word heard \"النبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 11 against 11 reference tokens (diff 0); named pair: first word heard \"وذكر\" against reference \"واذكر\", last word heard \"النبي\" against reference \"نبيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "واذكر",
+     "first": "وذكر",
      "exp_first": "واذكر",
      "last": "النبي",
      "exp_last": "نبيا"
@@ -2678,7 +2630,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.2,
+     "tail_gap": -0.21,
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -2693,7 +2645,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.2,
+     "tail_gap": -0.21,
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -2764,7 +2716,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.58,
+     "tail_gap": -0.59,
      "heard_words": 11,
      "expected_tokens": 11,
      "diff": 0,
@@ -2779,7 +2731,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.58,
+     "tail_gap": -0.59,
      "heard_words": 11,
      "expected_tokens": 11,
      "diff": 0,
@@ -2941,12 +2893,12 @@
      "expected_tokens": 9,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 9 against 9 reference tokens (diff 0); named pair: first word heard \"تلك\" against reference \"تلك\", last word heard \"تقي\" against reference \"تقيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 9 against 9 reference tokens (diff 0); named pair: first word heard \"تلك\" against reference \"تلك\", last word heard \"قيا\" against reference \"تقيا\"; phrase test: the ayah's own 4 opening word(s) \"تلك الجنه التي نورث\" and its own 4 closing word(s) \"عبادنا من كان تقيا\" are both present in the file's own head and tail on the consonant skeleton, so the words are the ayah's and only the reader's spelling or token boundaries differ; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "تلك",
      "exp_first": "تلك",
-     "last": "تقي",
+     "last": "قيا",
      "exp_last": "تقيا"
     },
     "64": {
@@ -2956,12 +2908,12 @@
      "expected_tokens": 9,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 9 against 9 reference tokens (diff 0); named pair: first word heard \"تلك\" against reference \"تلك\", last word heard \"تقي\" against reference \"تقيا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 9 against 9 reference tokens (diff 0); named pair: first word heard \"تلك\" against reference \"تلك\", last word heard \"قيا\" against reference \"تقيا\"; phrase test: the ayah's own 4 opening word(s) \"تلك الجنه التي نورث\" and its own 4 closing word(s) \"عبادنا من كان تقيا\" are both present in the file's own head and tail on the consonant skeleton, so the words are the ayah's and only the reader's spelling or token boundaries differ; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "تلك",
      "exp_first": "تلك",
-     "last": "تقي",
+     "last": "قيا",
      "exp_last": "تقيا"
     }
    },
@@ -2979,7 +2931,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.23,
+     "tail_gap": -0.25,
      "heard_words": 18,
      "expected_tokens": 18,
      "diff": 0,
@@ -2994,7 +2946,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.23,
+     "tail_gap": -0.25,
      "heard_words": 18,
      "expected_tokens": 18,
      "diff": 0,
@@ -3027,12 +2979,12 @@
      "expected_tokens": 12,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 12 against 12 reference tokens (diff 0); named pair: first word heard \"رب\" against reference \"رب\", last word heard \"سميه؟\" against reference \"سميا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 12 against 12 reference tokens (diff 0); named pair: first word heard \"رب\" against reference \"رب\", last word heard \"سميه\" against reference \"سميا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "رب",
      "exp_first": "رب",
-     "last": "سميه؟",
+     "last": "سميه",
      "exp_last": "سميا"
     },
     "64": {
@@ -3042,12 +2994,12 @@
      "expected_tokens": 12,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 12 against 12 reference tokens (diff 0); named pair: first word heard \"رب\" against reference \"رب\", last word heard \"سميه؟\" against reference \"سميا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 12 against 12 reference tokens (diff 0); named pair: first word heard \"رب\" against reference \"رب\", last word heard \"سميه\" against reference \"سميا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "رب",
      "exp_first": "رب",
-     "last": "سميه؟",
+     "last": "سميه",
      "exp_last": "سميا"
     }
    },
@@ -3140,18 +3092,20 @@
    "128": {
     "sr": "44100",
     "ch": 2,
-    "br": "64000",
+    "br": "128000",
     "samples": 635951,
     "delta": 29,
     "measured": "ffprobe on the file on disk at the record branch head"
    },
    "64": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 635951,
-    "delta": 29,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_64_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 64 file, so no 64 measurement can be taken here. The numbers that stood in this block were the 128k block's (same sample count, br 128000) and no 64 verdict may be read from them. The 64 measurement lives in the 64k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 635951,
+     "br": "128000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "file_samples_arithmetic": {
     "span_s": 14.42,
@@ -3178,12 +3132,12 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.34,
-     "heard_words": 10,
+     "tail_gap": -0.35,
+     "heard_words": 8,
      "expected_tokens": 8,
-     "diff": 2,
-     "verdict": "cleared",
-     "note": "count 10 against 8 reference tokens (diff +2), inside the -1..+4 shoulder; named pair: first word heard \"فواربك\" against reference \"فوربك\", last word heard \"مجثيه\" against reference \"جثيا\"; phrase test: the ayah's own 4 opening word(s) \"فوربك لنحشرنهم والشيطين ثم\" and its own 4 closing word(s) \"لنحضرنهم حول جهنم جثيا\" are both present in the file's own head and tail on the consonant skeleton, so the words are the ayah's and only the reader's spelling or token boundaries differ; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"فواربك\" against reference \"فوربك\", last word heard \"مجثيه\" against reference \"جثيا\"; phrase test: the ayah's own 4 opening word(s) \"فوربك لنحشرنهم والشيطين ثم\" and its own 4 closing word(s) \"لنحضرنهم حول جهنم جثيا\" are both present in the file's own head and tail on the consonant skeleton, so the words are the ayah's and only the reader's spelling or token boundaries differ; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "فواربك",
@@ -3193,12 +3147,12 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.34,
-     "heard_words": 10,
+     "tail_gap": -0.35,
+     "heard_words": 8,
      "expected_tokens": 8,
-     "diff": 2,
-     "verdict": "cleared",
-     "note": "count 10 against 8 reference tokens (diff +2), inside the -1..+4 shoulder; named pair: first word heard \"فواربك\" against reference \"فوربك\", last word heard \"مجثيه\" against reference \"جثيا\"; phrase test: the ayah's own 4 opening word(s) \"فوربك لنحشرنهم والشيطين ثم\" and its own 4 closing word(s) \"لنحضرنهم حول جهنم جثيا\" are both present in the file's own head and tail on the consonant skeleton, so the words are the ayah's and only the reader's spelling or token boundaries differ; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 8 against 8 reference tokens (diff 0); named pair: first word heard \"فواربك\" against reference \"فوربك\", last word heard \"مجثيه\" against reference \"جثيا\"; phrase test: the ayah's own 4 opening word(s) \"فوربك لنحشرنهم والشيطين ثم\" and its own 4 closing word(s) \"لنحضرنهم حول جهنم جثيا\" are both present in the file's own head and tail on the consonant skeleton, so the words are the ayah's and only the reader's spelling or token boundaries differ; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "فواربك",
@@ -3397,23 +3351,8 @@
      "heard_words": 21,
      "expected_tokens": 16,
      "diff": 5,
-     "verdict": "unsettled",
-     "note": "count 21 against 16 reference tokens (diff +5), outside the -1..+4 shoulder, which needs a windowed re-read before it can clear; first word heard \"واذا\" against reference \"واذا\", last word heard \"نديا\" against reference \"نديا\"",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "transcript": "whole-file",
-     "first": "واذا",
-     "exp_first": "واذا",
-     "last": "نديا",
-     "exp_last": "نديا"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": -0.13,
-     "heard_words": 21,
-     "expected_tokens": 16,
-     "diff": 5,
      "verdict": "cleared",
-     "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the same phrase is heard twice, at 10.00-15.00 s and again at 20.00-25.00 s (\"ان كفروا للذين امنوا\"), with the closing words \"مقاما واحسن نديا\" at 28.92-34.92 s. The +5 is a broadcast repeat and stays as broadcast.",
+     "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the phrase \"قال الذين كفروا للذين امنوا\" is heard twice, at 10.00-15.00 s (\"للذين كفروا للذين اقرا\") and again at 20.00-25.00 s (\"ان كفروا للذين امنوا\"), and the ayah's own closing words \"مقاما واحسن نديا\" at 28.92-34.92 s. The +5 is a broadcast repeat and stays as broadcast.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "واذا",
@@ -3458,16 +3397,31 @@
         "t0": 25.0,
         "t1": 30.0,
         "n": 4,
-        "text": "لي الفريقين خير مقاوم"
+        "text": "لي الفريقين خير مقا..."
        },
        {
         "t0": 28.92,
         "t1": 34.92,
         "n": 3,
-        "text": "مقاما واحسن نديا"
+        "text": "مقام واحسن نديا"
        }
       ]
      }
+    },
+    "64": {
+     "chunked": false,
+     "tail_gap": -0.13,
+     "heard_words": 21,
+     "expected_tokens": 16,
+     "diff": 5,
+     "verdict": "unsettled",
+     "note": "count 21 against 16 reference tokens (diff +5), outside the -1..+4 shoulder, which needs a windowed re-read before it can clear; first word heard \"واذا\" against reference \"واذا\", last word heard \"نديا\" against reference \"نديا\"",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "transcript": "whole-file",
+     "first": "واذا",
+     "exp_first": "واذا",
+     "last": "نديا",
+     "exp_last": "نديا"
     }
    },
    "part": 35
@@ -3527,7 +3481,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": 0.01,
+     "tail_gap": -0.31,
      "heard_words": 25,
      "expected_tokens": 25,
      "diff": 0,
@@ -3542,7 +3496,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": 0.01,
+     "tail_gap": -0.31,
      "heard_words": 25,
      "expected_tokens": 25,
      "diff": 0,
@@ -3688,18 +3642,20 @@
    "128": {
     "sr": "44100",
     "ch": 2,
-    "br": "64000",
+    "br": "128000",
     "samples": 456239,
     "delta": 25,
     "measured": "ffprobe on the file on disk at the record branch head"
    },
    "64": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 456239,
-    "delta": 25,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_64_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 64 file, so no 64 measurement can be taken here. The numbers that stood in this block were the 128k block's (same sample count, br 128000) and no 64 verdict may be read from them. The 64 measurement lives in the 64k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 456239,
+     "br": "128000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "file_samples_arithmetic": {
     "span_s": 10.345,
@@ -3774,10 +3730,10 @@
      "expected_tokens": 5,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 5 against 5 reference tokens (diff 0); named pair: first word heard \"ونرثوه\" against reference \"ونرثه\", last word heard \"فرده\" against reference \"فردا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 5 against 5 reference tokens (diff 0); named pair: first word heard \"ونرثه\" against reference \"ونرثه\", last word heard \"فرده\" against reference \"فردا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "ونرثوه",
+     "first": "ونرثه",
      "exp_first": "ونرثه",
      "last": "فرده",
      "exp_last": "فردا"
@@ -3789,10 +3745,10 @@
      "expected_tokens": 5,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 5 against 5 reference tokens (diff 0); named pair: first word heard \"ونرثوه\" against reference \"ونرثه\", last word heard \"فرده\" against reference \"فردا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 5 against 5 reference tokens (diff 0); named pair: first word heard \"ونرثه\" against reference \"ونرثه\", last word heard \"فرده\" against reference \"فردا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "ونرثوه",
+     "first": "ونرثه",
      "exp_first": "ونرثه",
      "last": "فرده",
      "exp_last": "فردا"
@@ -3801,18 +3757,20 @@
    "128": {
     "sr": "44100",
     "ch": 2,
-    "br": "64000",
+    "br": "128000",
     "samples": 384815,
     "delta": 43,
     "measured": "ffprobe on the file on disk at the record branch head"
    },
    "64": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 384815,
-    "delta": 43,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_64_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 64 file, so no 64 measurement can be taken here. The numbers that stood in this block were the 128k block's (same sample count, br 128000) and no 64 verdict may be read from them. The 64 measurement lives in the 64k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 384815,
+     "br": "128000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "file_samples_arithmetic": {
     "span_s": 8.725,
@@ -3839,7 +3797,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.31,
+     "tail_gap": -0.27,
      "heard_words": 8,
      "expected_tokens": 8,
      "diff": 0,
@@ -3854,7 +3812,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.31,
+     "tail_gap": -0.27,
      "heard_words": 8,
      "expected_tokens": 8,
      "diff": 0,
@@ -4183,32 +4141,32 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.37,
+     "tail_gap": -0.41,
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 4 against 4 reference tokens (diff 0); named pair: first word heard \"لقد\" against reference \"لقد\", last word heard \"اده\" against reference \"ادا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 4 against 4 reference tokens (diff 0); named pair: first word heard \"لقد\" against reference \"لقد\", last word heard \"ادي\" against reference \"ادا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "لقد",
      "exp_first": "لقد",
-     "last": "اده",
+     "last": "ادي",
      "exp_last": "ادا"
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.37,
+     "tail_gap": -0.41,
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 4 against 4 reference tokens (diff 0); named pair: first word heard \"لقد\" against reference \"لقد\", last word heard \"اده\" against reference \"ادا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 4 against 4 reference tokens (diff 0); named pair: first word heard \"لقد\" against reference \"لقد\", last word heard \"ادي\" against reference \"ادا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "لقد",
      "exp_first": "لقد",
-     "last": "اده",
+     "last": "ادي",
      "exp_last": "ادا"
     }
    },
@@ -4226,32 +4184,32 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.67,
+     "tail_gap": -0.39,
      "heard_words": 9,
      "expected_tokens": 9,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 9 against 9 reference tokens (diff 0); named pair: first word heard \"تكاد\" against reference \"تكاد\", last word heard \"هد\" against reference \"هدا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 9 against 9 reference tokens (diff 0); named pair: first word heard \"تكاد\" against reference \"تكاد\", last word heard \"هدي\" against reference \"هدا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "تكاد",
      "exp_first": "تكاد",
-     "last": "هد",
+     "last": "هدي",
      "exp_last": "هدا"
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.67,
+     "tail_gap": -0.39,
      "heard_words": 9,
      "expected_tokens": 9,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 9 against 9 reference tokens (diff 0); named pair: first word heard \"تكاد\" against reference \"تكاد\", last word heard \"هد\" against reference \"هدا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 9 against 9 reference tokens (diff 0); named pair: first word heard \"تكاد\" against reference \"تكاد\", last word heard \"هدي\" against reference \"هدا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "تكاد",
      "exp_first": "تكاد",
-     "last": "هد",
+     "last": "هدي",
      "exp_last": "هدا"
     }
    },
@@ -4355,32 +4313,32 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.16,
+     "tail_gap": -0.64,
      "heard_words": 10,
      "expected_tokens": 10,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 10 against 10 reference tokens (diff 0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"عبد\" against reference \"عبدا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 10 against 10 reference tokens (diff 0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"عبدا\" against reference \"عبدا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "ان",
      "exp_first": "ان",
-     "last": "عبد",
+     "last": "عبدا",
      "exp_last": "عبدا"
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.16,
+     "tail_gap": -0.64,
      "heard_words": 10,
      "expected_tokens": 10,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 10 against 10 reference tokens (diff 0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"عبد\" against reference \"عبدا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "note": "count 10 against 10 reference tokens (diff 0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"عبدا\" against reference \"عبدا\"; named pair, same spelling; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "ان",
      "exp_first": "ان",
-     "last": "عبد",
+     "last": "عبدا",
      "exp_last": "عبدا"
     }
    },
@@ -4442,14 +4400,14 @@
     "128": {
      "chunked": false,
      "tail_gap": -0.25,
-     "heard_words": 6,
+     "heard_words": 5,
      "expected_tokens": 5,
-     "diff": 1,
-     "verdict": "cleared",
-     "note": "count 6 against 5 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"وكل\" against reference \"وكلهم\", last word heard \"فرد\" against reference \"فردا\"; phrase test: the ayah's own 4 opening word(s) \"وكلهم اتيه يوم القيمه\" and its own 4 closing word(s) \"اتيه يوم القيمه فردا\" are both present in the file's own head and tail on the consonant skeleton, so the words are the ayah's and only the reader's spelling or token boundaries differ; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 5 against 5 reference tokens (diff 0); named pair: first word heard \"وكلهم\" against reference \"وكلهم\", last word heard \"فرد\" against reference \"فردا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "وكل",
+     "first": "وكلهم",
      "exp_first": "وكلهم",
      "last": "فرد",
      "exp_last": "فردا"
@@ -4457,14 +4415,14 @@
     "64": {
      "chunked": false,
      "tail_gap": -0.25,
-     "heard_words": 6,
+     "heard_words": 5,
      "expected_tokens": 5,
-     "diff": 1,
-     "verdict": "cleared",
-     "note": "count 6 against 5 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"وكل\" against reference \"وكلهم\", last word heard \"فرد\" against reference \"فردا\"; phrase test: the ayah's own 4 opening word(s) \"وكلهم اتيه يوم القيمه\" and its own 4 closing word(s) \"اتيه يوم القيمه فردا\" are both present in the file's own head and tail on the consonant skeleton, so the words are the ayah's and only the reader's spelling or token boundaries differ; whole-file pass, no windowed read needed for a difference inside the shoulder",
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 5 against 5 reference tokens (diff 0); named pair: first word heard \"وكلهم\" against reference \"وكلهم\", last word heard \"فرد\" against reference \"فردا\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
-     "first": "وكل",
+     "first": "وكلهم",
      "exp_first": "وكلهم",
      "last": "فرد",
      "exp_last": "فردا"
@@ -4527,7 +4485,7 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -0.37,
+     "tail_gap": -0.21,
      "heard_words": 10,
      "expected_tokens": 10,
      "diff": 0,
@@ -4542,7 +4500,7 @@
     },
     "64": {
      "chunked": false,
-     "tail_gap": -0.37,
+     "tail_gap": -0.21,
      "heard_words": 10,
      "expected_tokens": 10,
      "diff": 0,
@@ -4610,5 +4568,232 @@
   "34": "11483204",
   "35": "11483169"
  },
- "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured.",
+ "union_conflicts": [
+  {
+   "file": "019000.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019001.mp3",
+   "class": "same-direction",
+   "a_128": "cleared",
+   "a_64": "cleared",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019002.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019008.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "unsettled",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019010.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019012.mp3",
+   "class": "same-direction",
+   "a_128": "cleared",
+   "a_64": "cleared",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019013.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019014.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019020.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "unsettled",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019026.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019031.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019032.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019039.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019042.mp3",
+   "class": "same-direction",
+   "a_128": "cleared",
+   "a_64": "cleared",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019051.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019053.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019057.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019059.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019064.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019068.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019073.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019075.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019081.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019089.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019090.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019093.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "019095.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "019097.mp3",
+   "class": "same-direction",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  }
+ ],
+ "union_note": "this table was written to both repos with the same bytes by the merger on 2026-12-07. A row-edition is listed in union_conflicts when the two clones read it differently and no timestamp in either block says which read is later: 2 swapped (the same two blocks in opposite edition slots), 23 same-direction (each clone holds one reading on both editions), 3 other. Listed, not adjudicated."
 }

@@ -1,7 +1,7 @@
 {
  "surah": 85,
  "surah_name": "البروج",
- "edition": "64",
+ "edition": "128",
  "ayah_count": 22,
  "file_count": 23,
  "parts": [
@@ -36,7 +36,7 @@
    },
    "read_expected_tokens": 4,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -56,7 +56,7 @@
      "tail_class": "last word end within a second of the file end (-0.08 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -104,7 +104,7 @@
    },
    "read_expected_tokens": 3,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -124,7 +124,7 @@
      "tail_class": "last word end within a second of the file end (-0.18 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -172,7 +172,7 @@
    },
    "read_expected_tokens": 2,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 2,
      "expected_tokens": 2,
      "diff": 0,
@@ -192,7 +192,7 @@
      "tail_class": "last word end within a second of the file end (-0.22 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 2,
      "expected_tokens": 2,
      "diff": 0,
@@ -240,7 +240,7 @@
    },
    "read_expected_tokens": 2,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 2,
      "expected_tokens": 2,
      "diff": 0,
@@ -260,7 +260,7 @@
      "tail_class": "last word end within a second of the file end (-0.26 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 2,
      "expected_tokens": 2,
      "diff": 0,
@@ -308,7 +308,7 @@
    },
    "read_expected_tokens": 3,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -328,7 +328,7 @@
      "tail_class": "ends before the file end, trailing silence 0.03 s after the ayah's own last word",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -376,26 +376,6 @@
    },
    "read_expected_tokens": 3,
    "read_counts": {
-    "64": {
-     "heard_words": 2,
-     "expected_tokens": 3,
-     "diff": -1,
-     "chunked": false,
-     "tail_gap": -0.13,
-     "heard_text": "النارذات الوقود",
-     "verdict": "cleared",
-     "note": "orthographic: النارذات heard as النار ذات [named pair]",
-     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file",
-     "first_heard": "النارذات",
-     "last_heard": "الوقود",
-     "first_expected": "النار",
-     "last_expected": "الوقود",
-     "dur_s": 4.635,
-     "last_word_end_s": 4.4,
-     "tail_class": "last word end within a second of the file end (-0.13 s)",
-     "counted": null
-    },
     "128": {
      "heard_words": 2,
      "expected_tokens": 3,
@@ -415,16 +395,36 @@
      "last_word_end_s": 4.6,
      "tail_class": "last word end within a second of the file end (-0.33 s)",
      "counted": null
+    },
+    "64": {
+     "heard_words": 2,
+     "expected_tokens": 3,
+     "diff": -1,
+     "chunked": false,
+     "tail_gap": -0.13,
+     "heard_text": "النارذات الوقود",
+     "verdict": "cleared",
+     "note": "orthographic: النارذات heard as النار ذات [named pair]",
+     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
+     "transcript": "whole-file",
+     "first_heard": "النارذات",
+     "last_heard": "الوقود",
+     "first_expected": "النار",
+     "last_expected": "الوقود",
+     "dur_s": 4.635,
+     "last_word_end_s": 4.4,
+     "tail_class": "last word end within a second of the file end (-0.13 s)",
+     "counted": null
     }
    },
    "read_note": "Whole-file read with the repo instrument (tools/readcheck.read_file: last_speech truncation test, 1.5 s tail tolerance, windowed re-read only on a flag), then tools/wordcount.py with --flag -2 against tools/text_tokens.json.",
    "adjudication": {
-    "64": {
+    "128": {
      "verdict": "cleared",
      "pairs": "النارذات heard as النار ذات",
      "basis": "every reference word present or accounted for by a split or merge; tail word heard"
     },
-    "128": {
+    "64": {
      "verdict": "cleared",
      "pairs": "النارذات heard as النار ذات",
      "basis": "every reference word present or accounted for by a split or merge; tail word heard"
@@ -456,7 +456,7 @@
    },
    "read_expected_tokens": 4,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 3,
      "expected_tokens": 4,
      "diff": -1,
@@ -476,7 +476,7 @@
      "tail_class": "last word end within a second of the file end (-0.25 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 3,
      "expected_tokens": 4,
      "diff": -1,
@@ -499,12 +499,12 @@
    },
    "read_note": "Whole-file read with the repo instrument (tools/readcheck.read_file: last_speech truncation test, 1.5 s tail tolerance, windowed re-read only on a flag), then tools/wordcount.py with --flag -2 against tools/text_tokens.json.",
    "adjudication": {
-    "64": {
+    "128": {
      "verdict": "cleared",
      "pairs": "اذهم heard as اذ هم",
      "basis": "every reference word present or accounted for by a split or merge; tail word heard"
     },
-    "128": {
+    "64": {
      "verdict": "cleared",
      "pairs": "اذهم heard as اذ هم",
      "basis": "every reference word present or accounted for by a split or merge; tail word heard"
@@ -536,7 +536,7 @@
    },
    "read_expected_tokens": 6,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
@@ -556,7 +556,7 @@
      "tail_class": "last word end within a second of the file end (-0.20 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
@@ -604,7 +604,7 @@
    },
    "read_expected_tokens": 9,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 9,
      "expected_tokens": 9,
      "diff": 0,
@@ -624,7 +624,7 @@
      "tail_class": "last word end within a second of the file end (-0.10 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 9,
      "expected_tokens": 9,
      "diff": 0,
@@ -672,15 +672,15 @@
    },
    "read_expected_tokens": 10,
    "read_counts": {
-    "64": {
-     "heard_words": 9,
+    "128": {
+     "heard_words": 10,
      "expected_tokens": 10,
-     "diff": -1,
+     "diff": 0,
      "chunked": false,
      "tail_gap": -0.3,
-     "heard_text": "الذين لهم القسماوات والارض والله علي كل شي شهيد",
-     "verdict": "cleared",
-     "note": "orthographic: الذين لهم القسماوات heard as الذي له ملك السموت [named pair]",
+     "heard_text": "الذين لهم ملك السماوات والارض والله علي كل شي شهيد",
+     "verdict": "clean",
+     "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file",
      "first_heard": "الذين",
@@ -692,15 +692,15 @@
      "tail_class": "last word end within a second of the file end (-0.30 s)",
      "counted": null
     },
-    "128": {
-     "heard_words": 10,
+    "64": {
+     "heard_words": 9,
      "expected_tokens": 10,
-     "diff": 0,
+     "diff": -1,
      "chunked": false,
      "tail_gap": -0.3,
-     "heard_text": "الذين لهم ملك السماوات والارض والله علي كل شي شهيد",
-     "verdict": "clean",
-     "note": "",
+     "heard_text": "الذين لهم القسماوات والارض والله علي كل شي شهيد",
+     "verdict": "cleared",
+     "note": "orthographic: الذين لهم القسماوات heard as الذي له ملك السموت [named pair]",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file",
      "first_heard": "الذين",
@@ -747,7 +747,7 @@
    },
    "read_expected_tokens": 14,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 14,
      "expected_tokens": 14,
      "diff": 0,
@@ -767,7 +767,7 @@
      "tail_class": "last word end within a second of the file end (-0.17 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 14,
      "expected_tokens": 14,
      "diff": 0,
@@ -815,26 +815,6 @@
    },
    "read_expected_tokens": 14,
    "read_counts": {
-    "64": {
-     "heard_words": 14,
-     "expected_tokens": 14,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.48,
-     "heard_text": "ان الذين امنوا وعملوا الصالحات لهم جنات تجري من تحتها الانهار ذلك الفوج الكبير",
-     "verdict": "clean",
-     "note": "",
-     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file",
-     "first_heard": "ان",
-     "last_heard": "الكبير",
-     "first_expected": "ان",
-     "last_expected": "الكبير",
-     "dur_s": 20.605,
-     "last_word_end_s": 20.5,
-     "tail_class": "last word end within a second of the file end (-0.48 s)",
-     "counted": null
-    },
     "128": {
      "heard_words": 14,
      "expected_tokens": 14,
@@ -853,6 +833,26 @@
      "dur_s": 20.605,
      "last_word_end_s": 20.4,
      "tail_class": "last word end within a second of the file end (-0.38 s)",
+     "counted": null
+    },
+    "64": {
+     "heard_words": 14,
+     "expected_tokens": 14,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.48,
+     "heard_text": "ان الذين امنوا وعملوا الصالحات لهم جنات تجري من تحتها الانهار ذلك الفوج الكبير",
+     "verdict": "clean",
+     "note": "",
+     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "last_heard": "الكبير",
+     "first_expected": "ان",
+     "last_expected": "الكبير",
+     "dur_s": 20.605,
+     "last_word_end_s": 20.5,
+     "tail_class": "last word end within a second of the file end (-0.48 s)",
      "counted": null
     }
    },
@@ -883,7 +883,7 @@
    },
    "read_expected_tokens": 4,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -903,7 +903,7 @@
      "tail_class": "ends before the file end, trailing silence 0.04 s after the ayah's own last word",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -951,7 +951,7 @@
    },
    "read_expected_tokens": 4,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -971,7 +971,7 @@
      "tail_class": "last word end within a second of the file end (-0.18 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -1019,7 +1019,7 @@
    },
    "read_expected_tokens": 3,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -1039,7 +1039,7 @@
      "tail_class": "last word end within a second of the file end (-0.20 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -1087,26 +1087,6 @@
    },
    "read_expected_tokens": 3,
    "read_counts": {
-    "64": {
-     "heard_words": 2,
-     "expected_tokens": 3,
-     "diff": -1,
-     "chunked": false,
-     "tail_gap": 0.14,
-     "heard_text": "ذلعرش المجيد",
-     "verdict": "cleared",
-     "note": "orthographic: ذلعرش heard as ذو العرش [named pair]",
-     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file",
-     "first_heard": "ذلعرش",
-     "last_heard": "المجيد",
-     "first_expected": "ذو",
-     "last_expected": "المجيد",
-     "dur_s": 3.606,
-     "last_word_end_s": 3.0,
-     "tail_class": "ends before the file end, trailing silence 0.14 s after the ayah's own last word",
-     "counted": null
-    },
     "128": {
      "heard_words": 3,
      "expected_tokens": 3,
@@ -1119,6 +1099,26 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file",
      "first_heard": "ذو",
+     "last_heard": "المجيد",
+     "first_expected": "ذو",
+     "last_expected": "المجيد",
+     "dur_s": 3.606,
+     "last_word_end_s": 3.0,
+     "tail_class": "ends before the file end, trailing silence 0.14 s after the ayah's own last word",
+     "counted": null
+    },
+    "64": {
+     "heard_words": 2,
+     "expected_tokens": 3,
+     "diff": -1,
+     "chunked": false,
+     "tail_gap": 0.14,
+     "heard_text": "ذلعرش المجيد",
+     "verdict": "cleared",
+     "note": "orthographic: ذلعرش heard as ذو العرش [named pair]",
+     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
+     "transcript": "whole-file",
+     "first_heard": "ذلعرش",
      "last_heard": "المجيد",
      "first_expected": "ذو",
      "last_expected": "المجيد",
@@ -1162,7 +1162,7 @@
    },
    "read_expected_tokens": 3,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -1182,7 +1182,7 @@
      "tail_class": "last word end within a second of the file end (-0.06 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 3,
      "expected_tokens": 3,
      "diff": 0,
@@ -1230,26 +1230,6 @@
    },
    "read_expected_tokens": 4,
    "read_counts": {
-    "64": {
-     "heard_words": 4,
-     "expected_tokens": 4,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.09,
-     "heard_text": "هل اتاك حديث الجنود",
-     "verdict": "clean",
-     "note": "",
-     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file",
-     "first_heard": "هل",
-     "last_heard": "الجنود",
-     "first_expected": "هل",
-     "last_expected": "الجنود",
-     "dur_s": 4.7,
-     "last_word_end_s": 4.4,
-     "tail_class": "last word end within a second of the file end (-0.09 s)",
-     "counted": null
-    },
     "128": {
      "heard_words": 4,
      "expected_tokens": 4,
@@ -1268,6 +1248,26 @@
      "dur_s": 4.7,
      "last_word_end_s": 4.42,
      "tail_class": "last word end within a second of the file end (-0.11 s)",
+     "counted": null
+    },
+    "64": {
+     "heard_words": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.09,
+     "heard_text": "هل اتاك حديث الجنود",
+     "verdict": "clean",
+     "note": "",
+     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
+     "transcript": "whole-file",
+     "first_heard": "هل",
+     "last_heard": "الجنود",
+     "first_expected": "هل",
+     "last_expected": "الجنود",
+     "dur_s": 4.7,
+     "last_word_end_s": 4.4,
+     "tail_class": "last word end within a second of the file end (-0.09 s)",
      "counted": null
     }
    },
@@ -1298,7 +1298,7 @@
    },
    "read_expected_tokens": 2,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 2,
      "expected_tokens": 2,
      "diff": 0,
@@ -1318,7 +1318,7 @@
      "tail_class": "last word end within a second of the file end (-0.31 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 2,
      "expected_tokens": 2,
      "diff": 0,
@@ -1366,7 +1366,7 @@
    },
    "read_expected_tokens": 5,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 5,
      "expected_tokens": 5,
      "diff": 0,
@@ -1386,7 +1386,7 @@
      "tail_class": "ends before the file end, trailing silence 0.13 s after the ayah's own last word",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 5,
      "expected_tokens": 5,
      "diff": 0,
@@ -1434,7 +1434,7 @@
    },
    "read_expected_tokens": 4,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -1454,7 +1454,7 @@
      "tail_class": "last word end within a second of the file end (-0.43 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -1502,7 +1502,7 @@
    },
    "read_expected_tokens": 4,
    "read_counts": {
-    "64": {
+    "128": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -1522,7 +1522,7 @@
      "tail_class": "last word end within a second of the file end (-0.14 s)",
      "counted": null
     },
-    "128": {
+    "64": {
      "heard_words": 4,
      "expected_tokens": 4,
      "diff": 0,
@@ -1570,26 +1570,6 @@
    },
    "read_expected_tokens": 3,
    "read_counts": {
-    "64": {
-     "heard_words": 3,
-     "expected_tokens": 3,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": 0.07,
-     "heard_text": "في لوح محفوظ",
-     "verdict": "clean",
-     "note": "",
-     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file",
-     "first_heard": "في",
-     "last_heard": "محفوظ",
-     "first_expected": "في",
-     "last_expected": "محفوظ",
-     "dur_s": 4.57,
-     "last_word_end_s": 4.0,
-     "tail_class": "ends before the file end, trailing silence 0.07 s after the ayah's own last word",
-     "counted": null
-    },
     "128": {
      "heard_words": 3,
      "expected_tokens": 3,
@@ -1608,6 +1588,26 @@
      "dur_s": 4.57,
      "last_word_end_s": 4.0,
      "tail_class": "ends before the file end, trailing silence 0.04 s after the ayah's own last word",
+     "counted": null
+    },
+    "64": {
+     "heard_words": 3,
+     "expected_tokens": 3,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.07,
+     "heard_text": "في لوح محفوظ",
+     "verdict": "clean",
+     "note": "",
+     "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 184 chars) + whole-file pass only, no windowed read used for the count",
+     "transcript": "whole-file",
+     "first_heard": "في",
+     "last_heard": "محفوظ",
+     "first_expected": "في",
+     "last_expected": "محفوظ",
+     "dur_s": 4.57,
+     "last_word_end_s": 4.0,
+     "tail_class": "ends before the file end, trailing silence 0.07 s after the ayah's own last word",
      "counted": null
     }
    },

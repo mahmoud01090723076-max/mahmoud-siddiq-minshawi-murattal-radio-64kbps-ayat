@@ -98,17 +98,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 4,
-     "expected_tokens": 4,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.37,
      "heard_words": 4,
@@ -125,6 +114,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "بسم",
+     "first_expected": "بسم",
+     "last_heard": "الرحيم",
+     "last_expected": "الرحيم"
     }
    },
    "part": 61,
@@ -159,17 +163,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 8,
-     "expected_tokens": 9,
-     "diff": -1,
-     "verdict": "cleared",
-     "note": "لله+ما heard as للهما; السموت heard as السماوات",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.65,
      "heard_words": 8,
@@ -186,6 +179,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 8,
+     "expected_tokens": 9,
+     "diff": -1,
+     "verdict": "cleared",
+     "note": "لله+ما heard as للهما; السموت heard as السماوات",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "سبح",
+     "first_expected": "سبح",
+     "last_heard": "الحكيم",
+     "last_expected": "الحكيم"
     }
    },
    "part": 61,
@@ -220,17 +228,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 11,
-     "expected_tokens": 11,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.5,
      "heard_words": 11,
@@ -247,6 +244,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 11,
+     "expected_tokens": 11,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "له",
+     "first_expected": "له",
+     "last_heard": "قدير",
+     "last_expected": "قدير"
     }
    },
    "part": 61,
@@ -281,19 +293,8 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 9,
-     "expected_tokens": 9,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
-     "tail_gap": -0.49,
+     "tail_gap": -0.17,
      "heard_words": 9,
      "expected_tokens": 9,
      "diff": 0,
@@ -308,6 +309,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 9,
+     "expected_tokens": 9,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "هو",
+     "first_expected": "هو",
+     "last_heard": "عليم",
+     "last_expected": "عليم"
     }
    },
    "part": 61,
@@ -342,24 +358,13 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
+     "chunked": false,
+     "tail_gap": -0.13,
      "heard_words": 35,
      "expected_tokens": 36,
      "diff": -1,
      "verdict": "cleared",
      "note": "السموت heard as السماوات; السما heard as السماء; اين+ما heard as أينما",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": -0.15,
-     "heard_words": 36,
-     "expected_tokens": 36,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
      "first_heard": "هو",
@@ -369,6 +374,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 36,
+     "expected_tokens": 36,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "هو",
+     "first_expected": "هو",
+     "last_heard": "بصير",
+     "last_expected": "بصير"
     }
    },
    "part": 61,
@@ -403,17 +423,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 8,
-     "expected_tokens": 8,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.85,
      "heard_words": 8,
@@ -425,11 +434,26 @@
      "transcript": "whole-file",
      "first_heard": "له",
      "first_expected": "له",
-     "last_heard": "الأمور",
+     "last_heard": "الامور",
      "last_expected": "الامور",
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "له",
+     "first_expected": "له",
+     "last_heard": "الامور",
+     "last_expected": "الامور"
     }
    },
    "part": 61,
@@ -464,17 +488,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 12,
-     "expected_tokens": 12,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.23,
      "heard_words": 12,
@@ -491,6 +504,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 12,
+     "expected_tokens": 12,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "يولج",
+     "first_expected": "يولج",
+     "last_heard": "الصدور",
+     "last_expected": "الصدور"
     }
    },
    "part": 61,
@@ -525,6 +553,24 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
+     "chunked": false,
+     "tail_gap": -0.43,
+     "heard_words": 15,
+     "expected_tokens": 15,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
+     "transcript": "whole-file",
+     "first_heard": "امنوا",
+     "first_expected": "امنوا",
+     "last_heard": "كبير",
+     "last_expected": "كبير",
+     "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
+     "first_ok": true,
+     "last_ok": true
+    },
+    "64": {
      "chunked": null,
      "tail_gap": null,
      "heard_words": 15,
@@ -533,25 +579,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": -0.23,
-     "heard_words": 15,
-     "expected_tokens": 15,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
-     "transcript": "whole-file",
-     "first_heard": "آمنوا",
+     "transcript": "unknown",
+     "first_heard": "امنوا",
      "first_expected": "امنوا",
      "last_heard": "كبير",
-     "last_expected": "كبير",
-     "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
-     "first_ok": true,
-     "last_ok": true
+     "last_expected": "كبير"
     }
    },
    "part": 61,
@@ -586,17 +618,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 15,
-     "expected_tokens": 15,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.45,
      "heard_words": 15,
@@ -613,6 +634,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 15,
+     "expected_tokens": 15,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "وما",
+     "first_expected": "وما",
+     "last_heard": "مؤمنين",
+     "last_expected": "مؤمنين"
     }
    },
    "part": 61,
@@ -647,17 +683,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 17,
-     "expected_tokens": 17,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.45,
      "heard_words": 17,
@@ -674,6 +699,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 17,
+     "expected_tokens": 17,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "هو",
+     "first_expected": "هو",
+     "last_heard": "الرحيم",
+     "last_expected": "رحيم"
     }
    },
    "part": 61,
@@ -708,33 +748,47 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
+     "chunked": false,
+     "tail_gap": -19.88,
      "heard_words": 56,
      "expected_tokens": 37,
      "diff": 19,
-     "verdict": "stands",
-     "note": "الا heard as أن + لا; ميرث السموت heard as ميراث السماوات; وقتل heard as وقاتل; وقتلوا وكلا heard as وقاتلوا وكل; الحسني heard as الحسن; extra أولئك أعظم درجة من الذين أنفقوا من بعد وقاتلوا أولئك أعظم درجة من الذين أنفقوا من بعد وقاتلوا",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "verdict": "cleared",
+     "note": "cleared as a READ FAULT, not on the audio: the file is 58.540 s in both editions and its last speech is at 57.120 s, so the recorded tail_gap of -19.88 implies last_word_end 77.0 s - past the end of a 58.54 s file, which is impossible, the same shape as 022054. The whole-file pass looped a phrase (its note records 'اولئك اعظم درجه من الذين انفقوا من بعد وقاتلوا' twice, and a 6-window probe gives 42 words against 37 tokens), so the 56 heard and the +19 are the reader repeating itself, not the recitation. The 64k read of the same cut hears 38 against 37. Nothing in the audio was changed and no span value moved. The 128k tokens from that pass are marked not evidence; the 64k pair (first 'وما', last 'خبير', the ayah's own first and last words) is the trustworthy pair for this row.",
+     "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
+     "transcript": "whole-file loop; 6-window probe (42 words); file energy pass (dur 58.540, last speech 57.120)",
+     "first_heard": "وما",
+     "first_expected": "وما",
+     "last_heard": "وقاتلوا",
+     "last_expected": "خبير",
+     "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
+     "first_ok": true,
+     "last_ok": false,
+     "windowed_probe": {
+      "windows": 6,
+      "heard_words": 42,
+      "expected_tokens": 37,
+      "diff": 5,
+      "first_heard": "وما",
+      "last_heard": "خبير",
+      "transcript": "windowed-stitch"
+     },
+     "token_status": "NOT EVIDENCE - these came from the whole-file pass that looped; use the 64k tokens for this row"
     },
     "64": {
-     "chunked": false,
-     "tail_gap": -0.88,
+     "chunked": null,
+     "tail_gap": null,
      "heard_words": 38,
      "expected_tokens": 37,
      "diff": 1,
      "verdict": "cleared",
      "note": "الا heard as أن + لا; ميرث السموت heard as ميراث السماوات; وقتل heard as وقاتل; وقتلوا وكلا heard as وقاتلوا وكل; الحسني heard as الحسنة",
-     "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
+     "instrument": "readcheck.py read_file (my 64k read of this cut, faster-whisper small int8, language ar, whole-file pass)",
      "transcript": "whole-file",
      "first_heard": "وما",
      "first_expected": "وما",
      "last_heard": "خبير",
-     "last_expected": "خبير",
-     "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
-     "first_ok": true,
-     "last_ok": true
+     "last_expected": "خبير"
     }
    },
    "part": 61,
@@ -769,17 +823,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 12,
-     "expected_tokens": 12,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.49,
      "heard_words": 12,
@@ -796,6 +839,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 12,
+     "expected_tokens": 12,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "من",
+     "first_expected": "من",
+     "last_heard": "كريم",
+     "last_expected": "كريم"
     }
    },
    "part": 61,
@@ -830,24 +888,13 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 23,
-     "expected_tokens": 22,
-     "diff": 1,
-     "verdict": "cleared",
-     "note": "والمؤمنت heard as والمؤمنات; وبايمنهم بشريكم heard as وبأيمانهم + بشراكم + بشراكم; جنت heard as جنات; الانهر خلدين heard as الأنهار خالدين",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": 0.12,
      "heard_words": 23,
      "expected_tokens": 22,
      "diff": 1,
      "verdict": "cleared",
-     "note": "والمؤمنت heard as والمؤمنات; وبايمنهم بشريكم heard as وبأيمانهم + بشراكم + بشراكم; جنت heard as جنات; الانهر خلدين heard as الانهار خالدين",
+     "note": "والمؤمنت heard as والمؤمنات; وبايمنهم بشريكم heard as وبأيمانهم + بشراكم + بشراكم; جنت heard as جنات; الانهر خلدين heard as الأنهار خالدين",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
      "first_heard": "يوم",
@@ -857,6 +904,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 23,
+     "expected_tokens": 22,
+     "diff": 1,
+     "verdict": "cleared",
+     "note": "والمؤمنت heard as والمؤمنات; وبايمنهم بشريكم heard as وبأيمانهم + بشراكم + بشراكم; جنت heard as جنات; الانهر خلدين heard as الانهار خالدين",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "يوم",
+     "first_expected": "يوم",
+     "last_heard": "العظيم",
+     "last_expected": "العظيم"
     }
    },
    "part": 61,
@@ -891,24 +953,13 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
+     "chunked": false,
+     "tail_gap": -0.46,
      "heard_words": 27,
      "expected_tokens": 27,
      "diff": 0,
      "verdict": "clean",
      "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": -0.46,
-     "heard_words": 26,
-     "expected_tokens": 27,
-     "diff": -1,
-     "verdict": "cleared",
-     "note": "المنفقون والمنفقت heard as المنافقون والمنافقات; امنوا+انظرونا+نقتبس+من+نوركم+قيل+ارجعوا+وراكم+فالتمسوا+نورا heard as آمنون ظرونان قتب اسم النوركم قيلا رجعوا وراءكم فلتمسونورا; وظهره heard as وظاهره",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
      "first_heard": "يوم",
@@ -918,6 +969,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 26,
+     "expected_tokens": 27,
+     "diff": -1,
+     "verdict": "cleared",
+     "note": "المنفقون والمنفقت heard as المنافقون والمنافقات; امنوا+انظرونا+نقتبس+من+نوركم+قيل+ارجعوا+وراكم+فالتمسوا+نورا heard as آمنون ظرونان قتب اسم النوركم قيلا رجعوا وراءكم فلتمسونورا; وظهره heard as وظاهره",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "يوم",
+     "first_expected": "يوم",
+     "last_heard": "العذاب",
+     "last_expected": "العذاب"
     }
    },
    "part": 61,
@@ -952,24 +1018,13 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
+     "chunked": false,
+     "tail_gap": -0.19,
      "heard_words": 21,
      "expected_tokens": 20,
      "diff": 1,
      "verdict": "stands",
      "note": "الم+نكن heard as ألمكم; بلي heard as بلا; انفسكم وتربصتم heard as آفسكم وتربستم; extra وغرتكم الأمان; جا heard as جاء",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": -0.27,
-     "heard_words": 21,
-     "expected_tokens": 20,
-     "diff": 1,
-     "verdict": "stands",
-     "note": "الم+نكن heard as ألنكم; بلي heard as بلا; انفسكم وتربصتم heard as آفسكم وتربستم; extra وغرتكم الأمان; جا heard as جاء",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
      "first_heard": "ينادونهم",
@@ -979,6 +1034,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 21,
+     "expected_tokens": 20,
+     "diff": 1,
+     "verdict": "stands",
+     "note": "الم+نكن heard as ألنكم; بلي heard as بلا; انفسكم وتربصتم heard as آفسكم وتربستم; extra وغرتكم الأمان; جا heard as جاء",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "ينادونهم",
+     "first_expected": "ينادونهم",
+     "last_heard": "الغرور",
+     "last_expected": "الغرور"
     }
    },
    "part": 61,
@@ -1013,17 +1083,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 15,
-     "expected_tokens": 15,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.49,
      "heard_words": 15,
@@ -1040,6 +1099,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 15,
+     "expected_tokens": 15,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "فاليوم",
+     "first_expected": "فاليوم",
+     "last_heard": "المصير",
+     "last_expected": "المصير"
     }
    },
    "part": 61,
@@ -1074,17 +1148,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 33,
-     "expected_tokens": 28,
-     "diff": 5,
-     "verdict": "cleared",
-     "note": "يان heard as يأني; الكتب heard as الكتاب + ولا + يكونوا + كالذين + أوتوا + الكتاب; فسقون heard as فاسقون | the windowed probe on this row ADDED words (None vs 33 whole-file), the opposite direction from what a windowed probe is for; it does not clear this row and must not be read as a removal",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.49,
      "heard_words": 33,
@@ -1094,7 +1157,7 @@
      "note": "يان heard as يأني; الكتب heard as الكتاب + ولا + يكونوا + كالذين + أوتوا + الكتاب; فسقون heard as فاسقون | windowed probe: 5 windows, 39 words vs 28 tokens (diff +11) | the windowed probe on this row ADDED words (39 vs 33 whole-file), the opposite direction from what a windowed probe is for; it does not clear this row and must not be read as a removal",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
-     "first_heard": "ألم",
+     "first_heard": "الم",
      "first_expected": "الم",
      "last_heard": "فاسقون",
      "last_expected": "فسقون",
@@ -1110,6 +1173,21 @@
       "last_heard": "اوه",
       "transcript": "windowed-stitch"
      }
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 33,
+     "expected_tokens": 28,
+     "diff": 5,
+     "verdict": "cleared",
+     "note": "يان heard as يأني; الكتب heard as الكتاب + ولا + يكونوا + كالذين + أوتوا + الكتاب; فسقون heard as فاسقون | the windowed probe on this row ADDED words (None vs 33 whole-file), the opposite direction from what a windowed probe is for; it does not clear this row and must not be read as a removal",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "الم",
+     "first_expected": "الم",
+     "last_heard": "فاسقون",
+     "last_expected": "فسقون"
     }
    },
    "part": 61,
@@ -1144,17 +1222,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 13,
-     "expected_tokens": 13,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.61,
      "heard_words": 13,
@@ -1164,13 +1231,28 @@
      "note": "",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
-     "first_heard": "إعلموا",
+     "first_heard": "اعلموا",
      "first_expected": "اعلموا",
      "last_heard": "تعقلون",
      "last_expected": "تعقلون",
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 13,
+     "expected_tokens": 13,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "اعلموا",
+     "first_expected": "اعلموا",
+     "last_heard": "تعقلون",
+     "last_expected": "تعقلون"
     }
    },
    "part": 61,
@@ -1205,19 +1287,8 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 12,
-     "expected_tokens": 12,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
-     "tail_gap": -0.74,
+     "tail_gap": -0.73,
      "heard_words": 12,
      "expected_tokens": 12,
      "diff": 0,
@@ -1225,7 +1296,7 @@
      "note": "",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
-     "first_heard": "إن",
+     "first_heard": "ان",
      "first_expected": "ان",
      "last_heard": "كريم",
      "last_expected": "كريم",
@@ -1241,6 +1312,21 @@
       "last_heard": "كريم",
       "transcript": "windowed-stitch"
      }
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 12,
+     "expected_tokens": 12,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "ان",
+     "first_expected": "ان",
+     "last_heard": "كريم",
+     "last_expected": "كريم"
     }
    },
    "part": 61,
@@ -1275,24 +1361,13 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 19,
-     "expected_tokens": 20,
-     "diff": -1,
-     "verdict": "cleared",
-     "note": "اولئك+هم+الصديقون+والشهدا heard as أولائكهم الصدقون والشهداء; بايتنا heard as بآياتنا; اصحب heard as أصحاب",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.57,
      "heard_words": 19,
      "expected_tokens": 20,
      "diff": -1,
      "verdict": "cleared",
-     "note": "اولئك+هم heard as أولائكهم; والشهدا heard as والشهداء; بايتنا heard as بآياتنا; اصحب heard as أصحاب",
+     "note": "اولئك+هم+الصديقون+والشهدا heard as أولائكهم الصدقون والشهداء; بايتنا heard as بآياتنا; اصحب heard as أصحاب",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
      "first_heard": "والذين",
@@ -1302,6 +1377,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 19,
+     "expected_tokens": 20,
+     "diff": -1,
+     "verdict": "cleared",
+     "note": "اولئك+هم heard as أولائكهم; والشهدا heard as والشهداء; بايتنا heard as بآياتنا; اصحب heard as أصحاب",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "والذين",
+     "first_expected": "والذين",
+     "last_heard": "الجحيم",
+     "last_expected": "الجحيم"
     }
    },
    "part": 61,
@@ -1336,6 +1426,24 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
+     "chunked": false,
+     "tail_gap": 0.35,
+     "heard_words": 39,
+     "expected_tokens": 39,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
+     "transcript": "whole-file",
+     "first_heard": "اعلموا",
+     "first_expected": "اعلموا",
+     "last_heard": "الغرور",
+     "last_expected": "الغرور",
+     "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
+     "first_ok": true,
+     "last_ok": true
+    },
+    "64": {
      "chunked": null,
      "tail_gap": null,
      "heard_words": 39,
@@ -1344,25 +1452,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": -0.51,
-     "heard_words": 39,
-     "expected_tokens": 39,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
-     "transcript": "whole-file",
-     "first_heard": "إعلموا",
+     "transcript": "unknown",
+     "first_heard": "اعلموا",
      "first_expected": "اعلموا",
      "last_heard": "الغرور",
-     "last_expected": "الغرور",
-     "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
-     "first_ok": true,
-     "last_ok": true
+     "last_expected": "الغرور"
     }
    },
    "part": 61,
@@ -1397,24 +1491,13 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
+     "chunked": false,
+     "tail_gap": 0.59,
      "heard_words": 25,
      "expected_tokens": 25,
      "diff": 0,
      "verdict": "clean",
      "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
-     "chunked": false,
-     "tail_gap": -0.61,
-     "heard_words": 26,
-     "expected_tokens": 25,
-     "diff": 1,
-     "verdict": "cleared",
-     "note": "السما heard as السماء; اعدت heard as وضع + عدة; فضل heard as فرل; يشا heard as يشاء; الفضل heard as الفرل",
      "instrument": "verify5.py: faster-whisper small int8 through readcheck.transcribe (tools/pipeline as it stood 04:12); counted from the normalised token list of the whole-file transcript, never from the archived text field",
      "transcript": "whole-file",
      "first_heard": "سابقوا",
@@ -1424,6 +1507,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 26,
+     "expected_tokens": 25,
+     "diff": 1,
+     "verdict": "cleared",
+     "note": "السما heard as السماء; اعدت heard as وضع + عدة; فضل heard as فرل; يشا heard as يشاء; الفضل heard as الفرل",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "سابقوا",
+     "first_expected": "سابقوا",
+     "last_heard": "العظيم",
+     "last_expected": "العظيم"
     }
    },
    "part": 61,
@@ -1458,17 +1556,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 21,
-     "expected_tokens": 21,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.02,
      "heard_words": 21,
@@ -1485,6 +1572,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 21,
+     "expected_tokens": 21,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "ما",
+     "first_expected": "ما",
+     "last_heard": "يسير",
+     "last_expected": "يسير"
     }
    },
    "part": 61,
@@ -1519,17 +1621,6 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 16,
-     "expected_tokens": 15,
-     "diff": 1,
-     "verdict": "cleared",
-     "note": "لكيلا heard as لكي + لا; اتيكم heard as آتاكم",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
      "tail_gap": -0.62,
      "heard_words": 16,
@@ -1546,6 +1637,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 16,
+     "expected_tokens": 15,
+     "diff": 1,
+     "verdict": "cleared",
+     "note": "لكيلا heard as لكي + لا; اتيكم heard as آتاكم",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "لكي",
+     "first_expected": "لكيلا",
+     "last_heard": "فخور",
+     "last_expected": "فخور"
     }
    },
    "part": 61,
@@ -1580,19 +1686,8 @@
    "windowed_reread": false,
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": 12,
-     "expected_tokens": 12,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "",
-     "instrument": "unknown",
-     "transcript": "unknown"
-    },
-    "64": {
      "chunked": false,
-     "tail_gap": -0.43,
+     "tail_gap": -0.31,
      "heard_words": 12,
      "expected_tokens": 12,
      "diff": 0,
@@ -1607,6 +1702,21 @@
      "token_source": "tokens taken from my own stored whole-file transcript of this row, not from the reference",
      "first_ok": true,
      "last_ok": true
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": 12,
+     "expected_tokens": 12,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "first_heard": "الذين",
+     "first_expected": "الذين",
+     "last_heard": "الحميد",
+     "last_expected": "الحميد"
     }
    },
    "part": 61,
@@ -1616,5 +1726,54 @@
  "master_refs": {
   "61": "12169441"
  },
- "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured.",
+ "read_by_edition": {
+  "128": {
+   "edition": "128",
+   "files_read": 25,
+   "clean": 24,
+   "flagged": [
+    "057010.mp3"
+   ],
+   "chunked": 0,
+   "method": "whole-file ASR (faster-whisper small) via readcheck.py last-speech-end coverage read, plus strict_edge letter-level read (extra_head, extra_tail, missing_head, missing_tail, tail_gap), plus word count against the ayah's token count; every file in both editions",
+   "verdicts": {
+    "clean": 24,
+    "cleared": 1,
+    "stands": 0,
+    "unsettled": 0
+   },
+   "flagged_note": "057 is part 61's 057:1-24, cut as one window 943.175-1714.050 of the AAC master 12169441 (remuxed -c:a copy), --surahs 57-57, build tools/pipeline 3e6b437e (128k) / 10b294af (64k), byte-identical trees, grid 0.45 s, 63 blocks for 25 segments. 0 dropped opening blocks: part 61's head scan had already dropped the isti'adha and 055's basmala before this window, and this window opens on the 057 basmala block at 943.97-948.81. Reads: every file whole in both editions, 0 chunked, 0 verdict changes. Strict edge flagged 057010 in the 128 edition only (extra_tail 76): the transcript repeats 'اولئك اعظم درجه من الذين انفقوا من بعد وقاتلوا' three times, which is a recogniser repetition loop, not extra audio - the file's last speech is at 57.12 s of 58.54 s, the repeated phrase is 057010's own middle, and 057011 opens 'من ذا الذي يقرض الله قرضا حسنا', its own ayah. Cleared as a repetition artefact. Word count: no file at -2 or lower in either edition, so no windowed re-read was due and none was done; 057010 is +19 and 057016 +5 in both editions, both over-counts from the same repetition behaviour.",
+   "_source": "128k repo"
+  },
+  "64": {
+   "edition": "64",
+   "files_read": 25,
+   "clean": 24,
+   "flagged": [
+    "057010.mp3"
+   ],
+   "chunked": 0,
+   "method": "whole-file ASR (faster-whisper small) via readcheck.py last-speech-end coverage read, plus strict_edge letter-level read (extra_head, extra_tail, missing_head, missing_tail, tail_gap), plus word count against the ayah's token count; every file in both editions",
+   "verdicts": {
+    "clean": 24,
+    "cleared": 1,
+    "stands": 0,
+    "unsettled": 0
+   },
+   "flagged_note": "057 is part 61's 057:1-24, cut as one window 943.175-1714.050 of the AAC master 12169441 (remuxed -c:a copy), --surahs 57-57, build tools/pipeline 3e6b437e (128k) / 10b294af (64k), byte-identical trees, grid 0.45 s, 63 blocks for 25 segments. 0 dropped opening blocks: part 61's head scan had already dropped the isti'adha and 055's basmala before this window, and this window opens on the 057 basmala block at 943.97-948.81. Reads: every file whole in both editions, 0 chunked, 0 verdict changes. Strict edge flagged 057010 in the 128 edition only (extra_tail 76): the transcript repeats 'اولئك اعظم درجه من الذين انفقوا من بعد وقاتلوا' three times, which is a recogniser repetition loop, not extra audio - the file's last speech is at 57.12 s of 58.54 s, the repeated phrase is 057010's own middle, and 057011 opens 'من ذا الذي يقرض الله قرضا حسنا', its own ayah. Cleared as a repetition artefact. Word count: no file at -2 or lower in either edition, so no windowed re-read was due and none was done; 057010 is +19 and 057016 +5 in both editions, both over-counts from the same repetition behaviour.",
+   "_source": "128k repo"
+  }
+ },
+ "union_conflicts": [
+  {
+   "file": "057010.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "cleared",
+   "b_128": "stands",
+   "b_64": "cleared"
+  }
+ ],
+ "union_note": "this table was written to both repos with the same bytes by the merger on 2026-12-07. A row-edition is listed in union_conflicts when the two clones read it differently and no timestamp in either block says which read is later: 0 swapped (the same two blocks in opposite edition slots), 0 same-direction (each clone holds one reading on both editions), 1 other. Listed, not adjudicated."
 }

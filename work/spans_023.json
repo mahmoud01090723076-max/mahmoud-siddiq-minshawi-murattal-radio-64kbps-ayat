@@ -93,11 +93,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 4,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"بسم\" against reference \"بسم\", last word heard \"الرحيم\" against reference \"الرحيم\"; named pair, same spelling; whole-file pass",
+     "heard_words": 4,
+     "expected": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.08,
+     "first": "بسم",
+     "exp_first": "بسم",
+     "last": "الرحيم",
+     "exp_last": "الرحيم",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 4,
@@ -144,11 +155,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 3,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 3 against 3 reference tokens (diff +0); named pair: first word heard \"قد\" against reference \"قد\", last word heard \"المؤمنون\" against reference \"المؤمنون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 3,
+     "expected": 3,
+     "expected_tokens": 3,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.27,
+     "first": "قد",
+     "exp_first": "قد",
+     "last": "المؤمنون",
+     "exp_last": "المؤمنون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 3,
@@ -195,11 +217,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"الذين\" against reference \"الذين\", last word heard \"خاشعون\" against reference \"خشعون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.33,
+     "first": "الذين",
+     "exp_first": "الذين",
+     "last": "خاشعون",
+     "exp_last": "خشعون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -246,11 +279,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"معرضون\" against reference \"معرضون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.35,
+     "first": "والذين",
+     "exp_first": "والذين",
+     "last": "معرضون",
+     "exp_last": "معرضون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -297,11 +341,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 4,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"فاعلون\" against reference \"فعلون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 4,
+     "expected": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.4,
+     "first": "والذين",
+     "exp_first": "والذين",
+     "last": "فاعلون",
+     "exp_last": "فعلون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 4,
@@ -348,11 +403,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 4,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"حافظون\" against reference \"حفظون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 4,
+     "expected": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.12,
+     "first": "والذين",
+     "exp_first": "والذين",
+     "last": "حافظون",
+     "exp_last": "حفظون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 4,
@@ -399,11 +465,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"الا\" against reference \"الا\", last word heard \"ملومين\" against reference \"ملومين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.14,
+     "first": "الا",
+     "exp_first": "الا",
+     "last": "ملومين",
+     "exp_last": "ملومين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -450,13 +527,6 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 6,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -475,6 +545,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -503,11 +580,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"راعون\" against reference \"رعون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.1,
+     "first": "والذين",
+     "exp_first": "والذين",
+     "last": "راعون",
+     "exp_last": "رعون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -554,11 +642,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"يحافظون\" against reference \"يحافظون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.19,
+     "first": "والذين",
+     "exp_first": "والذين",
+     "last": "يحافظون",
+     "exp_last": "يحافظون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -605,11 +704,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 3,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 3 against 3 reference tokens (diff +0); named pair: first word heard \"اولئك\" against reference \"اولئك\", last word heard \"الوارثون\" against reference \"الورثون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 3,
+     "expected": 3,
+     "expected_tokens": 3,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.17,
+     "first": "اولئك",
+     "exp_first": "اولئك",
+     "last": "الوارثون",
+     "exp_last": "الورثون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 3,
@@ -656,11 +766,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"الذين\" against reference \"الذين\", last word heard \"خالدون\" against reference \"خلدون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 6,
+     "expected": 6,
+     "expected_tokens": 6,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.4,
+     "first": "الذين",
+     "exp_first": "الذين",
+     "last": "خالدون",
+     "exp_last": "خلدون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 6,
@@ -707,15 +828,24 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": null,
-     "expected_tokens": null,
-     "diff": null,
-     "verdict": "unexamined",
-     "note": "flagged by the read; all flags are recogniser spellings of correct words (023012 طين, 023029 وقل, 023068 افلم, 023091, 023097, others): first and last word match by skeleton; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "chunked": false,
+     "tail_gap": -0.24,
+     "heard_words": 6,
+     "expected_tokens": 7,
+     "diff": -1,
+     "verdict": "cleared",
+     "note": "count 6 against 7 reference tokens (diff -1), inside the -1..+4 shoulder; named pair: first word heard \"ولقد\" against reference \"ولقد\", last word heard \"منطين\" against reference \"طين\"; phrase test: the ayah's own 4 opening word(s) \"ولقد خلقنا الانسن من\" and its own 4 closing word(s) \"من سلله من طين\" are both present in the file's own head and tail on the consonant skeleton; whole-file pass",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "transcript": "whole-file",
+     "n": 6,
+     "expected": 7,
+     "first": "ولقد",
+     "exp_first": "ولقد",
+     "last": "منطين",
+     "exp_last": "طين",
+     "per_row_read": true,
+     "edition_block_verdict": "unexamined",
+     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say cleared"
     },
     "64": {
      "chunked": false,
@@ -764,11 +894,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"ثم\" against reference \"ثم\", last word heard \"مكين\" against reference \"مكين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 6,
+     "expected": 6,
+     "expected_tokens": 6,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.53,
+     "first": "ثم",
+     "exp_first": "ثم",
+     "last": "مكين",
+     "exp_last": "مكين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 6,
@@ -815,13 +956,6 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 19,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -854,7 +988,7 @@
         "t0": 5.0,
         "t1": 10.0,
         "n": 3,
-        "text": "تعلقتا فخلقنا العلقتا"
+        "text": "تعلقه فخلقنا العلقه"
        },
        {
         "t0": 10.0,
@@ -866,19 +1000,19 @@
         "t0": 15.0,
         "t1": 20.0,
         "n": 4,
-        "text": "اظاما فكسون العظام لحظه"
+        "text": "عظاما فكسون العظام لحق"
        },
        {
         "t0": 20.0,
         "t1": 25.0,
         "n": 2,
-        "text": "فكسون العظاه"
+        "text": "فكسون العضا"
        },
        {
         "t0": 25.0,
         "t1": 30.0,
         "n": 3,
-        "text": "ملحما ثم اشا"
+        "text": "ملحما ثم اشان"
        },
        {
         "t0": 35.52,
@@ -888,6 +1022,13 @@
        }
       ]
      }
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -916,11 +1057,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"ثم\" against reference \"ثم\", last word heard \"لميتون\" against reference \"لميتون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.44,
+     "first": "ثم",
+     "exp_first": "ثم",
+     "last": "لميتون",
+     "exp_last": "لميتون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -967,11 +1119,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"ثم\" against reference \"ثم\", last word heard \"تبعثون\" against reference \"تبعثون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.11,
+     "first": "ثم",
+     "exp_first": "ثم",
+     "last": "تبعثون",
+     "exp_last": "تبعثون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -1018,11 +1181,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"ولقد\" against reference \"ولقد\", last word heard \"غافلين\" against reference \"غفلين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.36,
+     "first": "ولقد",
+     "exp_first": "ولقد",
+     "last": "غافلين",
+     "exp_last": "غفلين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -1069,11 +1243,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 13,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 13 against 13 reference tokens (diff +0); named pair: first word heard \"وانزلنا\" against reference \"وانزلنا\", last word heard \"لقدرون\" against reference \"لقدرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 13,
+     "expected": 13,
+     "expected_tokens": 13,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.16,
+     "first": "وانزلنا",
+     "exp_first": "وانزلنا",
+     "last": "لقدرون",
+     "exp_last": "لقدرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 13,
@@ -1120,11 +1305,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 13,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 13 against 13 reference tokens (diff +0); named pair: first word heard \"فانشانا\" against reference \"فانشانا\", last word heard \"تاكلون\" against reference \"تاكلون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 13,
+     "expected": 13,
+     "expected_tokens": 13,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.12,
+     "first": "فانشانا",
+     "exp_first": "فانشانا",
+     "last": "تاكلون",
+     "exp_last": "تاكلون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 13,
@@ -1171,11 +1367,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 9,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"وشجره\" against reference \"وشجره\", last word heard \"للاكلين\" against reference \"للاكلين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 9,
+     "expected": 9,
+     "expected_tokens": 9,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.29,
+     "first": "وشجره",
+     "exp_first": "وشجره",
+     "last": "للاكلين",
+     "exp_last": "للاكلين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 9,
@@ -1222,21 +1429,14 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
-     "n": 17,
+     "n": 16,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "note": "count 17 against 15 reference tokens (diff +2), inside the -1..+4 shoulder; named pair: first word heard \"وان\" against reference \"وان\", last word heard \"تاكلون\" against reference \"تاكلون\"; named pair, same spelling; whole-file pass",
-     "heard_words": 17,
+     "note": "count 16 against 15 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"وان\" against reference \"وان\", last word heard \"تاكلون\" against reference \"تاكلون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 16,
      "expected": 15,
      "expected_tokens": 15,
-     "diff": 2,
+     "diff": 1,
      "chunked": false,
      "tail_gap": -0.14,
      "first": "وان",
@@ -1247,6 +1447,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -1275,11 +1482,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 4,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"وعليها\" against reference \"وعليها\", last word heard \"تحملون\" against reference \"تحملون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 4,
+     "expected": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.4,
+     "first": "وعليها",
+     "exp_first": "وعليها",
+     "last": "تحملون",
+     "exp_last": "تحملون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 4,
@@ -1326,13 +1544,6 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 17,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -1351,6 +1562,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -1379,11 +1597,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 26,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 26 against 26 reference tokens (diff +0); named pair: first word heard \"فقال\" against reference \"فقال\", last word heard \"الاولين\" against reference \"الاولين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 26,
+     "expected": 26,
+     "expected_tokens": 26,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.06,
+     "first": "فقال",
+     "exp_first": "فقال",
+     "last": "الاولين",
+     "exp_last": "الاولين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 26,
@@ -1430,11 +1659,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"حين\" against reference \"حين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.01,
+     "first": "ان",
+     "exp_first": "ان",
+     "last": "حين",
+     "exp_last": "حين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -1481,11 +1721,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"قال\" against reference \"قال\", last word heard \"كذبون\" against reference \"كذبون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.04,
+     "first": "قال",
+     "exp_first": "قال",
+     "last": "كذبون",
+     "exp_last": "كذبون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -1532,13 +1783,6 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 37,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -1589,13 +1833,13 @@
         "t0": 20.0,
         "t1": 25.0,
         "n": 4,
-        "text": "ايها من كل زوجين"
+        "text": "فيها من كل زوجين"
        },
        {
         "t0": 25.0,
         "t1": 30.0,
-        "n": 1,
-        "text": "فسلوكفيها"
+        "n": 2,
+        "text": "فسلوك فيه"
        },
        {
         "t0": 50.57,
@@ -1605,6 +1849,13 @@
        }
       ]
      }
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -1633,11 +1884,22 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 15,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 15 against 15 reference tokens (diff +0); named pair: first word heard \"فاذا\" against reference \"فاذا\", last word heard \"الظالمين\" against reference \"الظلمين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 15,
+     "expected": 15,
+     "expected_tokens": 15,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.29,
+     "first": "فاذا",
+     "exp_first": "فاذا",
+     "last": "الظالمين",
+     "exp_last": "الظلمين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 15,
@@ -1684,15 +1946,24 @@
    "master": "11483203",
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": null,
-     "expected_tokens": null,
-     "diff": null,
-     "verdict": "unexamined",
-     "note": "flagged by the read; all flags are recogniser spellings of correct words (023012 طين, 023029 وقل, 023068 افلم, 023091, 023097, others): first and last word match by skeleton; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "chunked": false,
+     "tail_gap": -0.29,
+     "heard_words": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"وقر\" against reference \"وقل\", last word heard \"المنزلين\" against reference \"المنزلين\"; phrase test: the ayah's own 4 opening word(s) \"وقل رب انزلني منزلا\" and its own 4 closing word(s) \"مباركا وانت خير المنزلين\" are both present in the file's own head and tail on the consonant skeleton; one letter of slack on the head; whole-file pass",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "transcript": "whole-file",
+     "n": 8,
+     "expected": 8,
+     "first": "وقر",
+     "exp_first": "وقل",
+     "last": "المنزلين",
+     "exp_last": "المنزلين",
+     "per_row_read": true,
+     "edition_block_verdict": "unexamined",
+     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say clean"
     },
     "64": {
      "chunked": false,
@@ -1741,11 +2012,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"لمبتلين\" against reference \"لمبتلين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.29,
+     "first": "ان",
+     "exp_first": "ان",
+     "last": "لمبتلين",
+     "exp_last": "لمبتلين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -1792,11 +2074,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"ثم\" against reference \"ثم\", last word heard \"اخرين\" against reference \"اخرين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 6,
+     "expected": 6,
+     "expected_tokens": 6,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.44,
+     "first": "ثم",
+     "exp_first": "ثم",
+     "last": "اخرين",
+     "exp_last": "اخرين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 6,
@@ -1843,11 +2136,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 14,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 14 against 14 reference tokens (diff +0); named pair: first word heard \"فارسلنا\" against reference \"فارسلنا\", last word heard \"تتقون\" against reference \"تتقون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 14,
+     "expected": 14,
+     "expected_tokens": 14,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.51,
+     "first": "فارسلنا",
+     "exp_first": "فارسلنا",
+     "last": "تتقون",
+     "exp_last": "تتقون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 14,
@@ -1894,11 +2198,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 25,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 25 against 25 reference tokens (diff +0); named pair: first word heard \"وقال\" against reference \"وقال\", last word heard \"تشربون\" against reference \"تشربون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 25,
+     "expected": 25,
+     "expected_tokens": 25,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.28,
+     "first": "وقال",
+     "exp_first": "وقال",
+     "last": "تشربون",
+     "exp_last": "تشربون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 25,
@@ -1945,11 +2260,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"ولئن\" against reference \"ولئن\", last word heard \"لخاسرون\" against reference \"لخسرون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.0,
+     "first": "ولئن",
+     "exp_first": "ولئن",
+     "last": "لخاسرون",
+     "exp_last": "لخسرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -1996,11 +2322,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 9,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"ايعدكم\" against reference \"ايعدكم\", last word heard \"مخرجون\" against reference \"مخرجون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 9,
+     "expected": 9,
+     "expected_tokens": 9,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.57,
+     "first": "ايعدكم",
+     "exp_first": "ايعدكم",
+     "last": "مخرجون",
+     "exp_last": "مخرجون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 9,
@@ -2047,11 +2384,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 4,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"هيها\" against reference \"هيهات\", last word heard \"عدون\" against reference \"توعدون\"; phrase test: the ayah's own 4 opening word(s) \"هيهات هيهات لما توعدون\" and its own 4 closing word(s) \"هيهات هيهات لما توعدون\" are both present in the file's own head and tail on the consonant skeleton; whole-file pass",
+     "heard_words": 4,
+     "expected": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.15,
+     "first": "هيها",
+     "exp_first": "هيهات",
+     "last": "عدون",
+     "exp_last": "توعدون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 4,
@@ -2098,11 +2446,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"بمبعوثين\" against reference \"بمبعوثين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.32,
+     "first": "ان",
+     "exp_first": "ان",
+     "last": "بمبعوثين",
+     "exp_last": "بمبعوثين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -2149,11 +2508,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 12,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 12 against 12 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"بمؤمنين\" against reference \"بمؤمنين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 12,
+     "expected": 12,
+     "expected_tokens": 12,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.48,
+     "first": "ان",
+     "exp_first": "ان",
+     "last": "بمؤمنين",
+     "exp_last": "بمؤمنين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 12,
@@ -2200,11 +2570,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"قال\" against reference \"قال\", last word heard \"كذبون\" against reference \"كذبون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.17,
+     "first": "قال",
+     "exp_first": "قال",
+     "last": "كذبون",
+     "exp_last": "كذبون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -2251,11 +2632,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"قال\" against reference \"قال\", last word heard \"نادمين\" against reference \"ندمين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.17,
+     "first": "قال",
+     "exp_first": "قال",
+     "last": "نادمين",
+     "exp_last": "ندمين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -2302,11 +2694,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"فاخذتهم\" against reference \"فاخذتهم\", last word heard \"الظالمين\" against reference \"الظلمين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.15,
+     "first": "فاخذتهم",
+     "exp_first": "فاخذتهم",
+     "last": "الظالمين",
+     "exp_last": "الظلمين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -2353,11 +2756,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"ثم\" against reference \"ثم\", last word heard \"اخرين\" against reference \"اخرين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 6,
+     "expected": 6,
+     "expected_tokens": 6,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.2,
+     "first": "ثم",
+     "exp_first": "ثم",
+     "last": "اخرين",
+     "exp_last": "اخرين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 6,
@@ -2404,11 +2818,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"ما\" against reference \"ما\", last word heard \"يستاخرون\" against reference \"يستخرون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.1,
+     "first": "ما",
+     "exp_first": "ما",
+     "last": "يستاخرون",
+     "exp_last": "يستخرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -2455,13 +2880,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 18,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -2480,6 +2898,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -2508,11 +2933,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"ثم\" against reference \"ثم\", last word heard \"مبين\" against reference \"مبين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.38,
+     "first": "ثم",
+     "exp_first": "ثم",
+     "last": "مبين",
+     "exp_last": "مبين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -2559,11 +2995,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"الا\" against reference \"الي\", last word heard \"عالين\" against reference \"عالين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.21,
+     "first": "الا",
+     "exp_first": "الي",
+     "last": "عالين",
+     "exp_last": "عالين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -2610,13 +3057,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 9,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -2635,6 +3075,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -2663,11 +3110,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 4,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"فكذبوهما\" against reference \"فكذبوهما\", last word heard \"المهلكين\" against reference \"المهلكين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 4,
+     "expected": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.24,
+     "first": "فكذبوهما",
+     "exp_first": "فكذبوهما",
+     "last": "المهلكين",
+     "exp_last": "المهلكين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 4,
@@ -2714,11 +3172,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"ولقد\" against reference \"ولقد\", last word heard \"يهتدون\" against reference \"يهتدون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 6,
+     "expected": 6,
+     "expected_tokens": 6,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.38,
+     "first": "ولقد",
+     "exp_first": "ولقد",
+     "last": "يهتدون",
+     "exp_last": "يهتدون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 6,
@@ -2765,11 +3234,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 11,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 11 against 11 reference tokens (diff +0); named pair: first word heard \"وجعلنا\" against reference \"وجعلنا\", last word heard \"ومعين\" against reference \"ومعين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 11,
+     "expected": 11,
+     "expected_tokens": 11,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.14,
+     "first": "وجعلنا",
+     "exp_first": "وجعلنا",
+     "last": "ومعين",
+     "exp_last": "ومعين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 11,
@@ -2816,13 +3296,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 12,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -2841,6 +3314,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -2869,11 +3349,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"وان\" against reference \"وان\", last word heard \"فاتقون\" against reference \"فاتقون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.02,
+     "first": "وان",
+     "exp_first": "وان",
+     "last": "فاتقون",
+     "exp_last": "فاتقون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -2920,11 +3411,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 9,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"فتقطعوا\" against reference \"فتقطعوا\", last word heard \"فرحون\" against reference \"فرحون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 9,
+     "expected": 9,
+     "expected_tokens": 9,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.45,
+     "first": "فتقطعوا",
+     "exp_first": "فتقطعوا",
+     "last": "فرحون",
+     "exp_last": "فرحون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 9,
@@ -2971,11 +3473,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"فذرهم\" against reference \"فذرهم\", last word heard \"حين\" against reference \"حين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.17,
+     "first": "فذرهم",
+     "exp_first": "فذرهم",
+     "last": "حين",
+     "exp_last": "حين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -3022,13 +3535,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 9,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -3047,6 +3553,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -3075,11 +3588,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"نسارع\" against reference \"نسارع\", last word heard \"يشعرون\" against reference \"يشعرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.37,
+     "first": "نسارع",
+     "exp_first": "نسارع",
+     "last": "يشعرون",
+     "exp_last": "يشعرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -3126,11 +3650,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"مشفقون\" against reference \"مشفقون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.01,
+     "first": "ان",
+     "exp_first": "ان",
+     "last": "مشفقون",
+     "exp_last": "مشفقون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -3177,11 +3712,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"يؤمنون\" against reference \"يؤمنون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.19,
+     "first": "والذين",
+     "exp_first": "والذين",
+     "last": "يؤمنون",
+     "exp_last": "يؤمنون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -3228,11 +3774,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"يشركون\" against reference \"يشركون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.31,
+     "first": "والذين",
+     "exp_first": "والذين",
+     "last": "يشركون",
+     "exp_last": "يشركون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -3279,11 +3836,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"راجعون\" against reference \"رجعون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.48,
+     "first": "والذين",
+     "exp_first": "والذين",
+     "last": "راجعون",
+     "exp_last": "رجعون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -3330,11 +3898,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"اولئك\" against reference \"اولئك\", last word heard \"سابقون\" against reference \"سبقون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.25,
+     "first": "اولئك",
+     "exp_first": "اولئك",
+     "last": "سابقون",
+     "exp_last": "سبقون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -3381,11 +3960,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 12,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 12 against 12 reference tokens (diff +0); named pair: first word heard \"ولا\" against reference \"ولا\", last word heard \"يظلمون\" against reference \"يظلمون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 12,
+     "expected": 12,
+     "expected_tokens": 12,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.17,
+     "first": "ولا",
+     "exp_first": "ولا",
+     "last": "يظلمون",
+     "exp_last": "يظلمون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 12,
@@ -3432,11 +4022,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 14,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 14 against 14 reference tokens (diff +0); named pair: first word heard \"بل\" against reference \"بل\", last word heard \"عاملون\" against reference \"عملون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 14,
+     "expected": 14,
+     "expected_tokens": 14,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.3,
+     "first": "بل",
+     "exp_first": "بل",
+     "last": "عاملون",
+     "exp_last": "عملون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 14,
@@ -3483,11 +4084,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"حتي\" against reference \"حتي\", last word heard \"يجارون\" against reference \"يجرون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.43,
+     "first": "حتي",
+     "exp_first": "حتي",
+     "last": "يجارون",
+     "exp_last": "يجرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -3534,11 +4146,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"لا\" against reference \"لا\", last word heard \"تنصرون\" against reference \"تنصرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.16,
+     "first": "لا",
+     "exp_first": "لا",
+     "last": "تنصرون",
+     "exp_last": "تنصرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -3585,11 +4208,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 9,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"قد\" against reference \"قد\", last word heard \"تنكصون\" against reference \"تنكصون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 9,
+     "expected": 9,
+     "expected_tokens": 9,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.23,
+     "first": "قد",
+     "exp_first": "قد",
+     "last": "تنكصون",
+     "exp_last": "تنكصون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 9,
@@ -3636,11 +4270,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 4,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"مستكبرين\" against reference \"مستكبرين\", last word heard \"تهجرون\" against reference \"تهجرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 4,
+     "expected": 4,
+     "expected_tokens": 4,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.42,
+     "first": "مستكبرين",
+     "exp_first": "مستكبرين",
+     "last": "تهجرون",
+     "exp_last": "تهجرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 4,
@@ -3687,15 +4332,24 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": null,
-     "expected_tokens": null,
-     "diff": null,
-     "verdict": "unexamined",
-     "note": "flagged by the read; all flags are recogniser spellings of correct words (023012 طين, 023029 وقل, 023068 افلم, 023091, 023097, others): first and last word match by skeleton; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "chunked": false,
+     "tail_gap": -0.2,
+     "heard_words": 11,
+     "expected_tokens": 10,
+     "diff": 1,
+     "verdict": "cleared",
+     "note": "count 11 against 10 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"اف\" against reference \"افلم\", last word heard \"الاولين\" against reference \"الاولين\"; phrase test: the ayah's own 4 opening word(s) \"افلم يدبروا القول ام\" and its own 4 closing word(s) \"لم يات اباهم الاولين\" are both present in the file's own head and tail on the consonant skeleton; whole-file pass",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "transcript": "whole-file",
+     "n": 11,
+     "expected": 10,
+     "first": "اف",
+     "exp_first": "افلم",
+     "last": "الاولين",
+     "exp_last": "الاولين",
+     "per_row_read": true,
+     "edition_block_verdict": "unexamined",
+     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say cleared"
     },
     "64": {
      "chunked": false,
@@ -3744,11 +4398,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"ام\" against reference \"ام\", last word heard \"منكرون\" against reference \"منكرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.49,
+     "first": "ام",
+     "exp_first": "ام",
+     "last": "منكرون",
+     "exp_last": "منكرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -3795,11 +4460,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"ام\" against reference \"ام\", last word heard \"كارهون\" against reference \"كرهون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.28,
+     "first": "ام",
+     "exp_first": "ام",
+     "last": "كارهون",
+     "exp_last": "كرهون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -3846,11 +4522,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 16,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 16 against 16 reference tokens (diff +0); named pair: first word heard \"ولو\" against reference \"ولو\", last word heard \"معرضون\" against reference \"معرضون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 16,
+     "expected": 16,
+     "expected_tokens": 16,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": 0.23,
+     "first": "ولو",
+     "exp_first": "ولو",
+     "last": "معرضون",
+     "exp_last": "معرضون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 16,
@@ -3897,11 +4584,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 9,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"ام\" against reference \"ام\", last word heard \"الرازقين\" against reference \"الرزقين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 9,
+     "expected": 9,
+     "expected_tokens": 9,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.19,
+     "first": "ام",
+     "exp_first": "ام",
+     "last": "الرازقين",
+     "exp_last": "الرزقين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 9,
@@ -3948,11 +4646,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"وانك\" against reference \"وانك\", last word heard \"مستقيم\" against reference \"مستقيم\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.21,
+     "first": "وانك",
+     "exp_first": "وانك",
+     "last": "مستقيم",
+     "exp_last": "مستقيم",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -3999,11 +4708,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"وان\" against reference \"وان\", last word heard \"لناكبون\" against reference \"لنكبون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.32,
+     "first": "وان",
+     "exp_first": "وان",
+     "last": "لناكبون",
+     "exp_last": "لنكبون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -4050,11 +4770,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 11,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 11 against 11 reference tokens (diff +0); named pair: first word heard \"ولو\" against reference \"ولو\", last word heard \"يعمهون\" against reference \"يعمهون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 11,
+     "expected": 11,
+     "expected_tokens": 11,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.18,
+     "first": "ولو",
+     "exp_first": "ولو",
+     "last": "يعمهون",
+     "exp_last": "يعمهون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 11,
@@ -4101,11 +4832,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"ولقد\" against reference \"ولقد\", last word heard \"يتضرعون\" against reference \"يتضرعون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.04,
+     "first": "ولقد",
+     "exp_first": "ولقد",
+     "last": "يتضرعون",
+     "exp_last": "يتضرعون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -4152,11 +4894,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 12,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 12 against 12 reference tokens (diff +0); named pair: first word heard \"حتي\" against reference \"حتي\", last word heard \"مبلسون\" against reference \"مبلسون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 12,
+     "expected": 12,
+     "expected_tokens": 12,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.15,
+     "first": "حتي",
+     "exp_first": "حتي",
+     "last": "مبلسون",
+     "exp_last": "مبلسون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 12,
@@ -4203,11 +4956,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"وهو\" against reference \"وهو\", last word heard \"تشكون\" against reference \"تشكرون\"; phrase test: the ayah's own 4 opening word(s) \"وهو الذي انشا لكم\" and its own 4 closing word(s) \"والافده قليلا ما تشكرون\" are both present in the file's own head and tail on the consonant skeleton; one letter of slack on the tail; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.19,
+     "first": "وهو",
+     "exp_first": "وهو",
+     "last": "تشكون",
+     "exp_last": "تشكرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -4254,11 +5018,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"وهو\" against reference \"وهو\", last word heard \"تحشرون\" against reference \"تحشرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.13,
+     "first": "وهو",
+     "exp_first": "وهو",
+     "last": "تحشرون",
+     "exp_last": "تحشرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -4305,11 +5080,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"وهو\" against reference \"وهو\", last word heard \"تعقلون\" against reference \"تعقلون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.19,
+     "first": "وهو",
+     "exp_first": "وهو",
+     "last": "تعقلون",
+     "exp_last": "تعقلون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -4356,13 +5142,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 5,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -4381,6 +5160,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -4409,11 +5195,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"قالوا\" against reference \"قالوا\", last word heard \"لمبعوثون\" against reference \"لمبعوثون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.45,
+     "first": "قالوا",
+     "exp_first": "قالوا",
+     "last": "لمبعوثون",
+     "exp_last": "لمبعوثون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -4460,11 +5257,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 12,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 12 against 12 reference tokens (diff +0); named pair: first word heard \"لقد\" against reference \"لقد\", last word heard \"الاولين\" against reference \"الاولين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 12,
+     "expected": 12,
+     "expected_tokens": 12,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.5,
+     "first": "لقد",
+     "exp_first": "لقد",
+     "last": "الاولين",
+     "exp_last": "الاولين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 12,
@@ -4511,11 +5319,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"قل\" against reference \"قل\", last word heard \"تعلمون\" against reference \"تعلمون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.01,
+     "first": "قل",
+     "exp_first": "قل",
+     "last": "تعلمون",
+     "exp_last": "تعلمون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -4562,11 +5381,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"سيقولون\" against reference \"سيقولون\", last word heard \"تذكرون\" against reference \"تذكرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.31,
+     "first": "سيقولون",
+     "exp_first": "سيقولون",
+     "last": "تذكرون",
+     "exp_last": "تذكرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -4613,13 +5443,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 7,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -4638,6 +5461,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -4666,11 +5496,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"سيقولون\" against reference \"سيقولون\", last word heard \"تتقون\" against reference \"تتقون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.39,
+     "first": "سيقولون",
+     "exp_first": "سيقولون",
+     "last": "تتقون",
+     "exp_last": "تتقون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -4717,11 +5558,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 14,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 14 against 14 reference tokens (diff +0); named pair: first word heard \"قل\" against reference \"قل\", last word heard \"تعلمون\" against reference \"تعلمون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 14,
+     "expected": 14,
+     "expected_tokens": 14,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.42,
+     "first": "قل",
+     "exp_first": "قل",
+     "last": "تعلمون",
+     "exp_last": "تعلمون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 14,
@@ -4768,11 +5620,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"سيقولون\" against reference \"سيقولون\", last word heard \"تسحرون\" against reference \"تسحرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.28,
+     "first": "سيقولون",
+     "exp_first": "سيقولون",
+     "last": "تسحرون",
+     "exp_last": "تسحرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -4819,11 +5682,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"بل\" against reference \"بل\", last word heard \"لكاذبون\" against reference \"لكذبون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.22,
+     "first": "بل",
+     "exp_first": "بل",
+     "last": "لكاذبون",
+     "exp_last": "لكذبون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -4870,15 +5744,24 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": null,
-     "expected_tokens": null,
-     "diff": null,
-     "verdict": "unexamined",
-     "note": "flagged by the read; all flags are recogniser spellings of correct words (023012 طين, 023029 وقل, 023068 افلم, 023091, 023097, others): first and last word match by skeleton; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "chunked": false,
+     "tail_gap": -0.47,
+     "heard_words": 24,
+     "expected_tokens": 24,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 24 against 24 reference tokens (diff +0); named pair: first word heard \"متخذ\" against reference \"ما\", last word heard \"يصفون\" against reference \"يصفون\"; phrase test: the ayah's own 4 opening word(s) \"ما اتخذ الله من\" and its own 4 closing word(s) \"سبحن الله عما يصفون\" are both present in the file's own head and tail on the consonant skeleton; whole-file pass",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "transcript": "whole-file",
+     "n": 24,
+     "expected": 24,
+     "first": "متخذ",
+     "exp_first": "ما",
+     "last": "يصفون",
+     "exp_last": "يصفون",
+     "per_row_read": true,
+     "edition_block_verdict": "unexamined",
+     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say clean"
     },
     "64": {
      "chunked": false,
@@ -4927,21 +5810,14 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
-     "n": 7,
-     "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "note": "count 7 against 6 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"عالم\" against reference \"علم\", last word heard \"يشركون\" against reference \"يشركون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 7,
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"عالم\" against reference \"علم\", last word heard \"يشركون\" against reference \"يشركون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 6,
      "expected": 6,
      "expected_tokens": 6,
-     "diff": 1,
+     "diff": 0,
      "chunked": false,
      "tail_gap": 0.1,
      "first": "عالم",
@@ -4949,9 +5825,14 @@
      "last": "يشركون",
      "exp_last": "يشركون",
      "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "clean",
-     "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+     "per_row_read": true
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -4980,11 +5861,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"قل\" against reference \"قل\", last word heard \"يعدون\" against reference \"يوعدون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 6,
+     "expected": 6,
+     "expected_tokens": 6,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.23,
+     "first": "قل",
+     "exp_first": "قل",
+     "last": "يعدون",
+     "exp_last": "يوعدون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 6,
@@ -5031,11 +5923,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"ربي\" against reference \"رب\", last word heard \"الظالمين\" against reference \"الظلمين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 6,
+     "expected": 6,
+     "expected_tokens": 6,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.44,
+     "first": "ربي",
+     "exp_first": "رب",
+     "last": "الظالمين",
+     "exp_last": "الظلمين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 6,
@@ -5082,11 +5985,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"وانا\" against reference \"وانا\", last word heard \"لقادرون\" against reference \"لقدرون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.27,
+     "first": "وانا",
+     "exp_first": "وانا",
+     "last": "لقادرون",
+     "exp_last": "لقدرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -5133,11 +6047,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 9,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"ادفع\" against reference \"ادفع\", last word heard \"يصفون\" against reference \"يصفون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 9,
+     "expected": 9,
+     "expected_tokens": 9,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.54,
+     "first": "ادفع",
+     "exp_first": "ادفع",
+     "last": "يصفون",
+     "exp_last": "يصفون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 9,
@@ -5184,15 +6109,24 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": null,
-     "expected_tokens": null,
-     "diff": null,
-     "verdict": "unexamined",
-     "note": "flagged by the read; all flags are recogniser spellings of correct words (023012 طين, 023029 وقل, 023068 افلم, 023091, 023097, others): first and last word match by skeleton; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "chunked": false,
+     "tail_gap": -0.1,
+     "heard_words": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "verdict": "clean",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"وقر\" against reference \"وقل\", last word heard \"الشياطين\" against reference \"الشيطين\"; phrase test: the ayah's own 4 opening word(s) \"وقل رب اعوذ بك\" and its own 4 closing word(s) \"بك من همزت الشيطين\" are both present in the file's own head and tail on the consonant skeleton; one letter of slack on the head; whole-file pass",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "transcript": "whole-file",
+     "n": 7,
+     "expected": 7,
+     "first": "وقر",
+     "exp_first": "وقل",
+     "last": "الشياطين",
+     "exp_last": "الشيطين",
+     "per_row_read": true,
+     "edition_block_verdict": "unexamined",
+     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say clean"
     },
     "64": {
      "n": 7,
@@ -5239,11 +6173,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"واعوذ\" against reference \"واعوذ\", last word heard \"يحضرون\" against reference \"يحضرون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.26,
+     "first": "واعوذ",
+     "exp_first": "واعوذ",
+     "last": "يحضرون",
+     "exp_last": "يحضرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -5290,11 +6235,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"حتي\" against reference \"حتي\", last word heard \"رجعون\" against reference \"ارجعون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.12,
+     "first": "حتي",
+     "exp_first": "حتي",
+     "last": "رجعون",
+     "exp_last": "ارجعون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -5341,11 +6297,24 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "n": 15,
+     "verdict": "cleared",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 15 against 16 reference tokens (diff -1), inside the -1..+4 shoulder; named pair: first word heard \"لعلي\" against reference \"لعلي\", last word heard \"يبعثون\" against reference \"يبعثون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 15,
+     "expected": 16,
+     "expected_tokens": 16,
+     "diff": -1,
+     "chunked": false,
+     "tail_gap": -0.45,
+     "first": "لعلي",
+     "exp_first": "لعلي",
+     "last": "يبعثون",
+     "exp_last": "يبعثون",
+     "transcript": "whole-file",
+     "per_row_read": true,
+     "edition_block_verdict": "clean",
+     "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
      "n": 16,
@@ -5392,13 +6361,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 9,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -5417,6 +6379,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -5445,11 +6414,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 6,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"فمن\" against reference \"فمن\", last word heard \"المفلحون\" against reference \"المفلحون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 6,
+     "expected": 6,
+     "expected_tokens": 6,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.22,
+     "first": "فمن",
+     "exp_first": "فمن",
+     "last": "المفلحون",
+     "exp_last": "المفلحون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 6,
@@ -5496,11 +6476,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 10,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"ومن\" against reference \"ومن\", last word heard \"مخالدون\" against reference \"خلدون\"; phrase test: the ayah's own 4 opening word(s) \"ومن خفت موزينه فاولئك\" and its own 4 closing word(s) \"انفسهم في جهنم خلدون\" are both present in the file's own head and tail on the consonant skeleton; one letter of slack on the head; whole-file pass",
+     "heard_words": 10,
+     "expected": 10,
+     "expected_tokens": 10,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.08,
+     "first": "ومن",
+     "exp_first": "ومن",
+     "last": "مخالدون",
+     "exp_last": "خلدون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 10,
@@ -5547,13 +6538,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 7,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -5563,7 +6547,7 @@
      "expected_tokens": 6,
      "diff": 1,
      "chunked": false,
-     "tail_gap": -0.02,
+     "tail_gap": -0.32,
      "first": "تلفح",
      "exp_first": "تلفح",
      "last": "كالحون",
@@ -5572,6 +6556,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -5600,31 +6591,29 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
-     "n": 9,
-     "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "note": "count 9 against 8 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"هل\" against reference \"الم\", last word heard \"تكذبون\" against reference \"تكذبون\"; phrase test: the ayah's own 3 opening word(s) \"الم تكن ايتي\" and its own 4 closing word(s) \"عليكم فكنتم بها تكذبون\" are both present in the file's own head and tail on the consonant skeleton; one letter of slack on the tail; whole-file pass",
-     "heard_words": 9,
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"الم\" against reference \"الم\", last word heard \"تكذبون\" against reference \"تكذبون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
      "expected": 8,
      "expected_tokens": 8,
-     "diff": 1,
+     "diff": 0,
      "chunked": false,
      "tail_gap": -0.39,
-     "first": "هل",
+     "first": "الم",
      "exp_first": "الم",
      "last": "تكذبون",
      "exp_last": "تكذبون",
      "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "clean",
-     "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+     "per_row_read": true
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -5653,11 +6642,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"قالوا\" against reference \"قالوا\", last word heard \"ضالين\" against reference \"ضالين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.2,
+     "first": "قالوا",
+     "exp_first": "قالوا",
+     "last": "ضالين",
+     "exp_last": "ضالين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -5704,11 +6704,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"ربنا\" against reference \"ربنا\", last word heard \"ظالمون\" against reference \"ظلمون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.42,
+     "first": "ربنا",
+     "exp_first": "ربنا",
+     "last": "ظالمون",
+     "exp_last": "ظلمون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -5755,11 +6766,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 5,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 5 against 5 reference tokens (diff +0); named pair: first word heard \"قال\" against reference \"قال\", last word heard \"تكلمون\" against reference \"تكلمون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 5,
+     "expected": 5,
+     "expected_tokens": 5,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.36,
+     "first": "قال",
+     "exp_first": "قال",
+     "last": "تكلمون",
+     "exp_last": "تكلمون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 5,
@@ -5806,11 +6828,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 14,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 14 against 14 reference tokens (diff +0); named pair: first word heard \"انه\" against reference \"انه\", last word heard \"الراحمين\" against reference \"الرحمين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 14,
+     "expected": 14,
+     "expected_tokens": 14,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.41,
+     "first": "انه",
+     "exp_first": "انه",
+     "last": "الراحمين",
+     "exp_last": "الرحمين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 14,
@@ -5857,13 +6890,6 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
-    },
-    "64": {
      "n": 9,
      "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -5882,6 +6908,13 @@
      "per_row_read": true,
      "edition_block_verdict": "clean",
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
+    },
+    "64": {
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 119, clean 115, flagged 4; block method: ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 4 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 115 equals 119 minus 4).",
+     "edition_block": true
     }
    }
   },
@@ -5910,11 +6943,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"اني\" against reference \"اني\", last word heard \"الفائزون\" against reference \"الفائزون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.77,
+     "first": "اني",
+     "exp_first": "اني",
+     "last": "الفائزون",
+     "exp_last": "الفائزون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -5961,11 +7005,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"قال\" against reference \"قل\", last word heard \"سنين\" against reference \"سنين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.19,
+     "first": "قال",
+     "exp_first": "قل",
+     "last": "سنين",
+     "exp_last": "سنين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -6012,11 +7067,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"قالوا\" against reference \"قالوا\", last word heard \"العادين\" against reference \"العادين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.09,
+     "first": "قالوا",
+     "exp_first": "قالوا",
+     "last": "العادين",
+     "exp_last": "العادين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -6063,11 +7129,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 9,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"قال\" against reference \"قل\", last word heard \"تعلمون\" against reference \"تعلمون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 9,
+     "expected": 9,
+     "expected_tokens": 9,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.21,
+     "first": "قال",
+     "exp_first": "قل",
+     "last": "تعلمون",
+     "exp_last": "تعلمون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 9,
@@ -6114,11 +7191,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 8,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"افحسبتم\" against reference \"افحسبتم\", last word heard \"ترجعون\" against reference \"ترجعون\"; named pair, same spelling; whole-file pass",
+     "heard_words": 8,
+     "expected": 8,
+     "expected_tokens": 8,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.2,
+     "first": "افحسبتم",
+     "exp_first": "افحسبتم",
+     "last": "ترجعون",
+     "exp_last": "ترجعون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 8,
@@ -6165,11 +7253,24 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
-     "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "n": 10,
+     "verdict": "cleared",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 10 against 11 reference tokens (diff -1), inside the -1..+4 shoulder; named pair: first word heard \"فتعالي\" against reference \"فتعلي\", last word heard \"الكريم\" against reference \"الكريم\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 10,
+     "expected": 11,
+     "expected_tokens": 11,
+     "diff": -1,
+     "chunked": false,
+     "tail_gap": -0.38,
+     "first": "فتعالي",
+     "exp_first": "فتعلي",
+     "last": "الكريم",
+     "exp_last": "الكريم",
+     "transcript": "whole-file",
+     "per_row_read": true,
+     "edition_block_verdict": "clean",
+     "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
      "n": 11,
@@ -6216,11 +7317,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 18,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 18 against 18 reference tokens (diff +0); named pair: first word heard \"ومن\" against reference \"ومن\", last word heard \"الكافرون\" against reference \"الكفرون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
+     "heard_words": 18,
+     "expected": 18,
+     "expected_tokens": 18,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.4,
+     "first": "ومن",
+     "exp_first": "ومن",
+     "last": "الكافرون",
+     "exp_last": "الكفرون",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 18,
@@ -6267,11 +7379,22 @@
    "master": "11483196",
    "read_counts": {
     "128": {
-     "n": null,
+     "n": 7,
      "verdict": "clean",
-     "instrument": "edition block read_128 of this table: files_read 119, clean 114, flagged 5; block method: ",
-     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 5 flagged files and the block closes (files_read 119 equals the 119 rows in this table, clean 114 equals 119 minus 5).",
-     "edition_block": true
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
+     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"وقل\" against reference \"وقل\", last word heard \"الرحمين\" against reference \"الرحمين\"; named pair, same spelling; whole-file pass",
+     "heard_words": 7,
+     "expected": 7,
+     "expected_tokens": 7,
+     "diff": 0,
+     "chunked": false,
+     "tail_gap": -0.6,
+     "first": "وقل",
+     "exp_first": "وقل",
+     "last": "الرحمين",
+     "exp_last": "الرحمين",
+     "transcript": "whole-file",
+     "per_row_read": true
     },
     "64": {
      "n": 7,
@@ -6295,15 +7418,16 @@
   }
  ],
  "read": {
-  "edition": "64",
+  "edition": "128",
   "reader": "repo readcheck.read_file/last_speech (pipeline 09b3ba5) via wrapper adding first/last-word match and word counts",
   "files_read": 119,
-  "clean": 115,
+  "clean": 114,
   "flagged": [
    "023012.mp3",
    "023029.mp3",
    "023068.mp3",
-   "023091.mp3"
+   "023091.mp3",
+   "023097.mp3"
   ],
   "chunked_by_reader": 0,
   "verdict_changed": 0,
@@ -6472,5 +7596,993 @@
   "38": "11483203",
   "39": "11483196"
  },
- "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured.",
+ "read_by_edition": {
+  "128": {
+   "edition": "128",
+   "reader": "repo readcheck.read_file/last_speech (pipeline 09b3ba5) via wrapper adding first/last-word match and word counts",
+   "files_read": 119,
+   "clean": 114,
+   "flagged": [
+    "023012.mp3",
+    "023029.mp3",
+    "023068.mp3",
+    "023091.mp3",
+    "023097.mp3"
+   ],
+   "chunked_by_reader": 0,
+   "verdict_changed": 0,
+   "count_diff_le_-2": [
+    {
+     "file": "023014.mp3",
+     "heard": 19,
+     "expected": 21
+    }
+   ],
+   "count_diff_ge_5": [
+    {
+     "file": "023027.mp3",
+     "heard": 37,
+     "expected": 32
+    }
+   ],
+   "overrun": [],
+   "adjudication": {
+    "023014": "heard 19 of 21 (fused words عظاما/فكسون); windowed reads 0-9, 6-15, 10-18 s hear every word including \"فخلقنا المضغة\": clean",
+    "023027": "heard 37 vs 32: the reciter repeats \"فاسلك فيها من كل زوجين اثنين\"; 8-10 s windows over 20-30 and 28-38 s each hear it, so it is a broadcast repeat and stays"
+   },
+   "flagged_note": "all flags are recogniser spellings of correct words (023012 طين, 023029 وقل, 023068 افلم, 023091, 023097, others): first and last word match by skeleton",
+   "_source": "128k repo"
+  },
+  "64": {
+   "edition": "64",
+   "reader": "repo readcheck.read_file/last_speech (pipeline 09b3ba5) via wrapper adding first/last-word match and word counts",
+   "files_read": 119,
+   "clean": 115,
+   "flagged": [
+    "023012.mp3",
+    "023029.mp3",
+    "023068.mp3",
+    "023091.mp3"
+   ],
+   "chunked_by_reader": 0,
+   "verdict_changed": 0,
+   "count_diff_le_-2": [
+    {
+     "file": "023014.mp3",
+     "heard": 19,
+     "expected": 21
+    }
+   ],
+   "count_diff_ge_5": [
+    {
+     "file": "023027.mp3",
+     "heard": 37,
+     "expected": 32
+    }
+   ],
+   "overrun": [],
+   "adjudication": {
+    "023014": "heard 19 of 21 (fused words عظاما/فكسون); windowed reads 0-9, 6-15, 10-18 s hear every word including \"فخلقنا المضغة\": clean",
+    "023027": "heard 37 vs 32: the reciter repeats \"فاسلك فيها من كل زوجين اثنين\"; 8-10 s windows over 20-30 and 28-38 s each hear it, so it is a broadcast repeat and stays"
+   },
+   "flagged_note": "all flags are recogniser spellings of correct words (023012 طين, 023029 وقل, 023068 افلم, 023091, 023097, others): first and last word match by skeleton",
+   "_source": "128k repo"
+  }
+ },
+ "union_conflicts": [
+  {
+   "file": "023000.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023001.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023002.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023003.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023004.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023005.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023006.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023007.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023008.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023009.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023010.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023011.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023013.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023014.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023015.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023016.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023017.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023018.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023019.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023020.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023021.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023022.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023023.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023024.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023025.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023026.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023027.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023028.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023030.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023031.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023032.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023033.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023034.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023035.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023036.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023037.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023038.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023039.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023040.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023041.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023042.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023043.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023044.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023045.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023046.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023047.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023048.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023049.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023050.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023051.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023052.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023053.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023054.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023055.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023056.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023057.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023058.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023059.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023060.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023061.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023062.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023063.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023064.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023065.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023066.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023067.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023069.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023070.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023071.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023072.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023073.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023074.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023075.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023076.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023077.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023078.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023079.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023080.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023081.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023082.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023083.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023084.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023085.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023086.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023087.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023088.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023089.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023090.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023092.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023093.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023094.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023095.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023096.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023098.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023099.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023100.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023101.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023102.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023103.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023104.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023105.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023106.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023107.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023108.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023109.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023110.mp3",
+   "class": "swapped",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "023111.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023112.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023113.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023114.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023115.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023116.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023117.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "023118.mp3",
+   "class": "swapped",
+   "a_128": "clean",
+   "a_64": "clean",
+   "b_128": "clean",
+   "b_64": "clean"
+  }
+ ],
+ "union_note": "this table was written to both repos with the same bytes by the merger on 2026-12-07. A row-edition is listed in union_conflicts when the two clones read it differently and no timestamp in either block says which read is later: 88 swapped (the same two blocks in opposite edition slots), 0 same-direction (each clone holds one reading on both editions), 26 other. Listed, not adjudicated."
 }
