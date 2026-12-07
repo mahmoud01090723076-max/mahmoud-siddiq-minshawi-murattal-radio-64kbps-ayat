@@ -532,6 +532,36 @@ def gate(repo):
     else:
         print('GATE ok every positive verdict carries a per-row count and a named instrument')
 
+    # a stamp with no count is the quietest form of a claim: it says the row was handled without saying
+    # what was found. It is counted in the hollow class above - hollow means no per-row count, whatever
+    # the tokens and the instrument say - and printed here on its own line so the number is never implied.
+    # Mechanism worth knowing when a writer sees it: three tables carry a top-level "read" summary object,
+    # and a writer that reads the top-level key writes into that summary and leaves the rows hollow. A
+    # top-level read object is a summary and is never writable.
+    no_n = collections.Counter()
+    no_n_unexam = collections.Counter()
+    for tbl in sorted(glob.glob(os.path.join(repo, 'work', 'spans_*.json'))):
+        d = json.load(open(tbl))
+        for r in d.get('files') or []:
+            for ed in ('128', '64'):
+                b = row_block(r, ed)
+                if not isinstance(b, dict):
+                    continue
+                cnt = b.get('n') if b.get('n') is not None else b.get('heard_words')
+                if cnt is not None or not stamp_reason(b):
+                    continue
+                if b.get('verdict') in GOOD_SET:
+                    no_n[ed] += 1
+                else:
+                    no_n_unexam[ed] += 1
+    print('GATE stamps without a count: %d row-edition(s) carry a stamp and no per-row count '
+          '(%d at 128 + %d at 64), all counted in the hollow class above; %d more carry a stamp and no '
+          'count under a verdict that asserts nothing (unexamined)'
+          % (sum(no_n.values()), no_n['128'], no_n['64'], sum(no_n_unexam.values())))
+    if sum(no_n.values()) != n_h:
+        print('GATE FAIL exit 13: %d stamp-with-no-count row-edition(s) are not in the hollow class'
+              % (sum(no_n.values()) - n_h))
+        rc = rc or 13
     both, mixed = key_defects(repo)
     if both or mixed:
         print('GATE FAIL exit 14: %d row(s) carry both read keys and %d table(s) mix them '
@@ -543,6 +573,44 @@ def gate(repo):
         rc = rc or 14
     else:
         print('GATE ok every row carries its read state under exactly one key')
+
+    # the read-state key is a property of the row, not of the table: 41 tables key their rows read only,
+    # 74 read_counts only, and two carry both. A header that names one key while its rows use the other
+    # sends the next writer to the wrong field, so the header and its rows are compared directly. This is
+    # a separate defect from a row carrying both keys.
+    key_split = []
+    for tbl in sorted(glob.glob(os.path.join(repo, 'work', 'spans_*.json'))):
+        d = json.load(open(tbl))
+        name = os.path.basename(tbl)
+        top = 'read_counts' if isinstance(d.get('read_counts'), (dict, list)) else (
+            'read' if isinstance(d.get('read'), (dict, list)) else None)
+        row_keys = collections.Counter()
+        for r in d.get('files') or []:
+            if isinstance(r.get('read_counts'), dict) and isinstance(r.get('read'), dict):
+                row_keys['both'] += 1
+            elif isinstance(r.get('read_counts'), dict):
+                row_keys['read_counts'] += 1
+            elif isinstance(r.get('read'), dict):
+                row_keys['read'] += 1
+            else:
+                row_keys['none'] += 1
+        if top and (row_keys['read_counts'] or row_keys['read']):
+            main_key = 'read_counts' if row_keys['read_counts'] >= row_keys['read'] else 'read'
+            if top != main_key:
+                key_split.append((name, top, main_key, dict(row_keys)))
+    if key_split:
+        print('GATE FAIL exit 19: %d table(s) name one read-state key at the top and use the other in their '
+              'rows (the key belongs to the row, so the header misleads the next writer):' % len(key_split))
+        for name, top, main_key, rk in key_split[:40]:
+            print('   %-26s top %s, rows %s (%s)' % (name, top, main_key,
+                  ', '.join('%d %s' % (v, k) for k, v in sorted(rk.items()) if k != 'none')))
+        rc = rc or 19
+        print('   (%d more table(s) make no top-level key claim, so they cannot mislead a writer)'
+              % (len([1 for t in glob.glob(os.path.join(repo, 'work', 'spans_*.json'))
+                      if not isinstance(json.load(open(t)).get('read_counts'), (dict, list))
+                      and not isinstance(json.load(open(t)).get('read'), (dict, list))])))
+    else:
+        print('GATE ok every table names the same read-state key at the top as its rows use')
 
     # a header is a stamp, not evidence: recompute every count from the rows. Two clean conventions exist
     # in the tree - clean means the rows whose verdict is clean, or clean means every row the block did not
