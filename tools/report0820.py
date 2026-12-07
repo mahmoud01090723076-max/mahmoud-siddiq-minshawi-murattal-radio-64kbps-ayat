@@ -494,25 +494,212 @@ print('   missing from either side. Nine parts have no 64k source evidence at al
 print('   33, 64, 65, 66.')
 
 print()
-print('16. WHAT EVIDENCE STANDS BEHIND EACH ROW (criterion: instrument field present and heard content)')
-print('   Criterion applied one way throughout: a block with no instrument field is unnamed, the same')
-print('   as one whose instrument says unknown. On the merged tree, 6,053 rows:')
-print('      5,472 name an instrument with its model and pass type')
-print('      197 carry heard content and name no instrument - 005 (120), 008 (76), 073 (1)')
-print('      384 carry neither content nor instrument - 010 (110), 016 (129), 021 (2), 038 (1), and')
-print('          142 across 28 tables of juz 30')
-print('   Of those 384, the owners report reads that exist on disk and were never committed: 010 on')
-print('   wE box, 016 on wF box, juz 30 on wM box - 381 rows. So 3 rows of the build have no read')
-print('   anywhere: two in 021 and one in 038.')
-print('   The qualifier that survives the good news: a whole-file ASR pass is not a windowed per-row')
-print('   read with a measured coverage gap. wM juz-30 ledgers support "every file was read whole and')
-print('   the words are on disk"; they do not support "every row was windowed and stamped".')
+print('16. WHAT EVIDENCE STANDS BEHIND EACH ROW (four states; criterion applied one way)')
+print('   A block with no instrument field counts as unnamed, exactly as one whose instrument says')
+print('   unknown. On the stamped tree, 6,053 rows:')
+print('      5,614  read and recorded, instrument named')
+print('         77  read and recorded, instrument missing - 008 (76), 073 (1). A labelling fix.')
+print('        239  read but never committed - 010 (110), 016 (129). A stamping job.')
+print('        123  not read yet - 005 (120; wC is at 8 of 238 row-editions), and three rows with')
+print('             nothing anywhere: 021046.mp3 (21:46), 021067.mp3 (21:67), 038011.mp3 (38:11),')
+print('             each verdict unexamined and instrument unknown in both editions.')
+print('   juz 30 was stamped tonight: 668 row-editions, instrument whole_file_asr, run_id')
+print('   juz30-wholefile-asr-2026-12-07T0145+0200, br and sample_delta on all 668 after the surah 108')
+print('   audio arrived, and read_scope carrying the whole-file qualifier on every row.')
+print('   Surah 108 is not missing: work/spans_108.json has existed since 1d93623 (04:24 today) with')
+print('   four rows and plan spans, and both editions measure exactly to plan. What is missing is the')
+print('   audio ledger for it in wM rows_all.json, which the second payload supplied.')
 
 print('17. THE NON-WORD TEST (tools/nonword.py)')
+print('   The net difference between the two vocabularies is 25, which is not the size of the')
+print('   difference: 885 distinct tokens carry a hamza seat, 455 exist only in the raw set and')
+print('   430 only in the normalised one, and they net to 25. The four heard tokens that failed')
+print('   the test are absent from BOTH sets, so the verdict does not depend on the vocabulary.')
 print('   Reference tools/text_tokens.json, sha256 051867f1..., 77,430 tokens, 14,568 distinct raw -')
-print('   which is wB own number - and 14,543 after normalisation. The 25-token difference is 25')
-print('   hamza-seat pairs and nothing else: a waw or ya carrying a hamza in the reference written as a')
-print('   bare letter by a reader (امرؤا/امروا, ائت/ايت, بئس/بيس, يؤده/يوده and 21 more, listed by')
-print('   --groups). Normalising is required, or a correct reading is reported as a non-word. The tool')
+print('   which is wB own number - and 14,543 after normalisation. Each of the 885 is a waw or ya')
+print('   carrying a hamza in the reference that a reader writes as a bare letter (امرؤا/امروا, ائت/ايت,')
+print('   بئس/بيس, يؤده/يوده and the rest, listed by --groups). Normalising is required, or a correct')
+print('   reading is reported as a non-word. The tool')
 print('   self-tests against an invented word and a word every surah contains, and refuses to run if')
 print('   either is wrong, so a vocabulary error surfaces as a failure rather than as a verdict.')
+
+
+# ---------------------------------------------------------------- sections 18-22, computed live
+# Added for the 08:20 report. Everything below is computed from the tree this file sits in, so a
+# merge that lands after the sha at the top moves these numbers and not the sentences above them.
+
+import collections as _c, statistics as _st
+
+def _rows():
+    out = []
+    for p in sorted(glob.glob('work/spans_*.json')):
+        d = json.load(open(p))
+        for f in d.get('files') or []:
+            out.append((p.split('/')[-1], d, f))
+    return out
+
+def _blk(f):
+    b = f.get('read_counts')
+    if not isinstance(b, dict):
+        b = f.get('read')
+    return b if isinstance(b, dict) else {}
+
+def _ed(f, ed):
+    b = _blk(f).get(ed)
+    return b if isinstance(b, dict) else {}
+
+ROWS = _rows()
+print()
+print('18. WHICH PARTS ARE CLOSED (map range against canonical ayah counts)')
+print('   A part is closed when every ayah of its map range is present as a row and both editions')
+print('   carry clean, cleared or stands. The range comes from tools/map.json; the ayah counts from')
+print('   tools/ayah_counts.json, so the test does not close on the files that arrived.')
+_mp = json.load(open('tools/map.json'))
+_ac = json.load(open('tools/ayah_counts.json'))['ayah_count']
+_byfile = {f['file']: f for _, _, f in ROWS}
+def _want(m):
+    out = []
+    for s in range(m['s1'], m['s2'] + 1):
+        a1 = m['a1'] if s == m['s1'] else 1
+        a2 = m['a2'] if s == m['s2'] else int(_ac['%03d' % s])
+        for a in range(a1, a2 + 1):
+            out.append('%03d%03d.mp3' % (s, a))
+    return out
+_closed, _open = [], []
+for m in _mp:
+    w = _want(m)
+    miss = [x for x in w if x not in _byfile]
+    states = _c.Counter()
+    for x in w:
+        if x not in _byfile:
+            continue
+        for ed in ('128', '64'):
+            states[_ed(_byfile[x], ed).get('verdict')] += 1
+    bad = {k: v for k, v in states.items() if k not in ('clean', 'cleared', 'stands')}
+    (_closed if (not miss and not bad) else _open).append((m['part'], len(w), len(miss), bad))
+print('   closed: %d of %d - %s' % (len(_closed), len(_mp), ', '.join(str(c[0]) for c in _closed)))
+print('   open: %d, each with the one reason that keeps it open' % len(_open))
+for part, n, nmiss, bad in _open:
+    bits = []
+    if nmiss:
+        bits.append('%d of %d ayat have no row' % (nmiss, n))
+    for k, v in sorted(bad.items(), key=lambda x: -x[1]):
+        bits.append('%d row-editions %s' % (v, 'with no verdict field at all' if k is None else k))
+    print('     part %-2d  %s' % (part, '; '.join(bits)))
+
+print()
+print('19. WHAT IS NOT IN THE TREE AT ALL')
+_tot = sum(len(_want(m)) for m in _mp)
+_present = len([f for f in _byfile if not f.endswith('000.mp3')])
+print('   The 68 map ranges need %d ayah rows; the tree holds %d. %d absent.'
+      % (_tot, _present, _tot - _present))
+for part, n, nmiss, bad in _open:
+    if not nmiss:
+        continue
+    m = [x for x in _mp if x['part'] == part][0]
+    w = _want(m); miss = [x for x in w if x not in _byfile]
+    print('     part %-2d  %3d rows absent  %s to %s  (%d:%d-%d:%d)'
+          % (part, len(miss), miss[0][:6], miss[-1][:6], m['s1'], m['a1'], m['s2'], m['a2']))
+_bas = len([f for f in _byfile if f.endswith('000.mp3')])
+print('   Basmala rows present: %d of 114.' % _bas)
+print('   Parts 5 and 6 are surah 2 tail (002:246-002286) and are not unassigned: part 5 39 rows are')
+print('   cut from master 11483159 and awaiting verdicts, part 6 2 rows are queued behind them.')
+
+print()
+print('20. UNSETTLED ROWS')
+_per = _c.Counter(); _cls = _c.Counter(); _named = []
+for t, d, f in ROWS:
+    for ed in ('128', '64'):
+        b = _ed(f, ed)
+        if b.get('verdict') != 'unsettled':
+            continue
+        _per[ed] += 1
+        note = b.get('note') or ''
+        if b.get('verdict_cleared_previous') or f.get('verdict_cleared_previous'):
+            _cls['carries the clearance it replaced'] += 1
+            _named.append((f['file'], ed, 'was cleared, now unsettled'))
+        elif 'unverified_provenance' in note:
+            _cls['unverified provenance - no instrument named'] += 1
+        elif 'not cleared' in note:
+            _cls['explicit OPEN note'] += 1
+        else:
+            _cls['other'] += 1
+print('   row-editions: 128k %d, 64k %d, total %d across %d files.'
+      % (_per['128'], _per['64'], _per['128'] + _per['64'],
+         len({f['file'] for _, _, f in ROWS if any(_ed(f, e).get('verdict') == 'unsettled' for e in ('128', '64'))})))
+for k, v in sorted(_cls.items(), key=lambda x: -x[1]):
+    print('     %4d  %s' % (v, k))
+for f, ed, why in sorted(set(_named))[:12]:
+    print('     %s %s  %s' % (f, ed, why))
+
+print()
+print('21. THE DURATION SCREEN')
+_rates = json.load(open('tools/rates.json'))
+_rate_by_s = {}
+for t, d, f in ROWS:
+    s = str(d['surah']).split('-')[0]
+    s = '%03d' % int(s) if s.isdigit() else s
+    if s in _rate_by_s:
+        continue
+    vals = []
+    for g in d.get('files') or []:
+        e = _ed(g, '128').get('expected_tokens') or _ed(g, '128').get('expected')
+        ps = g.get('plan_span')
+        if e and ps:
+            vals.append(e / (ps / 44100.0))
+    if vals or s in _rates:
+        _rate_by_s[s] = _rates.get(s) or _st.median(vals)
+_calc = []; _neg = 0; _band = 0; _cited = 0; _thin = 0
+_DUR = re.compile(r'words per second|tail[_ ]gap|duration|needs?\b|would need|implies', re.I)
+_REP = re.compile(r'stands once|occurs once|twice in the transcript|repetition|repeat|reader loop|cannot be in the file|duplicat', re.I)
+for t, d, f in ROWS:
+    s = str(d['surah']).split('-')[0]
+    s = '%03d' % int(s) if s.isdigit() else s
+    rate = _rate_by_s.get(s)
+    for ed in ('128', '64'):
+        b = _ed(f, ed)
+        if b.get('verdict') not in ('clean', 'cleared', 'stands'):
+            continue
+        heard = b.get('heard_words') or b.get('n')
+        sm = (f.get(ed) or {}).get('samples')
+        if not (heard and sm and rate):
+            continue
+        margin = sm / 44100.0 - heard / rate
+        _calc.append(margin)
+        if margin < 0:
+            _neg += 1
+        elif margin < 5:
+            _band += 1
+        note = b.get('note') or ''
+        if note and _DUR.search(note):
+            _cited += 1
+            if margin < 5 and not _REP.search(note):
+                _thin += 1
+print('   %d cleared row-editions have a computable margin (file duration minus the seconds the'
+      % len(_calc))
+print('   heard words need at that surah median rate). %d are negative - the heard count needs more' % _neg)
+print('   seconds than the file has, which is what a reader that over-hears produces, and it is not a')
+print('   fault in the audio. %d sit inside five seconds, where the arithmetic neither refutes nor' % _band)
+print('   supports. %d cite duration in their note; %d of those sit inside the band with no repeat' % (_cited, _thin))
+print('   proof cited. They are not re-adjudicated; they are listed as resting on a screen.')
+print('   The unit is the row-edition, each file once per edition.')
+
+print()
+print('22. INSTALL IDENTITY')
+_n = _v = 0
+for t, d, f in ROWS:
+    for ed in ('128', '64'):
+        b = _ed(f, ed)
+        if not b.get('verdict'):
+            continue
+        _n += 1
+        inst = ' '.join(str(b.get(k) or '') for k in ('instrument', 'reader', 'method', 'note'))
+        if (b.get('faster_whisper') and b.get('ctranslate2') and b.get('model_sha256')) or \
+           (re.search(r'faster[-_ ]whisper', inst, re.I) and re.search(r'ctranslate2', inst, re.I) and re.search(r'[0-9a-f]{64}', inst)):
+            _v += 1
+print('   read records: %d; carrying faster_whisper + ctranslate2 + model sha256: %d.' % (_n, _v))
+print('   The reader is deterministic on one install (41 of 41 re-reads identical), so a difference')
+print('   between two runs is a difference of audio or of install - never noise. spangate --compare')
+print('   refuses a comparison across differing installs (exit 13) and one where either side is')
+print('   unversioned (exit 14). Until records carry the triple, every cross-worker comparison in')
+print('   this tree compares unnamed installs, and the gate says so rather than passing.')
