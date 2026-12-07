@@ -50,15 +50,31 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "بسم",
+     "last_heard": "الرحيم",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 7
     },
     "64": {
      "n": null,
      "verdict": "clean",
-     "instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "instrument": "whole_file_asr",
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 13 flagged files and the block closes (files_read 20 equals the 20 rows in this table, clean 7 equals 20 minus 13).",
-     "edition_block": true
+     "edition_block": true,
+     "previous_instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "first_heard": "بسم",
+     "last_heard": "الرحيم",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 7
     }
    },
    "master": "11483208"
@@ -95,8 +111,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "اقرا",
+     "last_heard": "خالق",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "chunked": null,
@@ -106,8 +130,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "اقرا",
+     "last_heard": "خالق",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -144,15 +176,31 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "خلق",
+     "last_heard": "علق",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 1
     },
     "64": {
      "n": null,
      "verdict": "clean",
-     "instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "instrument": "whole_file_asr",
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 13 flagged files and the block closes (files_read 20 equals the 20 rows in this table, clean 7 equals 20 minus 13).",
-     "edition_block": true
+     "edition_block": true,
+     "previous_instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "first_heard": "خلق",
+     "last_heard": "علق",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 1
     }
    },
    "master": "11483208"
@@ -189,15 +237,31 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "اقرا",
+     "last_heard": "الاكرم",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": -1
     },
     "64": {
      "n": null,
      "verdict": "clean",
-     "instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "instrument": "whole_file_asr",
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 13 flagged files and the block closes (files_read 20 equals the 20 rows in this table, clean 7 equals 20 minus 13).",
-     "edition_block": true
+     "edition_block": true,
+     "previous_instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "first_heard": "اقرا",
+     "last_heard": "الاكرم",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": -1
     }
    },
    "master": "11483208"
@@ -234,15 +298,31 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "الذي",
+     "last_heard": "بالقلم",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "n": null,
      "verdict": "clean",
-     "instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "instrument": "whole_file_asr",
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 13 flagged files and the block closes (files_read 20 equals the 20 rows in this table, clean 7 equals 20 minus 13).",
-     "edition_block": true
+     "edition_block": true,
+     "previous_instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "first_heard": "الذي",
+     "last_heard": "بالقلم",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -279,15 +359,31 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "علم",
+     "last_heard": "يعلم",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 11
     },
     "64": {
      "n": null,
      "verdict": "clean",
-     "instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "instrument": "whole_file_asr",
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 13 flagged files and the block closes (files_read 20 equals the 20 rows in this table, clean 7 equals 20 minus 13).",
-     "edition_block": true
+     "edition_block": true,
+     "previous_instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "first_heard": "علم",
+     "last_heard": "يعلم",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 11
     }
    },
    "master": "11483208"
@@ -324,8 +420,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "كلا",
+     "last_heard": "يطغي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 1
     },
     "64": {
      "chunked": null,
@@ -335,8 +439,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "كلا",
+     "last_heard": "ليطغي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 1
     }
    },
    "master": "11483208"
@@ -373,8 +485,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ارايه",
+     "last_heard": "استغني",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "chunked": null,
@@ -384,8 +504,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ارايه",
+     "last_heard": "استغني",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -422,8 +550,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ان",
+     "last_heard": "الرجعا",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 1
     },
     "64": {
      "chunked": null,
@@ -433,8 +569,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ان",
+     "last_heard": "الرجعا",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 1
     }
    },
    "master": "11483208"
@@ -471,8 +615,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ارايت",
+     "last_heard": "ينهي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "chunked": null,
@@ -482,8 +634,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ارايت",
+     "last_heard": "ينهي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -520,8 +680,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "عبدا",
+     "last_heard": "ارصل",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 1
     },
     "64": {
      "chunked": null,
@@ -531,8 +699,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "عبدا",
+     "last_heard": "ارصل",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 1
     }
    },
    "master": "11483208"
@@ -569,8 +745,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ارايت",
+     "last_heard": "الهدي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "chunked": null,
@@ -580,8 +764,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ارايت",
+     "last_heard": "الهدي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -618,8 +810,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "او",
+     "last_heard": "بتقوي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "chunked": null,
@@ -629,8 +829,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "او",
+     "last_heard": "بتقوي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -667,8 +875,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ارايت",
+     "last_heard": "وتولي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 1
     },
     "64": {
      "chunked": null,
@@ -678,8 +894,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "ارايت",
+     "last_heard": "وتولي",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 1
     }
    },
    "master": "11483208"
@@ -716,15 +940,31 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "الم",
+     "last_heard": "يري",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "n": null,
      "verdict": "clean",
-     "instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "instrument": "whole_file_asr",
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 13 flagged files and the block closes (files_read 20 equals the 20 rows in this table, clean 7 equals 20 minus 13).",
-     "edition_block": true
+     "edition_block": true,
+     "previous_instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "first_heard": "الم",
+     "last_heard": "يري",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -761,8 +1001,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "كلا",
+     "last_heard": "بالنارصيه",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 1
     },
     "64": {
      "chunked": null,
@@ -772,8 +1020,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "كلا",
+     "last_heard": "بالنارصيه",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 1
     }
    },
    "master": "11483208"
@@ -810,8 +1066,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "نرصيه",
+     "last_heard": "خاطئه",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "chunked": null,
@@ -821,8 +1085,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "نارصيه",
+     "last_heard": "خاطئه",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -859,8 +1131,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "فاليدع",
+     "last_heard": "ناديه",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "chunked": null,
@@ -870,8 +1150,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "فاليدع",
+     "last_heard": "ناديه",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -908,15 +1196,31 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "سندع",
+     "last_heard": "الزبانيه",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "n": null,
      "verdict": "clean",
-     "instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "instrument": "whole_file_asr",
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 13 flagged files and the block closes (files_read 20 equals the 20 rows in this table, clean 7 equals 20 minus 13).",
-     "edition_block": true
+     "edition_block": true,
+     "previous_instrument": "edition block read_64 of this table: files_read 20, clean 7, flagged 13; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "first_heard": "سندع",
+     "last_heard": "الزبانيه",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
@@ -953,8 +1257,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "no per-row count recorded in this table and no read block for this edition; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "كلا",
+     "last_heard": "تريب",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "128000",
+     "sample_delta": 0
     },
     "64": {
      "chunked": null,
@@ -964,8 +1276,16 @@
      "diff": null,
      "verdict": "unexamined",
      "note": "flagged by the read; flagged files are recogniser word-splits or mangled letters at a correct boundary (first and last word compared to own ayah at letter level; see per-file report in the run message); none truncated; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "instrument": "whole_file_asr",
+     "transcript": "unknown",
+     "previous_instrument": "unknown",
+     "first_heard": "كلا",
+     "last_heard": "تريب",
+     "run_id": "juz30-wholefile-asr-2026-12-07T0145+0200",
+     "read_scope": "whole_file_pass, not a windowed per-row read; no measured coverage gap",
+     "stamped_by": "wM juz30 whole-file payload, relayed 2026-12-07",
+     "br": "64000",
+     "sample_delta": 0
     }
    },
    "master": "11483208"
