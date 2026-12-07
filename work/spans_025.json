@@ -1,7 +1,7 @@
 {
  "surah": 25,
  "surah_name": "الفرقان",
- "edition": "64",
+ "edition": "128",
  "ayah_count": 77,
  "file_count": 78,
  "parts": [
@@ -38,7 +38,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 4,
    "read_counts": {
     "128": {
@@ -107,7 +107,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -176,7 +176,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 19,
    "read_counts": {
     "128": {
@@ -252,7 +252,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 22,
    "read_counts": {
     "128": {
@@ -333,7 +333,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 16,
    "read_counts": {
     "128": {
@@ -402,7 +402,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -483,7 +483,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 12,
    "read_counts": {
     "128": {
@@ -552,7 +552,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 16,
    "read_counts": {
     "128": {
@@ -633,7 +633,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 17,
    "read_counts": {
     "128": {
@@ -702,7 +702,7 @@
    },
    "part": 40,
    "ref": "11483185",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -772,7 +772,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 17,
    "read_counts": {
     "128": {
@@ -842,7 +842,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 8,
    "read_counts": {
     "128": {
@@ -912,7 +912,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -982,7 +982,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -1052,7 +1052,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 8,
    "read_counts": {
     "128": {
@@ -1122,7 +1122,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 13,
    "read_counts": {
     "128": {
@@ -1192,7 +1192,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 10,
    "read_counts": {
     "128": {
@@ -1262,7 +1262,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 16,
    "read_counts": {
     "128": {
@@ -1344,7 +1344,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 21,
    "read_counts": {
     "128": {
@@ -1459,7 +1459,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 15,
    "read_counts": {
     "128": {
@@ -1529,7 +1529,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 20,
    "read_counts": {
     "128": {
@@ -1633,7 +1633,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 19,
    "read_counts": {
     "128": {
@@ -1703,7 +1703,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 10,
    "read_counts": {
     "128": {
@@ -1785,7 +1785,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -1855,7 +1855,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 7,
    "read_counts": {
     "128": {
@@ -1925,7 +1925,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 7,
    "read_counts": {
     "128": {
@@ -1995,7 +1995,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -2065,7 +2065,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -2147,7 +2147,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 6,
    "read_counts": {
     "128": {
@@ -2229,7 +2229,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -2311,7 +2311,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -2393,7 +2393,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -2463,7 +2463,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 15,
    "read_counts": {
     "128": {
@@ -2545,7 +2545,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 8,
    "read_counts": {
     "128": {
@@ -2615,7 +2615,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -2685,7 +2685,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -2755,7 +2755,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -2825,7 +2825,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 13,
    "read_counts": {
     "128": {
@@ -2895,7 +2895,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 8,
    "read_counts": {
     "128": {
@@ -2965,7 +2965,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 7,
    "read_counts": {
     "128": {
@@ -3035,7 +3035,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 16,
    "read_counts": {
     "128": {
@@ -3105,7 +3105,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -3175,7 +3175,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 17,
    "read_counts": {
     "128": {
@@ -3257,7 +3257,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -3327,7 +3327,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 15,
    "read_counts": {
     "128": {
@@ -3416,7 +3416,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 16,
    "read_counts": {
     "128": {
@@ -3486,7 +3486,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 5,
    "read_counts": {
     "128": {
@@ -3556,7 +3556,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -3626,7 +3626,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 13,
    "read_counts": {
     "128": {
@@ -3696,7 +3696,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 10,
    "read_counts": {
     "128": {
@@ -3778,7 +3778,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -3848,7 +3848,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 7,
    "read_counts": {
     "128": {
@@ -3918,7 +3918,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 7,
    "read_counts": {
     "128": {
@@ -3988,7 +3988,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 15,
    "read_counts": {
     "128": {
@@ -4070,7 +4070,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 12,
    "read_counts": {
     "128": {
@@ -4140,7 +4140,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 14,
    "read_counts": {
     "128": {
@@ -4222,7 +4222,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 5,
    "read_counts": {
     "128": {
@@ -4292,7 +4292,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 14,
    "read_counts": {
     "128": {
@@ -4362,7 +4362,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 13,
    "read_counts": {
     "128": {
@@ -4432,7 +4432,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 17,
    "read_counts": {
     "128": {
@@ -4502,7 +4502,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 13,
    "read_counts": {
     "128": {
@@ -4572,7 +4572,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -4642,7 +4642,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 13,
    "read_counts": {
     "128": {
@@ -4712,7 +4712,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 12,
    "read_counts": {
     "128": {
@@ -4782,7 +4782,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 5,
    "read_counts": {
     "128": {
@@ -4852,7 +4852,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -4922,7 +4922,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 4,
    "read_counts": {
     "128": {
@@ -4992,7 +4992,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 11,
    "read_counts": {
     "128": {
@@ -5062,7 +5062,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 22,
    "read_counts": {
     "128": {
@@ -5132,7 +5132,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 8,
    "read_counts": {
     "128": {
@@ -5202,7 +5202,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 16,
    "read_counts": {
     "128": {
@@ -5272,7 +5272,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -5342,7 +5342,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -5412,7 +5412,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 10,
    "read_counts": {
     "128": {
@@ -5482,7 +5482,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 13,
    "read_counts": {
     "128": {
@@ -5564,7 +5564,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 9,
    "read_counts": {
     "128": {
@@ -5634,7 +5634,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 5,
    "read_counts": {
     "128": {
@@ -5704,7 +5704,7 @@
    },
    "part": 41,
    "ref": "11483212",
-   "edition": "64",
+   "edition": "128",
    "read_expected_tokens": 12,
    "read_counts": {
     "128": {
