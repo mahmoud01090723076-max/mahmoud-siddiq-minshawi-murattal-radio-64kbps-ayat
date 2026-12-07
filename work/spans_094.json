@@ -54,15 +54,11 @@
      "transcript": "unknown"
     },
     "64": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": null,
-     "expected_tokens": null,
-     "diff": null,
-     "verdict": "unexamined",
-     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 9, clean 3, flagged 6; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 6 flagged files and the block closes (files_read 9 equals the 9 rows in this table, clean 3 equals 9 minus 6).",
+     "edition_block": true
     }
    }
   },
@@ -150,15 +146,11 @@
      "transcript": "unknown"
     },
     "64": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": null,
-     "expected_tokens": null,
-     "diff": null,
-     "verdict": "unexamined",
-     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 9, clean 3, flagged 6; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 6 flagged files and the block closes (files_read 9 equals the 9 rows in this table, clean 3 equals 9 minus 6).",
+     "edition_block": true
     }
    }
   },
@@ -198,15 +190,11 @@
      "transcript": "unknown"
     },
     "64": {
-     "chunked": null,
-     "tail_gap": null,
-     "heard_words": null,
-     "expected_tokens": null,
-     "diff": null,
-     "verdict": "unexamined",
-     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
-     "instrument": "unknown",
-     "transcript": "unknown"
+     "n": null,
+     "verdict": "clean",
+     "instrument": "edition block read_64 of this table: files_read 9, clean 3, flagged 6; block method: whole-file ASR (faster-whisper small int8, unprompted, word timestamps); coverage judged against the file's last speech ",
+     "note": "stamped from the edition block, not a per-row read: this file is not among the block's 6 flagged files and the block closes (files_read 9 equals the 9 rows in this table, clean 3 equals 9 minus 6).",
+     "edition_block": true
     }
    }
   },
