@@ -6,11 +6,11 @@
   "history": [
    {
     "count": 24,
-    "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "first baseline: the 24 units are a standing population and the code fires on every run, so it cannot set the status by existing"
    }
   ],
-  "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+  "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
   "unit": "unit",
   "what": "deficit units: a count at least 3 below the ayah token count, pair as the unit"
  },
@@ -18,14 +18,15 @@
   "code": 38,
   "count": 25,
   "direction": "down",
+  "evaluated": 12137,
   "history": [
    {
     "count": 25,
-    "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "first baseline: a standing population, so the status must not carry it by existing"
    }
   ],
-  "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+  "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
   "unit": "row-edition",
   "what": "a positive verdict on a pass that stops before the end of the audio with no windowed recovery"
  },
@@ -33,14 +34,15 @@
   "code": 39,
   "count": 686,
   "direction": "down",
+  "evaluated": 12137,
   "history": [
    {
     "count": 686,
-    "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "first baseline: a standing population, so the status must not carry it by existing"
    }
   ],
-  "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+  "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
   "unit": "row-edition",
   "what": "a positive verdict and a count below the ayah from a whole-file pass only"
  },
@@ -48,14 +50,15 @@
   "code": 40,
   "count": 308,
   "direction": "down",
+  "evaluated": 12497,
   "history": [
    {
     "count": 308,
-    "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "first baseline so the status works. Named in the codes table as a job and not a state: 308 rows saying unknown is 308 rows nobody measured, and they need their method established row by row rather than sitting under a baseline forever"
    }
   ],
-  "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+  "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
   "unit": "row-edition",
   "what": "a row-edition whose read method is recorded as unknown, so its count has no provenance"
  },
@@ -67,17 +70,17 @@
   "history": [
    {
     "count": 1,
-    "set_in": "9a7843fc6ffe4adc5b1c8920d5b76615f7b03c52",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "born with the check: 004119[128] n 17 against a window that heard 21 of 21"
    },
    {
     "count": 0,
-    "set_in": "05c3bb8cdd831e9c2fd2316309acf4032b9547be",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "lowered: 004119[128] and its 64k twin written to n 21 on a windowed pass that heard 21 of 21, so the correction that overruled the audio is gone"
    }
   ],
   "reason": "lowered from 1: the one row this check was born on, 004119[128], was written to n 21 on wB commits e3fb429/f73402a (a windowed pass heard 21 of 21) and its 64k twin with it, so the correction that overruled the audio is gone and the refusal has no row. A check at zero is a check that holds the tree where it is.",
-  "set_in": "05c3bb8cdd831e9c2fd2316309acf4032b9547be",
+  "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
   "unit": "row-edition",
   "what": "a count correction that puts n below a heard count the row itself records (rule 196)"
  },
@@ -88,21 +91,21 @@
   "history": [
    {
     "count": 44,
-    "set_in": "9a7843fc6ffe4adc5b1c8920d5b76615f7b03c52",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "born with the check: 44 statements, 7 a stated diff and 37 a heard-token count quoted from before a recount"
    },
    {
     "count": 36,
-    "set_in": "24c19f8",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "lowered: seven spans_003 notes rewritten to the diff their own numbers give (wB 75547ee) plus 004119[128]'s note, and the check stopped reading a quoted stale figure as a fault"
    },
    {
     "count": 0,
-    "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "lowered to zero: wB's 282b1be, 8ec3487 and 5f05ac4 rebuilt all 36 spans_004 notes from their pre-edit text so each states one accurate stale record - the figures it used to carry, quoted, and what the row own numbers give now. The 36 row-editions, 21 in the 64k blocks: 004003 004011 004024 004040 004043 004058 004067 004072 004077 004088 004090 004091 004098 004100 004103 004135 004139 004142 004153 004163 004173 - and 15 in the 128k blocks: 004012 004023 004043 004046 004058 004060 004090 004091 004103 004127 004135 004150 004156 004167 004173. The 64k edition twin of the same 36 notes landed in that repo as c595208, byte for byte from 5f05ac4, so both editions record the same thing"
    }
   ],
-  "set_in": "5f05ac43b4a51cf1bdb81fa8bacf5b4b7b6dc176",
+  "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
   "unit": "statement",
   "what": "a statement in a note that the row own numbers contradict (rule 197)"
  },
@@ -110,19 +113,20 @@
   "code": 47,
   "count": 391,
   "direction": "down",
+  "evaluated": 6248,
   "history": [
    {
     "count": 478,
-    "set_in": "5169f2d8f4a02d346fc6922d96a4c1d2ec38abdb",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "first baseline: every row whose two blocks both carried an integer n or heard_words and disagreed, 478 of 6248"
    },
    {
     "count": 391,
-    "set_in": "5169f2d8f4a02d346fc6922d96a4c1d2ec38abdb",
+    "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
     "why": "lowered, and the fall is a corrected question rather than a fixed row: the comparison is now like for like, so a row carrying n in one edition and heard_words in the other is a field mismatch and not two reads of the same audio disagreeing. 87 rows left the count that way and are named on the mixed-field line instead; 259 rows in all carry a mixed pair. 391 of 5989 like-for-like rows disagree, 6.5 per cent"
    }
   ],
-  "set_in": "5169f2d8f4a02d346fc6922d96a4c1d2ec38abdb",
+  "set_in": "20d427fcf29d90802488e2e091a345a03f787155",
   "unit": "row",
   "what": "a row where the two editions read the same audio, carry the SAME count field (n against n, heard_words against heard_words) and disagree on its value. Rows carrying n in one edition and heard_words in the other are a field mismatch, are reported on their own line and are counted nowhere here"
  },
