@@ -6795,6 +6795,7 @@
    "samples_48000": 457680,
    "read": {
     "128": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
      "read": true,
      "first": "ولقد",
      "last": "مبين",
@@ -6813,6 +6814,7 @@
      "transcript": "whole-file"
     },
     "64": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
      "read": true,
      "first": "ولقد",
      "last": "مبين",
@@ -7705,6 +7707,7 @@
    "samples_48000": 1214640,
    "read": {
     "128": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
      "read": true,
      "first": "ولقد",
      "last": "ريب",
@@ -7723,6 +7726,7 @@
      "transcript": "whole-file"
     },
     "64": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
      "read": true,
      "first": "ولقد",
      "last": "ريب",

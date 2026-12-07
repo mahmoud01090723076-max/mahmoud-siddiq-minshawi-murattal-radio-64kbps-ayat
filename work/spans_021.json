@@ -2448,6 +2448,7 @@
    "master": "11483158",
    "read_counts": {
     "128": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 6},
      "n": 7,
      "verdict": "clean",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -2466,6 +2467,7 @@
      "per_row_read": true
     },
     "64": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 6},
      "n": 7,
      "verdict": "clean",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -2637,6 +2639,7 @@
    "master": "11483158",
    "read_counts": {
     "128": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
      "n": 13,
      "verdict": "clean",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
@@ -2655,6 +2658,7 @@
      "per_row_read": true
     },
     "64": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
      "n": 13,
      "verdict": "clean",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",

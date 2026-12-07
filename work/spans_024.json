@@ -429,6 +429,7 @@
    "master": "11483196",
    "read": {
     "128": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
      "n": 11,
      "expected": 11,
      "diff": 0,
@@ -444,6 +445,7 @@
      "exp_last": "رحيم"
     },
     "64": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
      "n": 11,
      "expected": 11,
      "diff": 0,
