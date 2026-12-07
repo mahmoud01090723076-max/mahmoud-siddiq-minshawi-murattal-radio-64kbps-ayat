@@ -32,7 +32,6 @@
   {"unit": "64-only", "table": "spans_002.json", "file": "002283.mp3", "editions_short": ["64"], "state_128": "positive", "state_64": "short"},
   {"unit": "64-only", "table": "spans_002.json", "file": "002284.mp3", "editions_short": ["64"], "state_128": "positive", "state_64": "short"},
   {"unit": "64-only", "table": "spans_003.json", "file": "003027.mp3", "editions_short": ["64"], "state_128": "positive", "state_64": "short"},
-  {"unit": "64-only", "table": "spans_005.json", "file": "005057.mp3", "editions_short": ["64"], "state_128": "positive", "state_64": "short"},
   {"unit": "64-only", "table": "spans_008.json", "file": "008066.mp3", "editions_short": ["64"], "state_128": "positive", "state_64": "short"},
   {"unit": "64-only", "table": "spans_033.json", "file": "033052.mp3", "editions_short": ["64"], "state_128": "positive", "state_64": "short"},
   {"unit": "64-only", "table": "spans_059.json", "file": "059002.mp3", "editions_short": ["64"], "state_128": "positive", "state_64": "short"}
