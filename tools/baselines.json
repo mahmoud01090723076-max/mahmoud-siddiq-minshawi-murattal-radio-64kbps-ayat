@@ -72,12 +72,12 @@
    },
    {
     "count": 0,
-    "set_in": "05c3bb8cdd831e9c2fd2316309acf4032b9547be",
+    "set_in": "7ea123e6ba0e4413e3f71068d3d3ba91b2cb73dc",
     "why": "lowered: 004119[128] and its 64k twin written to n 21 on a windowed pass that heard 21 of 21, so the correction that overruled the audio is gone"
    }
   ],
   "reason": "lowered from 1: the one row this check was born on, 004119[128], was written to n 21 on wB commits e3fb429/f73402a (a windowed pass heard 21 of 21) and its 64k twin with it, so the correction that overruled the audio is gone and the refusal has no row. A check at zero is a check that holds the tree where it is.",
-  "set_in": "05c3bb8cdd831e9c2fd2316309acf4032b9547be",
+  "set_in": "7ea123e6ba0e4413e3f71068d3d3ba91b2cb73dc",
   "unit": "row-edition",
   "what": "a count correction that puts n below a heard count the row itself records (rule 196)"
  },
