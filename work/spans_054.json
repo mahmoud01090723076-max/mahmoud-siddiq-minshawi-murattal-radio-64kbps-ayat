@@ -80,7 +80,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "بسم",
+     "first_expected": "بسم",
+     "last_heard": "الرحيم",
+     "last_expected": "الرحيم"
     },
     "64": {
      "n": 4,
@@ -93,7 +97,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "بسم",
+     "first_expected": "بسم",
+     "last_heard": "الرحيم",
+     "last_expected": "الرحيم"
     }
    },
    "part": 60,
@@ -138,7 +146,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "اقتربت",
+     "first_expected": "اقتربت",
+     "last_heard": "القمر",
+     "last_expected": "القمر"
     },
     "64": {
      "n": 4,
@@ -151,7 +163,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "اقتربت",
+     "first_expected": "اقتربت",
+     "last_heard": "القمر",
+     "last_expected": "القمر"
     }
    },
    "part": 60,
@@ -196,7 +212,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وان",
+     "first_expected": "وان",
+     "last_heard": "مستمر",
+     "last_expected": "مستمر"
     },
     "64": {
      "n": 7,
@@ -209,7 +229,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وان",
+     "first_expected": "وان",
+     "last_heard": "مستمر",
+     "last_expected": "مستمر"
     }
    },
    "part": 60,
@@ -254,7 +278,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وكذبوا",
+     "first_expected": "وكذبوا",
+     "last_heard": "مستقر",
+     "last_expected": "مستقر"
     },
     "64": {
      "n": 6,
@@ -267,7 +295,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وكذبوا",
+     "first_expected": "وكذبوا",
+     "last_heard": "مستقر",
+     "last_expected": "مستقر"
     }
    },
    "part": 60,
@@ -312,7 +344,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مزدجر",
+     "last_expected": "مزدجر"
     },
     "64": {
      "n": 7,
@@ -325,7 +361,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مزدجر",
+     "last_expected": "مزدجر"
     }
    },
    "part": 60,
@@ -370,7 +410,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "حكمه",
+     "first_expected": "حكمه",
+     "last_heard": "النذر",
+     "last_expected": "النذر"
     },
     "64": {
      "n": 5,
@@ -383,7 +427,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "حكمه",
+     "first_expected": "حكمه",
+     "last_heard": "النذر",
+     "last_expected": "النذر"
     }
    },
    "part": 60,
@@ -428,7 +476,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فتول",
+     "first_expected": "فتول",
+     "last_heard": "نقر",
+     "last_expected": "نكر"
     },
     "64": {
      "n": 8,
@@ -441,7 +493,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فتول",
+     "first_expected": "فتول",
+     "last_heard": "نكر",
+     "last_expected": "نكر"
     }
    },
    "part": 60,
@@ -486,7 +542,11 @@
      "verdict": "cleared",
      "note": "054007.mp3 at 128k: whole-file count 10 against 8 expected, +2; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "خش",
+     "first_expected": "خشعا",
+     "last_heard": "تشر",
+     "last_expected": "منتشر"
     },
     "64": {
      "n": 9,
@@ -499,7 +559,11 @@
      "verdict": "cleared",
      "note": "054007.mp3 at 64k: whole-file count 9 against 8 expected, +1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "هشعا",
+     "first_expected": "خشعا",
+     "last_heard": "تشر",
+     "last_expected": "منتشر"
     }
    },
    "part": 60,
@@ -544,7 +608,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "مهطعين",
+     "first_expected": "مهطعين",
+     "last_heard": "عسر",
+     "last_expected": "عسر"
     },
     "64": {
      "n": 8,
@@ -557,7 +625,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "مهطعين",
+     "first_expected": "مهطعين",
+     "last_heard": "عسر",
+     "last_expected": "عسر"
     }
    },
    "part": 60,
@@ -602,7 +674,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبت",
+     "first_expected": "كذبت",
+     "last_heard": "وزدجر",
+     "last_expected": "وازدجر"
     },
     "64": {
      "n": 9,
@@ -615,7 +691,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبت",
+     "first_expected": "كذبت",
+     "last_heard": "وزدجر",
+     "last_expected": "وازدجر"
     }
    },
    "part": 60,
@@ -660,7 +740,11 @@
      "verdict": "cleared",
      "note": "054010.mp3 at 128k: whole-file count 6 against 5 expected, +1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فدعي",
+     "first_expected": "فدعا",
+     "last_heard": "تصر",
+     "last_expected": "فانتصر"
     },
     "64": {
      "n": 6,
@@ -673,7 +757,11 @@
      "verdict": "cleared",
      "note": "054010.mp3 at 64k: whole-file count 6 against 5 expected, +1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فدعي",
+     "first_expected": "فدعا",
+     "last_heard": "تصل",
+     "last_expected": "فانتصر"
     }
    },
    "part": 60,
@@ -718,7 +806,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ففتحنا",
+     "first_expected": "ففتحنا",
+     "last_heard": "منهمر",
+     "last_expected": "منهمر"
     },
     "64": {
      "n": 6,
@@ -731,7 +823,11 @@
      "verdict": "cleared",
      "note": "054011.mp3 at 64k: whole-file count 6 against 5 expected, +1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ففتحنا",
+     "first_expected": "ففتحنا",
+     "last_heard": "همير",
+     "last_expected": "منهمر"
     }
    },
    "part": 60,
@@ -776,7 +872,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وفجرنا",
+     "first_expected": "وفجرنا",
+     "last_heard": "قدر",
+     "last_expected": "قدر"
     },
     "64": {
      "n": 9,
@@ -789,7 +889,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وفجرنا",
+     "first_expected": "وفجرنا",
+     "last_heard": "قدر",
+     "last_expected": "قدر"
     }
    },
    "part": 60,
@@ -834,7 +938,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وحملناه",
+     "first_expected": "وحملنه",
+     "last_heard": "ودسر",
+     "last_expected": "ودسر"
     },
     "64": {
      "n": 5,
@@ -847,7 +955,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وحملناه",
+     "first_expected": "وحملنه",
+     "last_heard": "ودسر",
+     "last_expected": "ودسر"
     }
    },
    "part": 60,
@@ -892,7 +1004,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "تجري",
+     "first_expected": "تجري",
+     "last_heard": "كفر",
+     "last_expected": "كفر"
     },
     "64": {
      "n": 6,
@@ -905,7 +1021,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "تجري",
+     "first_expected": "تجري",
+     "last_heard": "كفر",
+     "last_expected": "كفر"
     }
    },
    "part": 60,
@@ -950,7 +1070,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     },
     "64": {
      "n": 6,
@@ -963,7 +1087,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     }
    },
    "part": 60,
@@ -1008,7 +1136,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فكيف",
+     "first_expected": "فكيف",
+     "last_heard": "ونظر؟",
+     "last_expected": "ونذر"
     },
     "64": {
      "n": 4,
@@ -1021,7 +1153,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فكيف",
+     "first_expected": "فكيف",
+     "last_heard": "ونظر",
+     "last_expected": "ونذر"
     }
    },
    "part": 60,
@@ -1066,7 +1202,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     },
     "64": {
      "n": 7,
@@ -1079,7 +1219,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     }
    },
    "part": 60,
@@ -1124,7 +1268,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبت",
+     "first_expected": "كذبت",
+     "last_heard": "ونظر",
+     "last_expected": "ونذر"
     },
     "64": {
      "n": 6,
@@ -1137,7 +1285,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبت",
+     "first_expected": "كذبت",
+     "last_heard": "ونظر",
+     "last_expected": "ونذر"
     }
    },
    "part": 60,
@@ -1182,7 +1334,11 @@
      "verdict": "cleared",
      "note": "054019.mp3 at 128k: whole-file count 10 against 9 expected, +1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "انا",
+     "first_expected": "انا",
+     "last_heard": "مستمر",
+     "last_expected": "مستمر"
     },
     "64": {
      "n": 10,
@@ -1195,7 +1351,11 @@
      "verdict": "cleared",
      "note": "054019.mp3 at 64k: whole-file count 10 against 9 expected, +1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "first_expected": "انا",
+     "last_heard": "مستمر",
+     "last_expected": "مستمر"
     }
    },
    "part": 60,
@@ -1240,7 +1400,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "تنزع",
+     "first_expected": "تنزع",
+     "last_heard": "منقعر",
+     "last_expected": "منقعر"
     },
     "64": {
      "n": 7,
@@ -1253,7 +1417,11 @@
      "verdict": "cleared",
      "note": "054020.mp3 at 64k: whole-file count 7 against 6 expected, +1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "تنزع",
+     "first_expected": "تنزع",
+     "last_heard": "قعر",
+     "last_expected": "منقعر"
     }
    },
    "part": 60,
@@ -1298,7 +1466,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فكيف",
+     "first_expected": "فكيف",
+     "last_heard": "ونظر",
+     "last_expected": "ونذر"
     },
     "64": {
      "n": 4,
@@ -1311,7 +1483,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فكيف",
+     "first_expected": "فكيف",
+     "last_heard": "ونظر",
+     "last_expected": "ونذر"
     }
    },
    "part": 60,
@@ -1356,7 +1532,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     },
     "64": {
      "n": 7,
@@ -1369,7 +1549,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     }
    },
    "part": 60,
@@ -1414,7 +1598,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبت",
+     "first_expected": "كذبت",
+     "last_heard": "بالنظر",
+     "last_expected": "بالنذر"
     },
     "64": {
      "n": 3,
@@ -1427,7 +1615,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبت",
+     "first_expected": "كذبت",
+     "last_heard": "بالنظر",
+     "last_expected": "بالنذر"
     }
    },
    "part": 60,
@@ -1472,7 +1664,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فقالوا",
+     "first_expected": "فقالوا",
+     "last_heard": "وسعر",
+     "last_expected": "وسعر"
     },
     "64": {
      "n": 10,
@@ -1485,7 +1681,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فقالوا",
+     "first_expected": "فقالوا",
+     "last_heard": "وسعر",
+     "last_expected": "وسعر"
     }
    },
    "part": 60,
@@ -1530,7 +1730,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "االقي",
+     "first_expected": "القي",
+     "last_heard": "اشر",
+     "last_expected": "اشر"
     },
     "64": {
      "n": 9,
@@ -1543,7 +1747,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "االقي",
+     "first_expected": "القي",
+     "last_heard": "اشر",
+     "last_expected": "اشر"
     }
    },
    "part": 60,
@@ -1588,7 +1796,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "سيعلمون",
+     "first_expected": "سيعلمون",
+     "last_heard": "الاشر",
+     "last_expected": "الاشر"
     },
     "64": {
      "n": 5,
@@ -1601,7 +1813,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "سيعلمون",
+     "first_expected": "سيعلمون",
+     "last_heard": "الاشر",
+     "last_expected": "الاشر"
     }
    },
    "part": 60,
@@ -1646,7 +1862,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "انا",
+     "first_expected": "انا",
+     "last_heard": "واصطبر",
+     "last_expected": "واصطبر"
     },
     "64": {
      "n": 7,
@@ -1659,7 +1879,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "انا",
+     "first_expected": "انا",
+     "last_heard": "واصطبر",
+     "last_expected": "واصطبر"
     }
    },
    "part": 60,
@@ -1704,7 +1928,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ونبئهم",
+     "first_expected": "ونبئهم",
+     "last_heard": "محتضر",
+     "last_expected": "محتضر"
     },
     "64": {
      "n": 8,
@@ -1717,7 +1945,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ونبئهم",
+     "first_expected": "ونبئهم",
+     "last_heard": "محتضر",
+     "last_expected": "محتضر"
     }
    },
    "part": 60,
@@ -1762,7 +1994,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فنادوا",
+     "first_expected": "فنادوا",
+     "last_heard": "فعقر",
+     "last_expected": "فعقر"
     },
     "64": {
      "n": 4,
@@ -1775,7 +2011,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فنادوا",
+     "first_expected": "فنادوا",
+     "last_heard": "فعقر",
+     "last_expected": "فعقر"
     }
    },
    "part": 60,
@@ -1820,7 +2060,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فكيف",
+     "first_expected": "فكيف",
+     "last_heard": "ونظر",
+     "last_expected": "ونذر"
     },
     "64": {
      "n": 4,
@@ -1833,7 +2077,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فكيف",
+     "first_expected": "فكيف",
+     "last_heard": "ونظر",
+     "last_expected": "ونذر"
     }
    },
    "part": 60,
@@ -1878,7 +2126,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "first_expected": "انا",
+     "last_heard": "المحتظر",
+     "last_expected": "المحتظر"
     },
     "64": {
      "n": 8,
@@ -1891,7 +2143,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "first_expected": "انا",
+     "last_heard": "المحتظر",
+     "last_expected": "المحتظر"
     }
    },
    "part": 60,
@@ -1936,7 +2192,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر؟",
+     "last_expected": "مدكر"
     },
     "64": {
      "n": 7,
@@ -1949,7 +2209,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر؟",
+     "last_expected": "مدكر"
     }
    },
    "part": 60,
@@ -1994,7 +2258,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبت",
+     "first_expected": "كذبت",
+     "last_heard": "بالنذر",
+     "last_expected": "بالنذر"
     },
     "64": {
      "n": 4,
@@ -2007,7 +2275,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبت",
+     "first_expected": "كذبت",
+     "last_heard": "بالنذر",
+     "last_expected": "بالنذر"
     }
    },
    "part": 60,
@@ -2052,7 +2324,11 @@
      "verdict": "cleared",
      "note": "054034.mp3 at 128k: whole-file count 8 against 9 expected, -1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "انا",
+     "first_expected": "انا",
+     "last_heard": "بسحر",
+     "last_expected": "بسحر"
     },
     "64": {
      "n": 8,
@@ -2065,7 +2341,11 @@
      "verdict": "cleared",
      "note": "054034.mp3 at 64k: whole-file count 8 against 9 expected, -1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "first_expected": "انا",
+     "last_heard": "بسحر",
+     "last_expected": "بسحر"
     }
    },
    "part": 60,
@@ -2110,7 +2390,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "نعمه",
+     "first_expected": "نعمه",
+     "last_heard": "شكر",
+     "last_expected": "شكر"
     },
     "64": {
      "n": 7,
@@ -2123,7 +2407,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "نعمه",
+     "first_expected": "نعمه",
+     "last_heard": "شكر",
+     "last_expected": "شكر"
     }
    },
    "part": 60,
@@ -2168,7 +2456,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "بالنذر",
+     "last_expected": "بالنذر"
     },
     "64": {
      "n": 5,
@@ -2181,7 +2473,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "بالنذر",
+     "last_expected": "بالنذر"
     }
    },
    "part": 60,
@@ -2226,7 +2522,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "ونذر",
+     "last_expected": "ونذر"
     },
     "64": {
      "n": 9,
@@ -2239,7 +2539,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "ونذر",
+     "last_expected": "ونذر"
     }
    },
    "part": 60,
@@ -2284,7 +2588,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مستقر",
+     "last_expected": "مستقر"
     },
     "64": {
      "n": 5,
@@ -2297,7 +2605,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مستقر",
+     "last_expected": "مستقر"
     }
    },
    "part": 60,
@@ -2342,7 +2654,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فذوقوا",
+     "first_expected": "فذوقوا",
+     "last_heard": "ونذر",
+     "last_expected": "ونذر"
     },
     "64": {
      "n": 3,
@@ -2355,7 +2671,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "فذوقوا",
+     "first_expected": "فذوقوا",
+     "last_heard": "ونذر",
+     "last_expected": "ونذر"
     }
    },
    "part": 60,
@@ -2400,7 +2720,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     },
     "64": {
      "n": 7,
@@ -2413,7 +2737,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     }
    },
    "part": 60,
@@ -2458,7 +2786,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "النذر",
+     "last_expected": "النذر"
     },
     "64": {
      "n": 5,
@@ -2471,7 +2803,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "النذر",
+     "last_expected": "النذر"
     }
    },
    "part": 60,
@@ -2516,7 +2852,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبوا",
+     "first_expected": "كذبوا",
+     "last_heard": "مقتدر",
+     "last_expected": "مقتدر"
     },
     "64": {
      "n": 7,
@@ -2529,7 +2869,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "كذبوا",
+     "first_expected": "كذبوا",
+     "last_heard": "مقتدر",
+     "last_expected": "مقتدر"
     }
    },
    "part": 60,
@@ -2574,7 +2918,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "اكفاركم",
+     "first_expected": "اكفاركم",
+     "last_heard": "الزبر",
+     "last_expected": "الزبر"
     },
     "64": {
      "n": 9,
@@ -2587,7 +2935,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "اكفاركم",
+     "first_expected": "اكفاركم",
+     "last_heard": "الزبر",
+     "last_expected": "الزبر"
     }
    },
    "part": 60,
@@ -2632,7 +2984,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ام",
+     "first_expected": "ام",
+     "last_heard": "منتصر",
+     "last_expected": "منتصر"
     },
     "64": {
      "n": 5,
@@ -2645,7 +3001,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ام",
+     "first_expected": "ام",
+     "last_heard": "منتصر",
+     "last_expected": "منتصر"
     }
    },
    "part": 60,
@@ -2690,7 +3050,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "سيهزم",
+     "first_expected": "سيهزم",
+     "last_heard": "الدبر",
+     "last_expected": "الدبر"
     },
     "64": {
      "n": 4,
@@ -2703,7 +3067,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "سيهزم",
+     "first_expected": "سيهزم",
+     "last_heard": "الدبر",
+     "last_expected": "الدبر"
     }
    },
    "part": 60,
@@ -2748,7 +3116,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "بل",
+     "first_expected": "بل",
+     "last_heard": "وامر",
+     "last_expected": "وامر"
     },
     "64": {
      "n": 6,
@@ -2761,7 +3133,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "بل",
+     "first_expected": "بل",
+     "last_heard": "وامر",
+     "last_expected": "وامر"
     }
    },
    "part": 60,
@@ -2806,7 +3182,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "first_expected": "ان",
+     "last_heard": "وسعر",
+     "last_expected": "وسعر"
     },
     "64": {
      "n": 5,
@@ -2819,7 +3199,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "first_expected": "ان",
+     "last_heard": "وسعر",
+     "last_expected": "وسعر"
     }
    },
    "part": 60,
@@ -2864,7 +3248,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "يوم",
+     "first_expected": "يوم",
+     "last_heard": "سقر",
+     "last_expected": "سقر"
     },
     "64": {
      "n": 9,
@@ -2877,7 +3265,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "يوم",
+     "first_expected": "يوم",
+     "last_heard": "سقر",
+     "last_expected": "سقر"
     }
    },
    "part": 60,
@@ -2922,7 +3314,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "انا",
+     "first_expected": "انا",
+     "last_heard": "بقدر",
+     "last_expected": "بقدر"
     },
     "64": {
      "n": 5,
@@ -2935,7 +3331,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "انا",
+     "first_expected": "انا",
+     "last_heard": "بقدر",
+     "last_expected": "بقدر"
     }
    },
    "part": 60,
@@ -2980,7 +3380,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وما",
+     "first_expected": "وما",
+     "last_heard": "بالبصر",
+     "last_expected": "بالبصر"
     },
     "64": {
      "n": 6,
@@ -2993,7 +3397,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وما",
+     "first_expected": "وما",
+     "last_heard": "بالبصر",
+     "last_expected": "بالبصر"
     }
    },
    "part": 60,
@@ -3038,7 +3446,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     },
     "64": {
      "n": 7,
@@ -3051,7 +3463,11 @@
      "verdict": "cleared",
      "note": "054051.mp3 at 64k: whole-file count 7 against 6 expected, +1; examined against the reference and cleared as tokenisation, not audio.",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ولقد",
+     "first_expected": "ولقد",
+     "last_heard": "مدكر",
+     "last_expected": "مدكر"
     }
    },
    "part": 60,
@@ -3096,7 +3512,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وكل",
+     "first_expected": "وكل",
+     "last_heard": "الزبر",
+     "last_expected": "الزبر"
     },
     "64": {
      "n": 5,
@@ -3109,7 +3529,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وكل",
+     "first_expected": "وكل",
+     "last_heard": "الزبر",
+     "last_expected": "الزبر"
     }
    },
    "part": 60,
@@ -3154,7 +3578,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وكل",
+     "first_expected": "وكل",
+     "last_heard": "مستطر",
+     "last_expected": "مستطر"
     },
     "64": {
      "n": 4,
@@ -3167,7 +3595,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "وكل",
+     "first_expected": "وكل",
+     "last_heard": "مستطر",
+     "last_expected": "مستطر"
     }
    },
    "part": 60,
@@ -3212,7 +3644,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "first_expected": "ان",
+     "last_heard": "ونهر",
+     "last_expected": "ونهر"
     },
     "64": {
      "n": 5,
@@ -3225,7 +3661,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "ان",
+     "first_expected": "ان",
+     "last_heard": "ونهر",
+     "last_expected": "ونهر"
     }
    },
    "part": 60,
@@ -3270,7 +3710,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "في",
+     "first_expected": "في",
+     "last_heard": "مقوتد",
+     "last_expected": "مقتدر"
     },
     "64": {
      "n": 6,
@@ -3283,7 +3727,11 @@
      "verdict": "clean",
      "note": "",
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
-     "transcript": "whole-file"
+     "transcript": "whole-file",
+     "first_heard": "في",
+     "first_expected": "في",
+     "last_heard": "مقتد",
+     "last_expected": "مقتدر"
     }
    },
    "part": 60,
@@ -3293,5 +3741,27 @@
  "master_refs": {
   "60": "11483192"
  },
- "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured.",
+ "read_by_edition": {
+  "128": {
+   "edition": "128",
+   "files_read": 56,
+   "clean": 56,
+   "flagged": [],
+   "chunked": 0,
+   "method": "whole-file ASR (faster-whisper small) via readcheck.py last-speech-end coverage read, plus strict_edge letter-level read (extra_head, extra_tail, missing_head, missing_tail, tail_gap), plus word count against the ayah's token count; every file in both editions",
+   "flagged_note": "No file flagged by readcheck coverage (0 chunked), by the strict edge read, or by the word count (no file at -2 or lower, no file at +4 or higher, so no boundary pair defect). The build's edge_bad ayat 054007, 054015, 054020 read clean: heard text matches each ayah, flags were letter noise at short tails.",
+   "_source": "128k repo"
+  },
+  "64": {
+   "edition": "64",
+   "files_read": 56,
+   "clean": 56,
+   "flagged": [],
+   "chunked": 0,
+   "method": "whole-file ASR (faster-whisper small) via readcheck.py last-speech-end coverage read, plus strict_edge letter-level read (extra_head, extra_tail, missing_head, missing_tail, tail_gap), plus word count against the ayah's token count; every file in both editions",
+   "flagged_note": "No file flagged by readcheck coverage (0 chunked), by the strict edge read, or by the word count (no file at -2 or lower, no file at +4 or higher, so no boundary pair defect). The build's edge_bad ayat 054007, 054015, 054020 read clean: heard text matches each ayah, flags were letter noise at short tails.",
+   "_source": "128k repo"
+  }
+ }
 }
