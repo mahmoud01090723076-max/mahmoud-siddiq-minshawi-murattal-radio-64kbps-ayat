@@ -60,7 +60,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088001.mp3",
@@ -108,7 +109,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088002.mp3",
@@ -156,7 +158,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088003.mp3",
@@ -204,7 +207,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088004.mp3",
@@ -248,7 +252,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088005.mp3",
@@ -292,7 +297,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088006.mp3",
@@ -336,7 +342,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088007.mp3",
@@ -380,7 +387,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088008.mp3",
@@ -428,7 +436,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088009.mp3",
@@ -472,7 +481,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088010.mp3",
@@ -516,7 +526,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088011.mp3",
@@ -564,7 +575,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088012.mp3",
@@ -612,7 +624,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088013.mp3",
@@ -660,7 +673,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088014.mp3",
@@ -708,7 +722,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088015.mp3",
@@ -752,7 +767,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088016.mp3",
@@ -800,7 +816,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088017.mp3",
@@ -844,7 +861,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088018.mp3",
@@ -888,7 +906,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088019.mp3",
@@ -932,7 +951,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088020.mp3",
@@ -980,7 +1000,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088021.mp3",
@@ -1028,7 +1049,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088022.mp3",
@@ -1076,7 +1098,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088023.mp3",
@@ -1120,7 +1143,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088024.mp3",
@@ -1164,7 +1188,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088025.mp3",
@@ -1208,7 +1233,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   },
   {
    "file": "088026.mp3",
@@ -1252,7 +1278,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 12 flagged files and the block closes (files_read 27 equals the 27 rows in this table, clean 15 equals 27 minus 12).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483198"
   }
  ],
  "read_64": {
@@ -1281,5 +1308,9 @@
  "read_editions": {
   "128": null,
   "64": 27
- }
+ },
+ "master_refs": {
+  "67": "11483198"
+ },
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
 }

@@ -42,7 +42,8 @@
      "last": "الرحيم",
      "exp_last": "الرحيم"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019001.mp3",
@@ -84,7 +85,8 @@
      "last": "صاد",
      "exp_last": "كهيعص"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019002.mp3",
@@ -126,7 +128,8 @@
      "last": "زكريه",
      "exp_last": "زكريا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019003.mp3",
@@ -168,7 +171,8 @@
      "last": "خفيه",
      "exp_last": "خفيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019004.mp3",
@@ -210,7 +214,8 @@
      "last": "شقيا",
      "exp_last": "شقيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019005.mp3",
@@ -252,7 +257,8 @@
      "last": "وليا",
      "exp_last": "وليا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019006.mp3",
@@ -294,7 +300,8 @@
      "last": "رضي",
      "exp_last": "رضيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019007.mp3",
@@ -336,7 +343,8 @@
      "last": "سميه",
      "exp_last": "سميا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019008.mp3",
@@ -408,7 +416,8 @@
       ]
      }
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019009.mp3",
@@ -450,7 +459,8 @@
      "last": "شيئا",
      "exp_last": "شيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019010.mp3",
@@ -492,7 +502,8 @@
      "last": "سويه",
      "exp_last": "سويا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019011.mp3",
@@ -534,7 +545,8 @@
      "last": "وعشيه",
      "exp_last": "وعشيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019012.mp3",
@@ -576,7 +588,8 @@
      "last": "صبيا",
      "exp_last": "صبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019013.mp3",
@@ -618,7 +631,8 @@
      "last": "تقي",
      "exp_last": "تقيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019014.mp3",
@@ -660,7 +674,8 @@
      "last": "عصيا",
      "exp_last": "عصيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019015.mp3",
@@ -729,7 +744,8 @@
     "under_one_frame": true,
     "cause": "cut from a 48 kHz master and resampled to 44.1 kHz; the encoded file length is rounded up to an MP3 frame boundary of 1152 samples, so the file carries up to one frame more than the span times 44100. Not an audio difference."
    },
-   "note": "samples_44100_plan 471208 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (471215). The difference (+7 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed."
+   "note": "samples_44100_plan 471208 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (471215). The difference (+7 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed.",
+   "part": 34
   },
   {
    "file": "019016.mp3",
@@ -771,7 +787,8 @@
      "last": "شرقيه",
      "exp_last": "شرقيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019017.mp3",
@@ -813,7 +830,8 @@
      "last": "سويه",
      "exp_last": "سويا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019018.mp3",
@@ -882,7 +900,8 @@
     "under_one_frame": true,
     "cause": "cut from a 48 kHz master and resampled to 44.1 kHz; the encoded file length is rounded up to an MP3 frame boundary of 1152 samples, so the file carries up to one frame more than the span times 44100. Not an audio difference."
    },
-   "note": "samples_44100_plan 558747 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (558767). The difference (+20 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed."
+   "note": "samples_44100_plan 558747 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (558767). The difference (+20 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed.",
+   "part": 34
   },
   {
    "file": "019019.mp3",
@@ -924,7 +943,8 @@
      "last": "زكيه",
      "exp_last": "زكيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019020.mp3",
@@ -990,7 +1010,8 @@
       ]
      }
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019021.mp3",
@@ -1032,7 +1053,8 @@
      "last": "قضيه",
      "exp_last": "مقضيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019022.mp3",
@@ -1074,7 +1096,8 @@
      "last": "قصيه",
      "exp_last": "قصيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019023.mp3",
@@ -1143,7 +1166,8 @@
     "under_one_frame": true,
     "cause": "cut from a 48 kHz master and resampled to 44.1 kHz; the encoded file length is rounded up to an MP3 frame boundary of 1152 samples, so the file carries up to one frame more than the span times 44100. Not an audio difference."
    },
-   "note": "samples_44100_plan 876708 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (876719). The difference (+11 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed."
+   "note": "samples_44100_plan 876708 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (876719). The difference (+11 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed.",
+   "part": 34
   },
   {
    "file": "019024.mp3",
@@ -1185,7 +1209,8 @@
      "last": "سريه",
      "exp_last": "سريا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019025.mp3",
@@ -1227,7 +1252,8 @@
      "last": "جنيه",
      "exp_last": "جنيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019026.mp3",
@@ -1317,7 +1343,8 @@
       ]
      }
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019027.mp3",
@@ -1359,7 +1386,8 @@
      "last": "فريا",
      "exp_last": "فريا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019028.mp3",
@@ -1401,7 +1429,8 @@
      "last": "بغيه",
      "exp_last": "بغيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019029.mp3",
@@ -1443,7 +1472,8 @@
      "last": "صبيا",
      "exp_last": "صبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019030.mp3",
@@ -1485,7 +1515,8 @@
      "last": "نبيا",
      "exp_last": "نبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019031.mp3",
@@ -1557,7 +1588,8 @@
       ]
      }
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019032.mp3",
@@ -1599,7 +1631,8 @@
      "last": "شقيا",
      "exp_last": "شقيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019033.mp3",
@@ -1641,7 +1674,8 @@
      "last": "حيا",
      "exp_last": "حيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019034.mp3",
@@ -1683,7 +1717,8 @@
      "last": "يمترون",
      "exp_last": "يمترون"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019035.mp3",
@@ -1725,7 +1760,8 @@
      "last": "فيكون",
      "exp_last": "فيكون"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019036.mp3",
@@ -1767,7 +1803,8 @@
      "last": "مستقيم",
      "exp_last": "مستقيم"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019037.mp3",
@@ -1809,7 +1846,8 @@
      "last": "عظيم",
      "exp_last": "عظيم"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019038.mp3",
@@ -1851,7 +1889,8 @@
      "last": "مبين",
      "exp_last": "مبين"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019039.mp3",
@@ -1893,7 +1932,8 @@
      "last": "يؤمنون",
      "exp_last": "يؤمنون"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019040.mp3",
@@ -1935,7 +1975,8 @@
      "last": "يرجعون",
      "exp_last": "يرجعون"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019041.mp3",
@@ -1977,7 +2018,8 @@
      "last": "النبي",
      "exp_last": "نبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019042.mp3",
@@ -2019,7 +2061,8 @@
      "last": "شيئا",
      "exp_last": "شيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019043.mp3",
@@ -2061,7 +2104,8 @@
      "last": "سويه",
      "exp_last": "سويا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019044.mp3",
@@ -2103,7 +2147,8 @@
      "last": "عصيه",
      "exp_last": "عصيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019045.mp3",
@@ -2145,7 +2190,8 @@
      "last": "ولي",
      "exp_last": "وليا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019046.mp3",
@@ -2187,7 +2233,8 @@
      "last": "مليا",
      "exp_last": "مليا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019047.mp3",
@@ -2229,7 +2276,8 @@
      "last": "فيه",
      "exp_last": "حفيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019048.mp3",
@@ -2271,7 +2319,8 @@
      "last": "شقي",
      "exp_last": "شقيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019049.mp3",
@@ -2313,7 +2362,8 @@
      "last": "نبيا",
      "exp_last": "نبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019050.mp3",
@@ -2355,7 +2405,8 @@
      "last": "عاليه",
      "exp_last": "عليا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019051.mp3",
@@ -2397,7 +2448,8 @@
      "last": "النبي",
      "exp_last": "نبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019052.mp3",
@@ -2439,7 +2491,8 @@
      "last": "نجيا",
      "exp_last": "نجيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019053.mp3",
@@ -2481,7 +2534,8 @@
      "last": "نبي",
      "exp_last": "نبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019054.mp3",
@@ -2523,7 +2577,8 @@
      "last": "النبي",
      "exp_last": "نبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019055.mp3",
@@ -2565,7 +2620,8 @@
      "last": "مرضيه",
      "exp_last": "مرضيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019056.mp3",
@@ -2607,7 +2663,8 @@
      "last": "النبي",
      "exp_last": "نبيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019057.mp3",
@@ -2649,7 +2706,8 @@
      "last": "عاليه",
      "exp_last": "عليا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019058.mp3",
@@ -2691,7 +2749,8 @@
      "last": "وبكيه",
      "exp_last": "وبكيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019059.mp3",
@@ -2733,7 +2792,8 @@
      "last": "غيه",
      "exp_last": "غيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019060.mp3",
@@ -2775,7 +2835,8 @@
      "last": "شيئا",
      "exp_last": "شيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019061.mp3",
@@ -2817,7 +2878,8 @@
      "last": "ماتي",
      "exp_last": "ماتيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019062.mp3",
@@ -2859,7 +2921,8 @@
      "last": "وعشيه",
      "exp_last": "وعشيا"
     }
-   }
+   },
+   "part": 34
   },
   {
    "file": "019063.mp3",
@@ -2901,7 +2964,8 @@
      "last": "تقي",
      "exp_last": "تقيا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019064.mp3",
@@ -2943,7 +3007,8 @@
      "last": "نسي",
      "exp_last": "نسيا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019065.mp3",
@@ -2985,7 +3050,8 @@
      "last": "سميه؟",
      "exp_last": "سميا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019066.mp3",
@@ -3027,7 +3093,8 @@
      "last": "حيا",
      "exp_last": "حيا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019067.mp3",
@@ -3096,7 +3163,8 @@
     "under_one_frame": true,
     "cause": "cut from a 48 kHz master and resampled to 44.1 kHz; the encoded file length is rounded up to an MP3 frame boundary of 1152 samples, so the file carries up to one frame more than the span times 44100. Not an audio difference."
    },
-   "note": "samples_44100_plan 635922 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (635951). The difference (+29 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed."
+   "note": "samples_44100_plan 635922 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (635951). The difference (+29 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed.",
+   "part": 35
   },
   {
    "file": "019068.mp3",
@@ -3138,7 +3206,8 @@
      "last": "مجثيه",
      "exp_last": "جثيا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019069.mp3",
@@ -3180,7 +3249,8 @@
      "last": "عتيا",
      "exp_last": "عتيا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019070.mp3",
@@ -3222,7 +3292,8 @@
      "last": "صليه",
      "exp_last": "صليا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019071.mp3",
@@ -3264,7 +3335,8 @@
      "last": "مقضيه",
      "exp_last": "مقضيا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019072.mp3",
@@ -3306,7 +3378,8 @@
      "last": "جثيه",
      "exp_last": "جثيا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019073.mp3",
@@ -3396,7 +3469,8 @@
       ]
      }
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019074.mp3",
@@ -3438,7 +3512,8 @@
      "last": "ورئيا",
      "exp_last": "وريا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019075.mp3",
@@ -3480,7 +3555,8 @@
      "last": "جندا",
      "exp_last": "جندا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019076.mp3",
@@ -3522,7 +3598,8 @@
      "last": "مرد",
      "exp_last": "مردا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019077.mp3",
@@ -3564,7 +3641,8 @@
      "last": "وولد",
      "exp_last": "وولدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019078.mp3",
@@ -3633,7 +3711,8 @@
     "under_one_frame": true,
     "cause": "cut from a 48 kHz master and resampled to 44.1 kHz; the encoded file length is rounded up to an MP3 frame boundary of 1152 samples, so the file carries up to one frame more than the span times 44100. Not an audio difference."
    },
-   "note": "samples_44100_plan 456214 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (456239). The difference (+25 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed."
+   "note": "samples_44100_plan 456214 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (456239). The difference (+25 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed.",
+   "part": 35
   },
   {
    "file": "019079.mp3",
@@ -3675,7 +3754,8 @@
      "last": "مد",
      "exp_last": "مدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019080.mp3",
@@ -3744,7 +3824,8 @@
     "under_one_frame": true,
     "cause": "cut from a 48 kHz master and resampled to 44.1 kHz; the encoded file length is rounded up to an MP3 frame boundary of 1152 samples, so the file carries up to one frame more than the span times 44100. Not an audio difference."
    },
-   "note": "samples_44100_plan 384772 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (384815). The difference (+43 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed."
+   "note": "samples_44100_plan 384772 is the span converted to 44.1 kHz samples and is kept as the plan, not as the file count. The row now states the sample count measured by ffprobe on the file on disk (384815). The difference (+43 samples, under one MP3 frame) is resample frame alignment: this part was cut from a 48 kHz master. No span, start or end value was changed.",
+   "part": 35
   },
   {
    "file": "019081.mp3",
@@ -3786,7 +3867,8 @@
      "last": "عزه",
      "exp_last": "عزا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019082.mp3",
@@ -3828,7 +3910,8 @@
      "last": "ضد",
      "exp_last": "ضدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019083.mp3",
@@ -3870,7 +3953,8 @@
      "last": "ازا",
      "exp_last": "ازا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019084.mp3",
@@ -3912,7 +3996,8 @@
      "last": "عده",
      "exp_last": "عدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019085.mp3",
@@ -3954,7 +4039,8 @@
      "last": "وفدي",
      "exp_last": "وفدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019086.mp3",
@@ -3996,7 +4082,8 @@
      "last": "مورد",
      "exp_last": "وردا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019087.mp3",
@@ -4038,7 +4125,8 @@
      "last": "عهد",
      "exp_last": "عهدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019088.mp3",
@@ -4080,7 +4168,8 @@
      "last": "ولذي",
      "exp_last": "ولدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019089.mp3",
@@ -4122,7 +4211,8 @@
      "last": "اده",
      "exp_last": "ادا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019090.mp3",
@@ -4164,7 +4254,8 @@
      "last": "هد",
      "exp_last": "هدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019091.mp3",
@@ -4206,7 +4297,8 @@
      "last": "لدي",
      "exp_last": "ولدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019092.mp3",
@@ -4248,7 +4340,8 @@
      "last": "ولد",
      "exp_last": "ولدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019093.mp3",
@@ -4290,7 +4383,8 @@
      "last": "عبد",
      "exp_last": "عبدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019094.mp3",
@@ -4332,7 +4426,8 @@
      "last": "عده",
      "exp_last": "عدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019095.mp3",
@@ -4374,7 +4469,8 @@
      "last": "فرد",
      "exp_last": "فردا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019096.mp3",
@@ -4416,7 +4512,8 @@
      "last": "ود",
      "exp_last": "ودا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019097.mp3",
@@ -4458,7 +4555,8 @@
      "last": "اللده",
      "exp_last": "لدا"
     }
-   }
+   },
+   "part": 35
   },
   {
    "file": "019098.mp3",
@@ -4500,11 +4598,17 @@
      "last": "ركزا",
      "exp_last": "ركزا"
     }
-   }
+   },
+   "part": 35
   }
  ],
  "read_editions": {
   "128": null,
   "64": null
- }
+ },
+ "master_refs": {
+  "34": "11483204",
+  "35": "11483169"
+ },
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
 }
