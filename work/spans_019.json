@@ -719,12 +719,14 @@
     }
    },
    "128": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 471215,
-    "delta": 7,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_128_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 128 file, so no 128 measurement can be taken here. The numbers that stood in this block were the 64k block's (same sample count, br 64000) and no 128 verdict may be read from them. The 128 measurement lives in the 128k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 471215,
+     "br": "64000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "64": {
     "sr": "44100",
@@ -875,12 +877,14 @@
     }
    },
    "128": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 558767,
-    "delta": 20,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_128_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 128 file, so no 128 measurement can be taken here. The numbers that stood in this block were the 64k block's (same sample count, br 64000) and no 128 verdict may be read from them. The 128 measurement lives in the 128k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 558767,
+     "br": "64000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "64": {
     "sr": "44100",
@@ -1141,12 +1145,14 @@
     }
    },
    "128": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 876719,
-    "delta": 11,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_128_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 128 file, so no 128 measurement can be taken here. The numbers that stood in this block were the 64k block's (same sample count, br 64000) and no 128 verdict may be read from them. The 128 measurement lives in the 128k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 876719,
+     "br": "64000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "64": {
     "sr": "44100",
@@ -3138,12 +3144,14 @@
     }
    },
    "128": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 635951,
-    "delta": 29,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_128_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 128 file, so no 128 measurement can be taken here. The numbers that stood in this block were the 64k block's (same sample count, br 64000) and no 128 verdict may be read from them. The 128 measurement lives in the 128k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 635951,
+     "br": "64000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "64": {
     "sr": "44100",
@@ -3686,12 +3694,14 @@
     }
    },
    "128": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 456239,
-    "delta": 25,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_128_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 128 file, so no 128 measurement can be taken here. The numbers that stood in this block were the 64k block's (same sample count, br 64000) and no 128 verdict may be read from them. The 128 measurement lives in the 128k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 456239,
+     "br": "64000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "64": {
     "sr": "44100",
@@ -3799,12 +3809,14 @@
     }
    },
    "128": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 384815,
-    "delta": 43,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_128_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 128 file, so no 128 measurement can be taken here. The numbers that stood in this block were the 64k block's (same sample count, br 64000) and no 128 verdict may be read from them. The 128 measurement lives in the 128k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 384815,
+     "br": "64000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "64": {
     "sr": "44100",

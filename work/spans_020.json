@@ -3417,23 +3417,24 @@
      "expected_tokens": 18,
      "diff": 0,
      "verdict": "clean",
-     "note": "count 18 against 18 reference tokens (diff 0); named pair: first word heard \"ولقد\" against reference \"ولقد\", last word heard \"تخشي\" against reference \"تخشي\"; named pair, same spelling; whole-file pass 64 block is a duplicate of the 128k measurement (same sample count, br 128000), not an independent 64k measurement; the 64k repo carries its own correct block.",
+     "note": "count 18 against 18 reference tokens (diff 0); named pair: first word heard \"ولقد\" against reference \"ولقد\", last word heard \"تخشي\" against reference \"تخشي\"; named pair, same spelling; whole-file pass; this block is the measurement of this clone's own 64 file: ffprobe on disk gives 219,263 bytes, bit_rate 64,193 and duration 27.325147 s, and the sample count 1,205,039 is that duration at 44.1 kHz. The duplicate label it carried came from the 128k tree, where this block repeated the 128 measurement; that tree now carries a no-64 marker instead. measured now.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "ولقد",
      "exp_first": "ولقد",
      "last": "تخشي",
-     "exp_last": "تخشي",
-     "duplicate_edition_block": true
+     "exp_last": "تخشي"
     }
    },
    "128": {
-    "sr": "44100",
-    "ch": 2,
-    "br": "64000",
-    "samples": 1205039,
-    "delta": 7,
-    "measured": "ffprobe on the file on disk at the record branch head"
+    "marker": "no_128_file_in_this_clone",
+    "note": "MARKER, not a measurement: this clone holds no 128 file, so no 128 measurement can be taken here. The numbers that stood in this block were the 64k block's (same sample count, br 64000) and no 128 verdict may be read from them. The 128 measurement lives in the 128k clone, which carries its own block for this row.",
+    "was": {
+     "samples": 1205039,
+     "br": "64000",
+     "sr": "44100",
+     "ch": 2
+    }
    },
    "64": {
     "sr": "44100",
@@ -3442,8 +3443,7 @@
     "samples": 1205039,
     "delta": 7,
     "measured": "ffprobe on the file on disk at the record branch head",
-    "note": "64 block is a duplicate of the 128k measurement (same sample count, br 128000), not an independent 64k measurement; the 64k repo carries its own correct block.",
-    "duplicate_edition_block": true
+    "note": "this block is the measurement of this clone's own 64 file: ffprobe on disk gives 219,263 bytes, bit_rate 64,193 and duration 27.325147 s, and the sample count 1,205,039 is that duration at 44.1 kHz. The duplicate label it carried came from the 128k tree, where this block repeated the 128 measurement; that tree now carries a no-64 marker instead. measured now."
    },
    "file_samples_arithmetic": {
     "span_s": 27.325,
