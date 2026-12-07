@@ -7035,7 +7035,7 @@
   "64": {
    "edition": "64",
    "files_read": 79,
-   "clean": 0,
+   "clean": 54,
    "flagged": [
     "022015.mp3",
     "022022.mp3",
@@ -7050,7 +7050,8 @@
    "flagged_note": "022015, 022022, 022043, 022045, 022046, 022064, 022013 (128k) are recogniser spellings of correct words (يغيظ, كلما, لوط, فكاين, افلم, له, يدعو). 022054 was truncated ASR: a chunked word-timestamp read of the file ends \"وإن الله لهاد الذين آمنوا إلى صراط مستقيم\" at 29.0 s of 30.27 s. 022026 heard 14 words against 16 tokens (ان لا and بي شيا merged by the recogniser), all words present in the chunked read. The 128k reads and 64k reads of the four override files were re-read after the re-cut.",
    "_source": "128k repo",
    "recomputed_from_rows": true,
-   "recomputed_by": "tools/coverage.py --fix-headers (clean-only convention)"
+   "recomputed_by": "tools/coverage.py --fix-headers (clean-only convention)",
+   "cleared": 25
   }
  },
  "union_conflicts": [
