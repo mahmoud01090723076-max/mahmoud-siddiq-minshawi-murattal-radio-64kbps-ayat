@@ -1534,7 +1534,7 @@
     "last": "المخبر",
     "exp_last": "المخبتين",
     "verdict": "cleared",
-    "note": "count 20 against 20 reference tokens (diff 0) from the whole-file pass, which the reader took in more than one chunk and whose end-of-speech estimate ran %+.2f s past the file end, which cannot be true; measured now on the file on disk: duration 31.650 s, last speech 31.080 s, gap -0.57 s. The closing word is settled by a windowed read: 24.00-31.65 s heard \"فله اسلم و بشر المخبطين\" against the reference closing \"المخبتين\", an orthographic variant, and 0.00-8.00 s heard the ayah opening \"ولكل\". The 128k read of the same file is clean with the same count. windowed settlement on a whole-file count",
+    "note": "count 20 against 20 reference tokens (diff 0) from the whole-file pass, which the reader took in more than one chunk and whose end-of-speech estimate ran +13.08 s past the file end, which cannot be true; measured now on the file on disk: duration 31.650 s, last speech 31.080 s, gap -0.57 s. The closing word is settled by a windowed read: 24.00-31.65 s heard \"فله اسلم و بشر المخبطين\" against the reference closing \"المخبتين\": one consonant confused, ب for ت, inside an otherwise exact four-word phrase. That is a mishearing and not a cut, because a cut leaves the wrong words, not the right words with one letter off, and the count already agreed 20 against 20 on a read that was otherwise clean. 0.00-8.00 s heard the ayah opening \"ولكل\". The 128k read of the same file is clean with the same count. windowed settlement on a whole-file count",
     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
     "read_run": "rc022_64",
     "transcript": "whole-file",
@@ -1544,6 +1544,27 @@
      "n": 20,
      "verdict": "clean",
      "note": "the pre-run block record for this row; it carried no tokens (n came from the edition block), which is why this whole-file run was made"
+    },
+    "window_settlement": {
+     "windows": [
+      [
+       0.0,
+       8.0
+      ],
+      [
+       24.0,
+       31.65
+      ]
+     ],
+     "heard_head": "ولكل امه جعلنا من سكي ليذ",
+     "heard_tail": "فله اسلم و بشر المخبطين",
+     "measured_now": {
+      "duration_s": 31.65,
+      "last_speech_s": 31.08,
+      "gap_s": -0.57
+     },
+     "reasoning": "one consonant confused (ب for ت) inside an otherwise exact four-word phrase, with the count already 20 against 20 on an otherwise clean read: a mishearing, not a cut",
+     "settled_by": "windowed read, not the whole-file pass: the whole-file pass chunked and its end-of-speech estimate ran +13.08 s past the file end"
     }
    }
   },
