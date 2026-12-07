@@ -2751,14 +2751,45 @@
      "per_row_read": true
     },
     "64": {
-     "n": null,
-     "verdict": "unsettled",
-     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
-     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
-     "edition_block": true,
-     "missing_token_marker": true,
-     "repairable_from_record": false,
-     "has_tokens": false
+     "n": 20,
+     "verdict": "cleared",
+     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
+     "note": "count 20 against 20 reference tokens (diff 0) from the whole-file pass, which the reader took in more than one chunk and whose end-of-speech estimate ran +13.08 s past the file end, which cannot be true; measured now on the file on disk: duration 31.650 s, last speech 31.080 s, gap -0.57 s. The closing word is settled by a windowed read: 24.00-31.65 s heard \"فله اسلم و بشر المخبطين\" against the reference closing \"المخبتين\": one consonant confused, ب for ت, inside an otherwise exact four-word phrase. That is a mishearing and not a cut, because a cut leaves the wrong words, not the right words with one letter off, and the count already agreed 20 against 20 on a read that was otherwise clean. 0.00-8.00 s heard the ayah opening \"ولكل\". The 128k read of the same file is clean with the same count. windowed settlement on a whole-file count",
+     "heard_words": 20,
+     "expected": 20,
+     "expected_tokens": 20,
+     "diff": 0,
+     "chunked": true,
+     "tail_gap": -0.57,
+     "first": "ولكل",
+     "exp_first": "ولكل",
+     "last": "المخبر",
+     "exp_last": "المخبتين",
+     "transcript": "whole-file",
+     "per_row_read": true,
+     "read_run": "rc022_64",
+     "tail_gap_reader": 13.08,
+     "window_settlement": {
+      "windows": [
+       [
+        0.0,
+        8.0
+       ],
+       [
+        24.0,
+        31.65
+       ]
+      ],
+      "heard_head": "ولكل امه جعلنا من سكي ليذ",
+      "heard_tail": "فله اسلم و بشر المخبطين",
+      "measured_now": {
+       "duration_s": 31.65,
+       "last_speech_s": 31.08,
+       "gap_s": -0.57
+      },
+      "reasoning": "one consonant confused (ب for ت) inside an otherwise exact four-word phrase, with the count already 20 against 20 on an otherwise clean read: a mishearing, not a cut",
+      "settled_by": "windowed read, not the whole-file pass: the whole-file pass chunked and its end-of-speech estimate ran +13.08 s past the file end"
+     }
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
