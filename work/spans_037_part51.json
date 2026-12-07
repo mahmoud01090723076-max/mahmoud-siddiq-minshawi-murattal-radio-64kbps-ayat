@@ -6963,5 +6963,28 @@
    "unsettled": 0
   },
   "verdict_note": "Every flagged row is adjudicated; stands 0 and unsettled 0. cleared means flagged or count moved, resolved as not a defect, with the named pair in the row note."
+ },
+ "boundary_head_check": {
+  "what": "all 183 files of surah 37 measured for silence at the head; the 41 whose cut sits in speech were then classified by the first word the file actually opens on",
+  "measured": "head envelope of all 183 files (10 ms frames, -45 dBFS), and the first heard word from the read the row already carries",
+  "result": {
+   "cut_in_speech": 41,
+   "head_matches_the_ayah_own_opening": 32,
+   "head_matches_a_repeat_of_the_previous_ayah_tail": 0,
+   "head_matches_neither": 9
+  },
+  "the_nine": {
+   "037032.mp3": "فاغوينكم heard for فاغويناكم",
+   "037034.mp3": "ان for انا",
+   "037080.mp3": "انك for انا",
+   "037086.mp3": "اعفك for ائفكا",
+   "037097.mp3": "قال for قالوا",
+   "037116.mp3": "ونصرناه for ونصرناهم",
+   "037117.mp3": "واتيناهم for واتيناهما",
+   "037118.mp3": "وهديناهم for وهديناهما",
+   "037134.mp3": "اذن for اذ"
+  },
+  "conclusion": "checked and cleared: each of the nine is the ayah own first word heard with a wrong affix or a recogniser spelling; none is a previous-ayah word and none is a repeat. A cut sitting in speech is the contiguous-join rule working, not a defect. Recorded 7 December.",
+  "not_a_defect_screen": "a file that opens with a word belonging to the previous ayah is what a CORRECT repeat boundary looks like (037152), so that test is a population, never a verdict"
  }
 }
