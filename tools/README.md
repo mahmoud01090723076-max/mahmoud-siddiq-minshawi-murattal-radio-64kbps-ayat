@@ -208,6 +208,123 @@ are on main. Running this script on 108 with `--t0 1440.630 --t1 1462.575` repro
 the hand cut exactly: same three joins (1446.940, 1453.170, 1457.345), same span table,
 same deltas 0, 0, +1, -1. That is the regression test.
 
+## The gate cannot see a segment that is too long
+
+A segment carrying the next ayah's opening still recalls its own letters, so the letter-recall
+floor passes it. 003153 carried 21 words belonging to 003154 and 003154 started on token 33 of
+its own ayah; the pair read +21 and -26, and 003153 scored 0.644, the lowest in its part, and
+passed. Every test was right about the question it asked; the question was too narrow.
+
+## A flagged pair is a boundary defect
+
+The word count closes that blind spot from both sides: a boundary that lands late shows as a
+short file at -2 or below and a long file at +4 or above, and a flagged pair on adjacent files
+is a boundary defect until proven otherwise. After a re-cut both deltas move toward zero
+together, or the re-cut did not fix it.
+
+The count runs on every surah before it is called clean, not only as a census afterwards, and
+it needs no windowed read to earn that place. A single-sided flag is a screen and not a
+verdict: 050030 and 053026 were cleared by a windowed re-read, words fused in one transcript
+and لمن يشاء dropped from the middle of the other, and 002023 cleared the same way. Both
+records belong in the span, the count and the re-read that answered it. A census hit rate
+measures how often whole-file ASR drops words, which is a property of the recogniser and not
+of the mushaf.
+
+## The text score outranked a measured silence
+
+Four cases placed a boundary the audio does not contain: 022004|005 on scores 0.436 and 0.863
+with the DP 47.565 s from the ayah end, 022077|078 on 0.832 and 0.933 with the DP 9.185 s late,
+and wA's two cascades 16.70 and 18.00 s late. In two of the four the cause is a repeated
+phrase the DP followed; in the other two there is no repeat and the DP stopped inside the ayah
+on text alone. The repeat is one way this happens, not the mechanism, and a cutter who reads
+"repeat" as the cause will hunt for a repeat that is not there while the pause goes unmeasured.
+
+The rule that follows is the one in "No measured silence, no candidate": the text score ranks
+segments and does not choose the point between them. Inside the gap between two consecutive
+segments the longest measured run wins, and the difference is recorded rather than overridden.
+
+## A repair, as distinct from a merge
+
+A merged surah can change after it merges. The word count finds files that are cut correctly
+but missing words inside, and the fix is one file, not a branch. That is a repair, and it
+carries its own record so a re-cut cannot arrive looking like a merge.
+
+A repair names, in one place:
+
+- the file, and only that file, per edition;
+- the words missing and where they were heard;
+- the counts before and after, transcript words against expected tokens, per edition;
+- the read of the new file, whole and windowed, in both editions;
+- a statement that no boundary moved, and the join sweep re-run over that file's two seams;
+- the owner's decision, recorded by name, because a change to merged content is not a
+  cutter's branch fix.
+
+The span row is amended in place with a `repair` block holding those numbers and the date. The
+audio file is replaced rather than added, so the surah's file count never changes and a repair
+can never be mistaken for a new surah arriving.
+
+A repair that moves a boundary is not a repair. It is a re-cut of that surah and goes through
+the merge gate from the beginning, with the branch and the diff that gate expects.
+
+## The two post-merge instruments
+
+`joinsweep.py` measures every seam on the delivered audio itself, decoded gapless so one
+file's last sample is adjacent to the next one's first. Run it after every merge. On the
+merged mushaf it measured 2239 joins across 2264 files per edition and every one sits inside
+a measured quiet run at least 0.48 s wide and at least 11 dB below the -45 dBFS floor, median
+1.50 s at -81.9 dB. Calibrated on 086-114 first, where it returned silence. Its ranked list is
+two entries, 050:2 and 029:23, both explained by the next ayah's boundary on the far side of a
+short ayah with speech between them: a different boundary, not a better place for this one. It
+takes about 105 seconds per edition.
+
+Two seams it does not measure, and the gap matters: where the part changes, and where surahs
+are missing between two delivered files. The first is where a part's last file sits, so the
+last-file rule is not covered by this sweep.
+
+`wordcount.py` is the read gate's completeness check: the transcript's word count against the
+ayah's expected token count from `text_tokens.json`, per file and per edition. Calibrated on
+086-114, 334 files per edition, against reads that had already been audited:
+0: 288 / 293, -1: 17 / 15, +1: 25 / 22, +2: 3 / 3, +3: 1 / 1, and nothing at -2 or below. So
+the rule is: flag at -2 or below, report +2 and +3 as informational, flag +4 or above unless
+the file is on the documented override list. Those thresholds are empirical and are not to be
+changed without re-running the calibration.
+
+It earns its place on one case: 089021 stopped before the second دكا of كلا اذا دكت الارض دكا
+دكا, the edge gate passed it because the last heard word ended at the last speech end, and the
+count caught the missing word at the shoulder. A muqatta'at opening is counted and never
+judged, because whisper hears the letters as names or noise.
+
+A read of a superseded cut is not evidence about the file in the repo. wA's ledger held a read
+of the pre-override 002061 whose text began فدعو لنا ربك, and the tool reported it at -8: a hit
+on a file that no longer exists, and a repair waiting to be opened on correct audio.
+`wordcount.py` stamps a read with the file's sha256 (`--hash-out` writes the hashes for a
+repo) and treats a mismatch as stale: reported separately, never a hit, never a failure. A read
+with no hash is reported as unverified, also never a hit. Timestamps are not used, because a
+timestamp cannot tell two cuts of the same file apart.
+
+The limit that decides how far it reaches: stored transcripts exist only for 086-114. Every
+other range kept verdicts and prose and no text, so the check runs there only against the
+cutter's own ASR cache. Each cutter runs it and reports its flagged count; there is no central
+re-ASR.
+
+## A clean read is not coverage
+
+Whole-file ASR under-reports in the middle of a file, not only at its tail. A file was found
+whose transcript dropped a five-word interior run, the clause "أذلة على المؤمنين أعزة على
+الكافرين", which sits at 26.80-31.96 s of audio that is correct. Every edge number was zero,
+tail_gap 0.32 s and the letter ratio 0.974. It passed every check in this document.
+
+Two consequences, both now required:
+
+- Every span row carries the transcript's word count and the ayah's expected token count from
+  `text_tokens.json`, per file and per edition. A verdict is not evidence. A count can be
+  audited after the fact, and 105 flags left unclosed across the merged ranges show what a
+  verdict alone is worth.
+- A clean whole-file read is not sufficient. A file whose transcript is short against its own
+  ayah gets a windowed re-read of the missing region before it is called clean. The only way to
+  see a dropped interior run is to compare the transcript with the ayah rather than with the
+  file's edges, which is what readcheck's last-speech-end test does and why it cannot see this.
+
 ## The merge gate, as applied
 
 A branch reaches main only when every one of these holds. They are checked against the
@@ -248,6 +365,75 @@ for a block-wide remark that applies to the whole read, and a flag with no `adju
 entry is an open flag - prose in a note does not close it. A per-file map can be counted
 across the build; free text cannot, and the build-wide count per category is the number that
 says whether the reads are working or only being performed.
+
+## What a range audit looks like
+
+086-114 was audited table against file and is the shape every range should get: 330 files per
+edition against the span tables with no extra, missing or duplicate row; 302 joins per edition
+with every row end equal to the next row start to 1e-6 and the 128k and 64k time tables
+identical row for row; every join at the midpoint of a measured quiet run of at least 0.49 s,
+median 0.99 s, worst midpoint deviation one envelope frame; ayah numbering complete and in
+order for all 28 surahs with counts matching Hafs; the single override, 114006, naming a pause
+measured 1.74 s below the -45 dBFS floor rather than a whisper estimate; and all 660 encoder
+deltas matching ffprobe.
+
+Three things the audit explains rather than flags, recorded so nobody re-opens them:
+
+- 088's last row ends 4.27 s before part 67's container end, which is the part-end closing
+  line the pipeline drops as normal.
+- 114006 ends 11 ms before the master's last sample, inside trailing silence.
+- 108 exists on main as four hand-cut files with no spans file, and the 107-to-109 gap of
+  21.945 s equals their duration exactly. It is a reference island, not a hole.
+
+## No measured silence, no candidate
+
+A boundary candidate must be a measured silence in the gap the two adjacent segments leave,
+between the last speech of the previous segment and the first speech of the next. Text
+similarity may rank candidates; it may not create one. Where several silences sit inside that
+gap the longest wins, because whisper's word times are estimates and the envelope is a
+measurement.
+
+Two cases, from opposite directions:
+
+- Part 15 admitted two sub-0.1 s speech islands as blocks, at 535.17-535.25 and
+  544.72-544.82, so the DP could use a hundredth of a second as an ayah boundary. 6:72, 6:73
+  and 6:74 broke at both ends and the coverage wall emptied and refused the part.
+- Surah 022 has seams placed inside the ayah where a measured silence sat in the
+  neighbourhood, because the text model scored the wrong boundary higher.
+
+The second case carries a trap. "Longest silence anywhere in the region" is not the rule
+either: a part holds many silences, and the longest one near a seam may belong to the surah's
+own end. The candidate set is the gap between the two segments, and only inside that set does
+the longest win.
+
+Both 022 seams measure as reported, each on the master its own part owns. 022:4|5 is part 37
+(11483160) and 022:77|78 is part 38 (11483203), not the same part:
+  1082.600-1084.140, 1.54 s, -71.7 dB, midpoint 1083.370
+  1225.880-1227.020, 1.14 s, -70.1 dB, midpoint 1226.450
+A time on its own says nothing. Measured against another part's master both of these read as
+speech, which is how this table briefly came to hold a wrong row: part 44 is 028:7-75, and it
+was never the right audio for either seam.
+
+## A breath is not a block
+
+At a 0.45 s grid a speech island shorter than a breath still becomes a block, and then the DP
+can use a hundredth of a second as an ayah boundary. Part 15 has three: 326.23-326.31,
+535.17-535.25 and 544.72-544.82. One of them opened 6:73, which broke the tail of 6:72 and
+both ends of 6:73 and 6:74, and the coverage wall then emptied and refused the part.
+
+`segblocks.MIN_BLOCK_S = 0.20` absorbs such an island into its neighbour before the DP sees it,
+taking its quiet gap with it, so the two pauses either side of a breath are one candidate and
+not two. Part 34 is unchanged at 109 rows and edge_bad 3; part 15 goes from 172 blocks to 169
+with no island left under 0.30 s.
+
+Where the floor sits, and why it is on the island rather than on the pause. The measured
+minimum quiet width across the 302 joins of 086-114 is 0.49 s, and the strict-edge calibration
+puts the reader's resolution at about 1.2 s. A floor on the pause therefore has to sit under
+0.49 s or it starts refusing joins that are real, and above a breath or it admits the
+artefact - a narrow band, and one that would have to be re-argued for every part. The island
+floor has no such tension: a block under 0.20 s is never a recitation unit, and no real join is
+affected, which part 34's unchanged output demonstrates. The pause side needs no floor of its
+own because the longest measured run in the gap is what the join is taken from.
 
 ## A pause comes from the envelope
 
@@ -425,3 +611,103 @@ direct read of that file. The instrument describes; the reader decides.
 A read that compares only the first and last two tokens and has no last-speech-end check
 does not show a repeat after the ayah's end that the ASR skipped. Say so in the span note
 rather than leaving the limit implicit.
+
+## A phrase twice in a file: the reciter, or a pasted block
+
+A phrase that appears twice in one delivered file is either the reciter repeating himself or
+a block pasted twice by the pipeline. Until now the difference was an assertion by the cutter.
+It is a number: cross-correlate the two occurrences.
+
+- Reciter's repeat: 005016 has ويخرجهم من الظلمات إلى النور at 8.70-13.78 and again at
+  17.64-22.30, correlation 0.0998, lengths differing by 0.42 s. 005095 has يحكم به ذوا عدل
+  منكم at 25.60-30.98 and again at 32.38-36.16, correlation 0.1061, lengths differing by
+  0.32 s. Two performances, not one stretch pasted twice.
+- Duplicated block: the same samples at the same length, so the correlation is near 1.0 and
+  the lengths match to the sample.
+
+So the test is two-sided and both sides are measurable: near 1.0 at identical length is a
+pipeline fault and the file is rejected; near 0.1 at a length difference of a few tenths is
+the reciter and the file keeps the repeat as broadcast. The pipeline cannot duplicate a block
+in the first place, but the test does not rest on that: it measures the audio.
+
+A repeat also breaks the read, which is why it cannot be left as a content note. 005016's
+whole-file read looped on its own repeat and stopped 6.5 s before the ayah's last word. A
+reader that treats a short transcript as "the file is short" will call that file clean.
+
+## Reads are windowed by default
+
+Reads are windowed with overlap by default, and the transcript that gets counted is the
+merged one. The whole-file single-pass read stays as the fast first pass, and any file it
+reports as short gets the windowed read as a matter of course rather than as an
+investigation. The whole-file count is kept in the record beside the windowed one so the
+difference stays visible (`first_pass_words` against `windowed_words` in readcheck output).
+
+Cause, as recorded: a whole-file single-pass decode can collapse silently on a short file.
+029029 read 9 of 23 words whole-file against 22 of 23 windowed; 029039 read 3 of 13 against
+13 of 13; a 22 s file read nothing at all. The counts stay exactly as they are; what changes
+is that the count is now taken from windows of 5 s with 1 s of overlap, so no single decode
+sees more than 5 s and cannot collapse that way.
+
+Measured limit, on three files from the delivered set, whole against windowed (5 s / 1 s):
+029029 23 against 29, 029039 13 against 20, 091010 4 against 5. Windowing adds words, and
+some of what it adds is fragment noise on the overlap seam ("الرقم تون الرجال" for "الرجال"),
+so a windowed read is noisier than a whole-file read of a file that did not collapse. The
+count tolerance absorbs it for a long ayah and does not for a one-word one. If the census
+rate (31 hits per 424 reads before the switch) does not fall materially, the cause is wrong
+and the switch is to be revisited rather than kept.
+
+## The longest-pause rule, as measured on part 34
+
+Inside the gap between two consecutive segments the boundary is the longest measured quiet
+run in that gap. The text score ranks segments; it does not choose the point within a gap.
+The term is off by default and runs behind `--prefer-longest-pause`.
+
+Measured on part 34 (109 rows, 0 split edges, edge_bad 3) with and without the flag: 0
+boundaries moved. The rule is therefore not a re-cut of anything already merged; it can only
+change a cut where the text score and the longest quiet run disagree inside one gap, and part
+34 has no such gap.
+
+## An addition is a repair whose count changes
+
+The repair path says a repair replaces a file, so a surah's count never changes. That was
+written before a missing ayah turned up. 073 was delivered as 073000 to 073019: basmala and
+ayat 1 to 19, with 073:20 never cut, in both editions and in the source branch. The cause is
+the part division - map.json puts 073:1-19 in part 65 and 073:20-078:40 in part 66, the cutter
+cut 073 from part 65 and closed the surah there - and nothing caught it because the surah's
+header said 19 files and 19 ayat and the gate checked the header against the rows. A header
+that is wrong agrees with itself.
+
+So an addition is a repair with a count that changes, and its authority is not the header:
+
+- The canonical Hafs ayah count is the authority. It comes from a fixed 114-entry table in
+  tools/canon_count.py, not from the repo and not from the surah header.
+- The evidence is the same as any repair: the read of the added file, the measured quiet runs
+  on both sides, and the ayah's text against the reference.
+- The surah's header is corrected in the same commit, so the count and the rows agree after it.
+  A repair that adds a file and leaves the header at the old number has moved the fault, not
+  fixed it.
+
+`canon_count.py --repo <clone> --ref origin/main` checks every surah's file count against the
+table, subtracting the basmala file (001 is the exception: its seven files include the isti'adha
+and basmala in the first, so file count equals ayah count). Run over both editions on the night
+073 was found, the answer was the same in each: 56 surahs, 2336 files, two disagreements -
+073 at 19 of 20, and 002 at 71 of 286 because only part 1 is merged. Every other merged surah
+agreed with the canon. The check cannot agree with a wrong header, which is the whole point of
+it, and it costs one table.
+
+## Three failure modes of a single whole-file decode
+
+The fleet now has a live case of each, and they need three different detectors:
+
+- It collapses and under-reports. 029039 read 3 of 13 words whole-file against 13 of 13
+  windowed; 029029 read 9 of 23. Caught by the count below -2 against the ayah.
+- It loops and over-reports. 022054: 30.27 s of audio, last speech at 29.13 s, 39 tokens
+  against 21 expected, last_word_end 51.0 s, tail_gap -21.87 s. 039071 looped on a phrase.
+  Caught by the count above +4, and by a tail test that is two-sided: the coverage test used
+  to be `last_speech - last_word_end <= 1.5`, which passes an overrun. It is now the absolute
+  difference, and the next largest negative tail gap across 79 files is -0.11 s, so that side
+  has the same clean shoulder as the count side.
+- It duplicates a phrase that appears once. 074031, verified against the envelope: no hole at
+  the repeated position and a longest quiet run of 2.92 s. Neither count trip sees this one -
+  the count can land inside tolerance - and only a windowed read plus an envelope check does.
+  That is why the windowed read is the default and the whole-file pass is the fast first pass.
