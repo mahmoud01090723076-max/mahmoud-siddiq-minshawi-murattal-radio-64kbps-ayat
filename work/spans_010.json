@@ -3943,6 +3943,7 @@
    "samples_48000": 524160,
    "read": {
     "128": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 6},
      "read": true,
      "audio_bit_rate": "128000",
      "audio_sr": "44100",
@@ -3965,6 +3966,7 @@
      "note": "whole-file 7/7, first word \"ويقولون\" and last word \"صادقين\" both matched"
     },
     "64": {
+     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 6},
      "read": true,
      "audio_bit_rate": "64000",
      "audio_sr": "44100",
