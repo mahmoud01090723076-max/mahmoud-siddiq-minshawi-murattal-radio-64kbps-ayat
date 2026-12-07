@@ -443,17 +443,24 @@ The masters are 48000 Hz from misrquran.gov.eg.
     work: wI-029-037 would have put 020080 back to 3.92 and deleted the owners map, and wC-005-006
     would have deleted it too. Neither worker did anything wrong; the branches were cut an hour
     earlier.
-77. A verdict with no named reader is a state, not a zero, and the criterion must be applied the
-    same way every time: a block with no instrument field at all is unnamed, exactly as a block
-    whose instrument says "unknown". Counting only the explicit nulls made 005 look unread until
-    wC's stamp landed; counting absent as unnamed gives the honest split on the merged tree -
-    6,053 rows, 5,472 named, 197 with content and no named instrument (005: 120, 008: 76, 073: 1),
-    384 with neither content nor instrument (010: 110, 016: 129, 021: 2, 038: 1, and 142 across 28
-    tables of juz 30). Of those 384, owners report reads on disk for 381 (010 on wE's box, 016 on
-    wF's, juz 30 on wM's), so the rows with no read anywhere are 3: two in 021 and one in 038.
-    The distinction that must survive the good news: a whole-file ASR pass is not a windowed
-    per-row read with a measured coverage gap. wM's juz-30 ledgers support "every file was read
-    whole and the words are on disk"; they do not support "every row was windowed and stamped".
+77. A verdict with no named reader is a state, not a zero, and there are four of them, not three.
+    The criterion must also be applied one way: a block with no instrument field is unnamed exactly
+    as one whose instrument says "unknown" - counting only explicit nulls moved the total from 581
+    to 460 without a row changing, the narrowing-your-own-input fault in a counter. On the stamped
+    tree, 6,053 rows:
+      read and recorded, instrument named     5,614
+      read and recorded, instrument missing      77  (008: 76, 073: 1) - a labelling fix
+      read but never committed                  239  (010: 110, 016: 129) - a stamping job
+      not read yet                              123  (005: 120, wC at 8 of 238 row-editions and
+                                                      climbing; plus three rows with nothing)
+    The three with nothing anywhere: 021046.mp3 (21:46), 021067.mp3 (21:67), 038011.mp3 (38:11),
+    each carrying verdict "unexamined" and instrument "unknown" in both editions - the table says
+    unexamined rather than pretending, so the count of rows with no read on any disk is three and
+    they are named. 005 is work in progress and is labelled so: the heard text in its rows comes
+    from an earlier calibration run and does not stand behind the table. juz 30 moved from unread
+    to recorded on 668 stamped row-editions, and the whole-file qualifier is in the data on every
+    one of them, not only in a sentence: read_scope says "whole_file_pass, not a windowed per-row
+    read; no measured coverage gap".
 78. A heard token that occurs nowhere in the normalised reference is a mishearing by
     construction. tools/nonword.py carries the reference (tools/text_tokens.json, sha256
     051867f1...) and prints both vocabularies on every run: 14,568 distinct raw, which is wB's
@@ -463,3 +470,46 @@ The masters are 48000 Hz from misrquran.gov.eg.
     required, because such a spelling is a seat and not a mishearing, and --groups lists all 25 so
     a verdict that turned on one can be re-checked. The tool self-tests against an invented word
     and a word every surah contains, and refuses to run if either is wrong.
+
+79. The duration screen is a screen, not a proof. A duration argument is decisive only when the
+    implied words per second exceeds the fastest exact read in the same surah; otherwise a file
+    that could hold the words says nothing about whether it does. Measured over the whole tree on
+    both row shapes: 8,374 cleared row-editions have a computable margin (file duration minus the
+    seconds the heard words need at that surah's median rate). 215 of them rest on a duration
+    argument inside a five-second band with no repeat proof cited. They are not re-adjudicated;
+    they are listed as resting on a screen. The unit is the row-edition, each file once per
+    edition, so a count of files will be about half these figures and both are correct.
+    Rates for the three surahs where the test was applied and stated in the notes: 014 0.838
+    words per second (014038), 015 0.823 (015032), 016 0.848 (016073).
+80. A negative margin is not a fault. It means the heard count needs more seconds than the file
+    has, which is what a reader that over-hears produces: the transcript carries a repeated run
+    the audio cannot contain. 4,440 cleared row-editions sit there, and 3,551 sit between zero and
+    five seconds, where the arithmetic neither refutes nor supports. Read a negative margin as
+    "the reader over-heard and the row was cleared on other evidence", never as "the audio is
+    short" - a file whose span matches its plan cannot be short.
+81. The reader is deterministic; a disagreement is a difference of input. 41 of 41 re-reads with
+    identical config came back identical - same count, same first token, same last token, worst
+    delta 0 - half of them drawn from rows where two runs had disagreed. So the 79-of-246 figure
+    is not a noise floor. It is an unexplained difference between two runs, and the current lead
+    is that some 002 counts were made against a cut that predates the 002060|002061 override. Two
+    reads of the same row that disagree were not the same audio or not the same tool, and the pair
+    has to be identified before the disagreement says anything about the recitation.
+82. An install is an instrument. Every read record carries the reader's faster_whisper version,
+    its ctranslate2 version and the model.bin sha256, in fields or in the instrument string.
+    spangate --compare refuses a comparison between two records whose triples differ (exit 13) and
+    one where either side is unversioned (exit 14), naming both installs. As of this rule 0 of
+    11,620 read records in the tree carry the triple: every cross-worker comparison made so far
+    compares unnamed installs, and the gate says so instead of passing. An honest "unversioned" is
+    worth more than a backfilled guess.
+83. A part closes against the map, not against the files that arrived. A part is closed when every
+    ayah of its map range is present as a row and both editions carry a verdict of clean, cleared
+    or stands. Against canonical ayah counts the 68 ranges need 6,236 ayah rows and the tree holds
+    5,944: 292 absent, in five parts - 5 (39 rows, 002246-002284), 6 (2, 002285-002286), 51 (100,
+    037083-037182), 58 (55, 047031-049018), 61 (96, 056001-056096). 31 of 68 parts are closed.
+    Parts 5 and 6 are surah 2's tail, 41 ayat uncut, owner being confirmed - not unassigned.
+    A part that closes on the files it delivered is the same fault as a check that narrows its
+    own input; the account comes from tools/map.json against tools/ayah_counts.json.
+84. A cleared rate is a property of the surah's text, not of the build's quality. 013 clears 34 of
+    88 row-editions (38.6 percent) against 050's 17.4 percent, because 013 opens on muqatta'at
+    heard as letter names and carries fused spaces, split words and near-miss consonants. Quote a
+    rate with its surah named, or do not quote it.
