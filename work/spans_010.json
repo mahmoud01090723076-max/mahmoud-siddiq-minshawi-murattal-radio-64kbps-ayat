@@ -8579,7 +8579,8 @@
     "010108.mp3"
    ],
    "chunked": 2,
-   "_derived": "recomputed from the rows by tools/spanwrite.py"
+   "_derived": "recomputed from the rows by tools/spanwrite.py",
+   "_source": "128k repo"
   },
   "64": {
    "edition": "64",
@@ -8621,7 +8622,8 @@
     "010108.mp3"
    ],
    "chunked": 1,
-   "_derived": "recomputed from the rows by tools/spanwrite.py"
+   "_derived": "recomputed from the rows by tools/spanwrite.py",
+   "_source": "128k repo"
   }
  },
  "union_conflicts": [
