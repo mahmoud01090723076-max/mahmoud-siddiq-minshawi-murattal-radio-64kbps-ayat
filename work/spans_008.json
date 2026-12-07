@@ -37,6 +37,30 @@
     "br": "64000",
     "samples": 294368,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -59,6 +83,30 @@
     "br": "64000",
     "samples": 1356075,
     "delta": -1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -81,6 +129,30 @@
     "br": "64000",
     "samples": 1382976,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -103,6 +175,30 @@
     "br": "64000",
     "samples": 540887,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -125,6 +221,30 @@
     "br": "64000",
     "samples": 863258,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -147,6 +267,30 @@
     "br": "64000",
     "samples": 702767,
     "delta": 34
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -169,6 +313,30 @@
     "br": "64000",
     "samples": 730958,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -191,6 +359,30 @@
     "br": "64000",
     "samples": 1638756,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -213,6 +405,30 @@
     "br": "64000",
     "samples": 453348,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -235,6 +451,30 @@
     "br": "64000",
     "samples": 805487,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -257,6 +497,30 @@
     "br": "64000",
     "samples": 1071410,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -279,6 +543,30 @@
     "br": "64000",
     "samples": 2303564,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -301,6 +589,30 @@
     "br": "64000",
     "samples": 1383197,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -323,6 +635,30 @@
     "br": "64000",
     "samples": 975933,
     "delta": -1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -345,6 +681,30 @@
     "br": "64000",
     "samples": 489510,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -367,6 +727,30 @@
     "br": "64000",
     "samples": 645183,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -389,6 +773,30 @@
     "br": "64000",
     "samples": 1471176,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -411,6 +819,30 @@
     "br": "64000",
     "samples": 1302273,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -433,6 +865,30 @@
     "br": "64000",
     "samples": 387860,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -455,6 +911,30 @@
     "br": "64000",
     "samples": 1922099,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -477,6 +957,30 @@
     "br": "64000",
     "samples": 669879,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -499,6 +1003,30 @@
     "br": "64000",
     "samples": 422699,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -521,6 +1049,30 @@
     "br": "64000",
     "samples": 664146,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -543,6 +1095,30 @@
     "br": "64000",
     "samples": 708246,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -565,6 +1141,30 @@
     "br": "64000",
     "samples": 1207458,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -587,6 +1187,30 @@
     "br": "64000",
     "samples": 913091,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -609,6 +1233,30 @@
     "br": "64000",
     "samples": 1259717,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -631,6 +1279,30 @@
     "br": "64000",
     "samples": 702072,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -653,6 +1325,30 @@
     "br": "64000",
     "samples": 727209,
     "delta": -1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -675,6 +1371,30 @@
     "br": "64000",
     "samples": 1088609,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -697,6 +1417,30 @@
     "br": "64000",
     "samples": 931613,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -719,6 +1463,30 @@
     "br": "64000",
     "samples": 923895,
     "delta": -1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -741,6 +1509,30 @@
     "br": "64000",
     "samples": 1027530,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -763,6 +1555,30 @@
     "br": "64000",
     "samples": 771750,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -785,6 +1601,30 @@
     "br": "64000",
     "samples": 1319693,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -807,6 +1647,30 @@
     "br": "64000",
     "samples": 909342,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -829,6 +1693,30 @@
     "br": "64000",
     "samples": 1518143,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -851,6 +1739,30 @@
     "br": "64000",
     "samples": 1194449,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -873,6 +1785,30 @@
     "br": "64000",
     "samples": 889277,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -895,6 +1831,30 @@
     "br": "64000",
     "samples": 979020,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -917,6 +1877,30 @@
     "br": "64000",
     "samples": 697221,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -939,6 +1923,30 @@
     "br": "64000",
     "samples": 2266740,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -961,6 +1969,30 @@
     "br": "64000",
     "samples": 2064762,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -983,6 +2015,30 @@
     "br": "64000",
     "samples": 1271624,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1005,6 +2061,30 @@
     "br": "64000",
     "samples": 1138883,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1027,6 +2107,30 @@
     "br": "64000",
     "samples": 738479,
     "delta": 24
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1049,6 +2153,30 @@
     "br": "64000",
     "samples": 865683,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1071,6 +2199,30 @@
     "br": "64000",
     "samples": 1170855,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1093,6 +2245,30 @@
     "br": "64000",
     "samples": 2492753,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1115,6 +2291,30 @@
     "br": "64000",
     "samples": 1103603,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1137,6 +2337,30 @@
     "br": "64000",
     "samples": 799313,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1159,6 +2383,30 @@
     "br": "64000",
     "samples": 577931,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1181,6 +2429,30 @@
     "br": "64000",
     "samples": 1110879,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1203,6 +2475,30 @@
     "br": "64000",
     "samples": 1316385,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1225,6 +2521,30 @@
     "br": "64000",
     "samples": 1210799,
     "delta": 34
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1247,6 +2567,30 @@
     "br": "64000",
     "samples": 678920,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1269,6 +2613,30 @@
     "br": "64000",
     "samples": 722138,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1291,6 +2659,30 @@
     "br": "64000",
     "samples": 699206,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1313,6 +2705,30 @@
     "br": "64000",
     "samples": 1092143,
     "delta": 6
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1335,6 +2751,30 @@
     "br": "64000",
     "samples": 546179,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1357,6 +2797,30 @@
     "br": "64000",
     "samples": 2167074,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1379,6 +2843,30 @@
     "br": "64000",
     "samples": 709349,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1401,6 +2889,30 @@
     "br": "64000",
     "samples": 747936,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1423,6 +2935,30 @@
     "br": "64000",
     "samples": 1191141,
     "delta": -1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1445,6 +2981,30 @@
     "br": "64000",
     "samples": 472532,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1467,6 +3027,30 @@
     "br": "64000",
     "samples": 1707111,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1489,6 +3073,30 @@
     "br": "64000",
     "samples": 1737099,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1511,6 +3119,30 @@
     "br": "64000",
     "samples": 1036791,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1533,6 +3165,30 @@
     "br": "64000",
     "samples": 532287,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1555,6 +3211,30 @@
     "br": "64000",
     "samples": 741762,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1577,6 +3257,30 @@
     "br": "64000",
     "samples": 1808321,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "flagged by the read; whole-file ASR, coverage judged against the file's last speech end; every file checked against its own ayah's first and last word; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1599,6 +3303,30 @@
     "br": "64000",
     "samples": 740660,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1621,6 +3349,30 @@
     "br": "64000",
     "samples": 3300665,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1643,6 +3395,30 @@
     "br": "64000",
     "samples": 826214,
     "delta": 1
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1665,6 +3441,30 @@
     "br": "64000",
     "samples": 1151010,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   },
   {
@@ -1687,6 +3487,30 @@
     "br": "64000",
     "samples": 1359603,
     "delta": 0
+   },
+   "read_counts": {
+    "128": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    },
+    "64": {
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unexamined",
+     "note": "edition block records this file among its clean reads; no per-row count in this table; unverified_provenance: no per-row count and no transcript recorded",
+     "instrument": "unknown",
+     "transcript": "unknown"
+    }
    }
   }
  ],
