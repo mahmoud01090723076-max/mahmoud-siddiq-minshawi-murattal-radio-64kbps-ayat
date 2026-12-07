@@ -3320,8 +3320,7 @@
     "050040.mp3"
    ],
    "chunked": 0,
-   "_derived": "recomputed from the rows by tools/spanwrite.py",
-   "_source": "other repo"
+   "_derived": "recomputed from the rows by tools/spanwrite.py"
   },
   "64": {
    "edition": "64",
@@ -3338,8 +3337,7 @@
     "050040.mp3"
    ],
    "chunked": 0,
-   "_derived": "recomputed from the rows by tools/spanwrite.py",
-   "_source": "other repo"
+   "_derived": "recomputed from the rows by tools/spanwrite.py"
   }
  }
 }
