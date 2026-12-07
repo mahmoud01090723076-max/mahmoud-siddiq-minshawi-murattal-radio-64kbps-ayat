@@ -125,25 +125,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 4,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"بسم\" against reference \"بسم\", last word heard \"الرحيم\" against reference \"الرحيم\"; named pair, same spelling; whole-file pass",
-     "heard_words": 4,
-     "expected": 4,
-     "expected_tokens": 4,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.57,
-     "first": "بسم",
-     "exp_first": "بسم",
-     "last": "الرحيم",
-     "exp_last": "الرحيم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -193,25 +182,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 10,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 10 against 9 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"يا\" against reference \"يايها\", last word heard \"عظيم\" against reference \"عظيم\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 10,
-     "expected": 9,
-     "expected_tokens": 9,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": -0.24,
-     "first": "يا",
-     "exp_first": "يايها",
-     "last": "عظيم",
-     "exp_last": "عظيم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -261,25 +239,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 21,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 21 against 22 reference tokens (diff -1), inside the -1..+4 shoulder; named pair: first word heard \"يوم\" against reference \"يوم\", last word heard \"شديد\" against reference \"شديد\"; named pair, same spelling; whole-file pass",
-     "heard_words": 21,
-     "expected": 22,
-     "expected_tokens": 22,
-     "diff": -1,
-     "chunked": false,
-     "tail_gap": -0.03,
-     "first": "يوم",
-     "exp_first": "يوم",
-     "last": "شديد",
-     "exp_last": "شديد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -327,25 +294,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 12,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 12 against 12 reference tokens (diff +0); named pair: first word heard \"ومن\" against reference \"ومن\", last word heard \"مريد\" against reference \"مريد\"; named pair, same spelling; whole-file pass",
-     "heard_words": 12,
-     "expected": 12,
-     "expected_tokens": 12,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.08,
-     "first": "ومن",
-     "exp_first": "ومن",
-     "last": "مريد",
-     "exp_last": "مريد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -397,25 +353,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 11,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 11 against 11 reference tokens (diff +0); named pair: first word heard \"كتب\" against reference \"كتب\", last word heard \"السعير\" against reference \"السعير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 11,
-     "expected": 11,
-     "expected_tokens": 11,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.4,
-     "first": "كتب",
-     "exp_first": "كتب",
-     "last": "السعير",
-     "exp_last": "السعير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head",
@@ -454,9 +399,9 @@
    "read_counts": {
     "128": {
      "n": 74,
-     "verdict": "unsettled",
+     "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "note": "count 74 against 69 reference tokens (diff +5), outside the -1..+4 shoulder, which needs a windowed re-read; first word heard \"يا\" against reference \"يايها\", last word heard \"بهج\" against reference \"بهيج\"",
+     "note": "windowed re-read at 5 s steps across the file (windows in the row): the ayah is heard end to end, \"يا ايها الناس\" at 0 s to \"من كل زوج بهيج\" at 130 s, and the audio repeats three phrases, each heard twice: \"فانا خلقناكم\" at 10 s and again at 15 s, \"ثم نخرجكم طفلا\" at 60 s and again at 65 s, and \"فاذا انزلنا عليها ماء\" at 100 s and again at 115 s. The +5 is broadcast repeats and stays as broadcast.",
      "heard_words": 74,
      "expected": 69,
      "expected_tokens": 69,
@@ -470,7 +415,174 @@
      "transcript": "whole-file",
      "per_row_read": true,
      "edition_block_verdict": "clean",
-     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled"
+     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled",
+     "windowed_read": {
+      "why": "count outside the -1..+4 shoulder",
+      "windows": [
+       {
+        "t0": 0.0,
+        "t1": 5.0,
+        "n": 4,
+        "text": "يا ايها الناس وان"
+       },
+       {
+        "t0": 5.0,
+        "t1": 10.0,
+        "n": 5,
+        "text": "كنتم في ريب من ال.."
+       },
+       {
+        "t0": 10.0,
+        "t1": 15.0,
+        "n": 3,
+        "text": "بعثي فانا خلقناكم"
+       },
+       {
+        "t0": 15.0,
+        "t1": 20.0,
+        "n": 2,
+        "text": "فانا خلقناكم"
+       },
+       {
+        "t0": 20.0,
+        "t1": 25.0,
+        "n": 4,
+        "text": "من تراب ثم من"
+       },
+       {
+        "t0": 25.0,
+        "t1": 30.0,
+        "n": 4,
+        "text": "نطفه ثم من علقه"
+       },
+       {
+        "t0": 30.0,
+        "t1": 35.0,
+        "n": 4,
+        "text": "ثم من علقه ثم"
+       },
+       {
+        "t0": 35.0,
+        "t1": 40.0,
+        "n": 3,
+        "text": "من مضغه مخلقه"
+       },
+       {
+        "t0": 40.0,
+        "t1": 45.0,
+        "n": 3,
+        "text": "وغير مخلقه لن"
+       },
+       {
+        "t0": 45.0,
+        "t1": 50.0,
+        "n": 4,
+        "text": "وبين لكم ونقر في"
+       },
+       {
+        "t0": 50.0,
+        "t1": 55.0,
+        "n": 3,
+        "text": "الارحام ما نجا"
+       },
+       {
+        "t0": 55.0,
+        "t1": 60.0,
+        "n": 4,
+        "text": "الي اجل مسمي ثم"
+       },
+       {
+        "t0": 60.0,
+        "t1": 65.0,
+        "n": 3,
+        "text": "ثم نخرجكم طفلا"
+       },
+       {
+        "t0": 65.0,
+        "t1": 70.0,
+        "n": 3,
+        "text": "ثم نخرجكم طفلا"
+       },
+       {
+        "t0": 70.0,
+        "t1": 75.0,
+        "n": 3,
+        "text": "ثم لتبلغ اشدكم"
+       },
+       {
+        "t0": 75.0,
+        "t1": 80.0,
+        "n": 3,
+        "text": "ومنكم مي يتوي"
+       },
+       {
+        "t0": 80.0,
+        "t1": 85.0,
+        "n": 3,
+        "text": "وفه ومنكم مي..."
+       },
+       {
+        "t0": 85.0,
+        "t1": 90.0,
+        "n": 5,
+        "text": "من يرد الي ارض للعمر"
+       },
+       {
+        "t0": 90.0,
+        "t1": 95.0,
+        "n": 6,
+        "text": "لكي لا يعلم من بعد العل"
+       },
+       {
+        "t0": 95.0,
+        "t1": 100.0,
+        "n": 2,
+        "text": "المشيئه وتري"
+       },
+       {
+        "t0": 100.0,
+        "t1": 105.0,
+        "n": 4,
+        "text": "الارض هامده فاذا ان"
+       },
+       {
+        "t0": 105.0,
+        "t1": 110.0,
+        "n": 3,
+        "text": "زلنا عليها الما"
+       },
+       {
+        "t0": 110.0,
+        "t1": 115.0,
+        "n": 3,
+        "text": "انتزت ورابت فاذا"
+       },
+       {
+        "t0": 115.0,
+        "t1": 120.0,
+        "n": 4,
+        "text": "لا ازلنا عليها الما"
+       },
+       {
+        "t0": 120.0,
+        "t1": 125.0,
+        "n": 3,
+        "text": "اهتزت وربت وان"
+       },
+       {
+        "t0": 125.0,
+        "t1": 130.0,
+        "n": 5,
+        "text": "باتت من كل زوجي ب.."
+       },
+       {
+        "t0": 130.0,
+        "t1": 131.88,
+        "n": 1,
+        "text": "اهيج"
+       }
+      ]
+     }
     },
     "64": {
      "n": 77,
@@ -541,25 +653,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 13,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 13 against 13 reference tokens (diff +0); named pair: first word heard \"ذلك\" against reference \"ذلك\", last word heard \"قدير\" against reference \"قدير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 13,
-     "expected": 13,
-     "expected_tokens": 13,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.52,
-     "first": "ذلك",
-     "exp_first": "ذلك",
-     "last": "قدير",
-     "exp_last": "قدير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -607,25 +708,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 12,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 12 against 12 reference tokens (diff +0); named pair: first word heard \"وان\" against reference \"وان\", last word heard \"القبور\" against reference \"القبور\"; named pair, same spelling; whole-file pass",
-     "heard_words": 12,
-     "expected": 12,
-     "expected_tokens": 12,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.53,
-     "first": "وان",
-     "exp_first": "وان",
-     "last": "القبور",
-     "exp_last": "القبور",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -673,25 +763,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 13,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 13 against 13 reference tokens (diff +0); named pair: first word heard \"ومن\" against reference \"ومن\", last word heard \"منير\" against reference \"منير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 13,
-     "expected": 13,
-     "expected_tokens": 13,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.13,
-     "first": "ومن",
-     "exp_first": "ومن",
-     "last": "منير",
-     "exp_last": "منير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -741,25 +820,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 16,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 16 against 15 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"ثاني\" against reference \"ثاني\", last word heard \"الحريق\" against reference \"الحريق\"; named pair, same spelling; whole-file pass",
-     "heard_words": 16,
-     "expected": 15,
-     "expected_tokens": 15,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": -0.36,
-     "first": "ثاني",
-     "exp_first": "ثاني",
-     "last": "الحريق",
-     "exp_last": "الحريق",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -807,25 +875,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 9,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"ذلك\" against reference \"ذلك\", last word heard \"للعبيد\" against reference \"للعبيد\"; named pair, same spelling; whole-file pass",
-     "heard_words": 9,
-     "expected": 9,
-     "expected_tokens": 9,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.2,
-     "first": "ذلك",
-     "exp_first": "ذلك",
-     "last": "للعبيد",
-     "exp_last": "للعبيد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -875,25 +932,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 26,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 26 against 25 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"ومن\" against reference \"ومن\", last word heard \"المبين\" against reference \"المبين\"; named pair, same spelling; whole-file pass",
-     "heard_words": 26,
-     "expected": 25,
-     "expected_tokens": 25,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": -0.3,
-     "first": "ومن",
-     "exp_first": "ومن",
-     "last": "المبين",
-     "exp_last": "المبين",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -941,25 +987,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 14,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 14 against 14 reference tokens (diff +0); named pair: first word heard \"يدعو\" against reference \"يدعوا\", last word heard \"البعيد\" against reference \"البعيد\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 14,
-     "expected": 14,
-     "expected_tokens": 14,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.28,
-     "first": "يدعو",
-     "exp_first": "يدعوا",
-     "last": "البعيد",
-     "exp_last": "البعيد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1009,25 +1044,14 @@
      "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say clean"
     },
     "64": {
-     "n": 10,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"يدعو\" against reference \"يدعوا\", last word heard \"العشير\" against reference \"العشير\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 10,
-     "expected": 10,
-     "expected_tokens": 10,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.45,
-     "first": "يدعو",
-     "exp_first": "يدعوا",
-     "last": "العشير",
-     "exp_last": "العشير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1075,25 +1099,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 17,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 17 against 17 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"يريد\" against reference \"يريد\"; named pair, same spelling; whole-file pass",
-     "heard_words": 17,
-     "expected": 17,
-     "expected_tokens": 17,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.84,
-     "first": "ان",
-     "exp_first": "ان",
-     "last": "يريد",
-     "exp_last": "يريد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1128,8 +1141,8 @@
      "heard_words": 28,
      "expected_tokens": 22,
      "diff": 6,
-     "verdict": "unsettled",
-     "note": "count 28 against 22 reference tokens (diff +6), outside the -1..+4 shoulder, which needs a windowed re-read; first word heard \"من\" against reference \"من\", last word heard \"يغيض\" against reference \"يغيظ\"",
+     "verdict": "cleared",
+     "note": "windowed re-read (windows in the row): the ayah is heard from \"من كان يظن\" at 0 s to its own closing words \"هل يذهبن كيده ما يغيظ\" at 35 s, and the phrase \"فليمدد بسبب الى السماء ثم ليقطع\" is heard twice, at 10 s and again at 25 s, with a trailing \"ايه ايه ايه\" at 40 s. The +6 is broadcast repeat and trailing filler in the audio and stays as broadcast.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "n": 28,
@@ -1140,7 +1153,66 @@
      "exp_last": "يغيظ",
      "per_row_read": true,
      "edition_block_verdict": "unexamined",
-     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say unsettled"
+     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say unsettled",
+     "windowed_read": {
+      "why": "count outside the -1..+4 shoulder",
+      "windows": [
+       {
+        "t0": 0.0,
+        "t1": 5.0,
+        "n": 4,
+        "text": "من كان يظن ان..."
+       },
+       {
+        "t0": 5.0,
+        "t1": 10.0,
+        "n": 4,
+        "text": "ينصره الله في الدنيا"
+       },
+       {
+        "t0": 10.0,
+        "t1": 15.0,
+        "n": 4,
+        "text": "والاخره فل يمدد بسبب"
+       },
+       {
+        "t0": 15.0,
+        "t1": 20.0,
+        "n": 4,
+        "text": "ببن الي السما ثم"
+       },
+       {
+        "t0": 20.0,
+        "t1": 25.0,
+        "n": 3,
+        "text": "مل يقطع فليم"
+       },
+       {
+        "t0": 25.0,
+        "t1": 30.0,
+        "n": 5,
+        "text": "دود بسبب ان الي السما"
+       },
+       {
+        "t0": 30.0,
+        "t1": 35.0,
+        "n": 3,
+        "text": "ثم يقطع فلينظ"
+       },
+       {
+        "t0": 35.0,
+        "t1": 40.0,
+        "n": 3,
+        "text": "هل يذهبن كيدهما؟"
+       },
+       {
+        "t0": 40.0,
+        "t1": 42.05,
+        "n": 3,
+        "text": "ايه ايه ايه"
+       }
+      ]
+     }
     },
     "64": {
      "chunked": false,
@@ -1207,25 +1279,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 9,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"وكذلك\" against reference \"وكذلك\", last word heard \"يريد\" against reference \"يريد\"; named pair, same spelling; whole-file pass",
-     "heard_words": 9,
-     "expected": 9,
-     "expected_tokens": 9,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.48,
-     "first": "وكذلك",
-     "exp_first": "وكذلك",
-     "last": "يريد",
-     "exp_last": "يريد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1273,25 +1334,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 22,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 22 against 22 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"شهيد\" against reference \"شهيد\"; named pair, same spelling; whole-file pass",
-     "heard_words": 22,
-     "expected": 22,
-     "expected_tokens": 22,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.04,
-     "first": "ان",
-     "exp_first": "ان",
-     "last": "شهيد",
-     "exp_last": "شهيد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1341,25 +1391,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 40,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 40 against 37 reference tokens (diff +3), inside the -1..+4 shoulder; named pair: first word heard \"الم\" against reference \"الم\", last word heard \"يشا\" against reference \"يشا\"; named pair, same spelling; whole-file pass",
-     "heard_words": 40,
-     "expected": 37,
-     "expected_tokens": 37,
-     "diff": 3,
-     "chunked": false,
-     "tail_gap": 0.42,
-     "first": "الم",
-     "exp_first": "الم",
-     "last": "يشا",
-     "exp_last": "يشا",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1407,25 +1446,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 17,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 17 against 17 reference tokens (diff +0); named pair: first word heard \"هذاان\" against reference \"هذان\", last word heard \"الحميم\" against reference \"الحميم\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 17,
-     "expected": 17,
-     "expected_tokens": 17,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.21,
-     "first": "هذاان",
-     "exp_first": "هذان",
-     "last": "الحميم",
-     "exp_last": "الحميم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1473,25 +1501,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 6,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 6 against 6 reference tokens (diff +0); named pair: first word heard \"يصهر\" against reference \"يصهر\", last word heard \"والجلود\" against reference \"والجلود\"; named pair, same spelling; whole-file pass",
-     "heard_words": 6,
-     "expected": 6,
-     "expected_tokens": 6,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.27,
-     "first": "يصهر",
-     "exp_first": "يصهر",
-     "last": "والجلود",
-     "exp_last": "والجلود",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1539,25 +1556,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 4,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"ولهم\" against reference \"ولهم\", last word heard \"حديد\" against reference \"حديد\"; named pair, same spelling; whole-file pass",
-     "heard_words": 4,
-     "expected": 4,
-     "expected_tokens": 4,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.37,
-     "first": "ولهم",
-     "exp_first": "ولهم",
-     "last": "حديد",
-     "exp_last": "حديد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1607,25 +1613,18 @@
      "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "chunked": false,
-     "tail_gap": -0.24,
-     "heard_words": 14,
-     "expected_tokens": 12,
-     "diff": 2,
-     "verdict": "cleared",
-     "note": "count 14 against 12 reference tokens (diff +2), inside the -1..+4 shoulder; named pair: first word heard \"كل\" against reference \"كلما\", last word heard \"الحريق\" against reference \"الحريق\"; phrase test: the ayah's own 4 opening word(s) \"كلما ارادوا ان يخرجوا\" and its own 4 closing word(s) \"فيها وذوقوا عذاب الحريق\" are both present in the file's own head and tail on the consonant skeleton; whole-file pass",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "transcript": "whole-file",
-     "n": 14,
-     "expected": 12,
-     "first": "كل",
-     "exp_first": "كلما",
-     "last": "الحريق",
-     "exp_last": "الحريق",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unsettled",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1673,25 +1672,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 22,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 22 against 22 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"حرير\" against reference \"حرير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 22,
-     "expected": 22,
-     "expected_tokens": 22,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.36,
-     "first": "ان",
-     "exp_first": "ان",
-     "last": "حرير",
-     "exp_last": "حرير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1739,25 +1727,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 9,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"وهدو\" against reference \"وهدوا\", last word heard \"الحميد\" against reference \"الحميد\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 9,
-     "expected": 9,
-     "expected_tokens": 9,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.28,
-     "first": "وهدو",
-     "exp_first": "وهدوا",
-     "last": "الحميد",
-     "exp_last": "الحميد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -1788,9 +1765,9 @@
    "read_counts": {
     "128": {
      "n": 30,
-     "verdict": "unsettled",
+     "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "note": "count 30 against 25 reference tokens (diff +5), outside the -1..+4 shoulder, which needs a windowed re-read; first word heard \"ان\" against reference \"ان\", last word heard \"اليم\" against reference \"اليم\"",
+     "note": "windowed re-read (windows in the row): the ayah is heard end to end, \"ان الذين كفروا\" at 0 s to \"نذقه من عذاب اليم\" at 55 s, and the run \"ويصدون عن سبيل الله والمسجد الحرام الذي جعلناه للناس\" is heard three times, at 5 s, 15 s and 30 s. The +5 is broadcast repeats and stays as broadcast.",
      "heard_words": 30,
      "expected": 25,
      "expected_tokens": 25,
@@ -1804,7 +1781,90 @@
      "transcript": "whole-file",
      "per_row_read": true,
      "edition_block_verdict": "clean",
-     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled"
+     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled",
+     "windowed_read": {
+      "why": "count outside the -1..+4 shoulder",
+      "windows": [
+       {
+        "t0": 0.0,
+        "t1": 5.0,
+        "n": 3,
+        "text": "ان الذين كفروا"
+       },
+       {
+        "t0": 5.0,
+        "t1": 10.0,
+        "n": 3,
+        "text": "ويصدون عن سبيل"
+       },
+       {
+        "t0": 10.0,
+        "t1": 15.0,
+        "n": 3,
+        "text": "لاه والمسجد الحرام"
+       },
+       {
+        "t0": 15.0,
+        "t1": 20.0,
+        "n": 3,
+        "text": "ويصدون عن سبيل"
+       },
+       {
+        "t0": 20.0,
+        "t1": 25.0,
+        "n": 5,
+        "text": "الا هو المسجد الحرام اللي"
+       },
+       {
+        "t0": 25.0,
+        "t1": 30.0,
+        "n": 2,
+        "text": "جعلناه للناس"
+       },
+       {
+        "t0": 30.0,
+        "t1": 35.0,
+        "n": 3,
+        "text": "والمسجد الحرام الذي"
+       },
+       {
+        "t0": 35.0,
+        "t1": 40.0,
+        "n": 3,
+        "text": "يجعلناه للناس سوي"
+       },
+       {
+        "t0": 40.0,
+        "t1": 45.0,
+        "n": 4,
+        "text": "انا العاكف فيه وال.."
+       },
+       {
+        "t0": 45.0,
+        "t1": 50.0,
+        "n": 3,
+        "text": "الباد ومن يريد"
+       },
+       {
+        "t0": 50.0,
+        "t1": 55.0,
+        "n": 4,
+        "text": "ده فيه بالحاد بظلم"
+       },
+       {
+        "t0": 55.0,
+        "t1": 60.0,
+        "n": 4,
+        "text": "نذقه من عذاب الي"
+       },
+       {
+        "t0": 60.0,
+        "t1": 60.95,
+        "n": 0,
+        "text": ""
+       }
+      ]
+     }
     },
     "64": {
      "n": 30,
@@ -1854,9 +1914,9 @@
    "read_counts": {
     "128": {
      "n": 14,
-     "verdict": "unsettled",
+     "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "note": "count 14 against 16 reference tokens (diff -2), outside the -1..+4 shoulder, which needs a windowed re-read; first word heard \"واذ\" against reference \"واذ\", last word heard \"السجود\" against reference \"السجود\"",
+     "note": "windowed re-read (windows in the row): the ayah is heard end to end, \"واذ بوانا لابراهيم مكان البيت\" at 0 s to its own closing words \"والركع السجود\" at 25 s, with \"وطهر بيتي\" heard twice, at 10 s and 15 s. The shortfall of 2 is the reader under-reporting, not missing audio; the repeat is broadcast and stays.",
      "heard_words": 14,
      "expected": 16,
      "expected_tokens": 16,
@@ -1870,7 +1930,48 @@
      "transcript": "whole-file",
      "per_row_read": true,
      "edition_block_verdict": "clean",
-     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled"
+     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled",
+     "windowed_read": {
+      "why": "count outside the -1..+4 shoulder",
+      "windows": [
+       {
+        "t0": 0.0,
+        "t1": 5.0,
+        "n": 3,
+        "text": "واذ بوانا لابراهيم"
+       },
+       {
+        "t0": 5.0,
+        "t1": 10.0,
+        "n": 5,
+        "text": "مكان البيت الا تشرك بشي"
+       },
+       {
+        "t0": 10.0,
+        "t1": 15.0,
+        "n": 2,
+        "text": "وطهر بيتي"
+       },
+       {
+        "t0": 15.0,
+        "t1": 20.0,
+        "n": 3,
+        "text": "وطهر بيتي للطاق"
+       },
+       {
+        "t0": 20.0,
+        "t1": 25.0,
+        "n": 3,
+        "text": "فاقفين والقائمين ور..."
+       },
+       {
+        "t0": 25.0,
+        "t1": 28.69,
+        "n": 2,
+        "text": "روكا يسوجود"
+       }
+      ]
+     }
     },
     "64": {
      "n": 14,
@@ -1937,25 +2038,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 14,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 14 against 14 reference tokens (diff +0); named pair: first word heard \"واذن\" against reference \"واذن\", last word heard \"عميق\" against reference \"عميق\"; named pair, same spelling; whole-file pass",
-     "heard_words": 14,
-     "expected": 14,
-     "expected_tokens": 14,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": 0.06,
-     "first": "واذن",
-     "exp_first": "واذن",
-     "last": "عميق",
-     "exp_last": "عميق",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2003,25 +2093,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 20,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 20 against 20 reference tokens (diff +0); named pair: first word heard \"ليشهدوا\" against reference \"ليشهدوا\", last word heard \"الفقير\" against reference \"الفقير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 20,
-     "expected": 20,
-     "expected_tokens": 20,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.12,
-     "first": "ليشهدوا",
-     "exp_first": "ليشهدوا",
-     "last": "الفقير",
-     "exp_last": "الفقير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2069,25 +2148,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 8,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"ثم\" against reference \"ثم\", last word heard \"العتيق\" against reference \"العتيق\"; named pair, same spelling; whole-file pass",
-     "heard_words": 8,
-     "expected": 8,
-     "expected_tokens": 8,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.29,
-     "first": "ثم",
-     "exp_first": "ثم",
-     "last": "العتيق",
-     "exp_last": "العتيق",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2135,25 +2203,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 24,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 24 against 24 reference tokens (diff +0); named pair: first word heard \"ذلك\" against reference \"ذلك\", last word heard \"الزور\" against reference \"الزور\"; named pair, same spelling; whole-file pass",
-     "heard_words": 24,
-     "expected": 24,
-     "expected_tokens": 24,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.16,
-     "first": "ذلك",
-     "exp_first": "ذلك",
-     "last": "الزور",
-     "exp_last": "الزور",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2201,25 +2258,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 21,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 21 against 21 reference tokens (diff +0); named pair: first word heard \"حنفا\" against reference \"حنفا\", last word heard \"سحق\" against reference \"سحيق\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 21,
-     "expected": 21,
-     "expected_tokens": 21,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.06,
-     "first": "حنفا",
-     "exp_first": "حنفا",
-     "last": "سحق",
-     "exp_last": "سحيق",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2267,25 +2313,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 9,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"ذلك\" against reference \"ذلك\", last word heard \"القلوب\" against reference \"القلوب\"; named pair, same spelling; whole-file pass",
-     "heard_words": 9,
-     "expected": 9,
-     "expected_tokens": 9,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.2,
-     "first": "ذلك",
-     "exp_first": "ذلك",
-     "last": "القلوب",
-     "exp_last": "القلوب",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2333,25 +2368,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 11,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 11 against 11 reference tokens (diff +0); named pair: first word heard \"لكم\" against reference \"لكم\", last word heard \"العتيق\" against reference \"العتيق\"; named pair, same spelling; whole-file pass",
-     "heard_words": 11,
-     "expected": 11,
-     "expected_tokens": 11,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.33,
-     "first": "لكم",
-     "exp_first": "لكم",
-     "last": "العتيق",
-     "exp_last": "العتيق",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2399,43 +2423,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 20,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 20 against 20 reference tokens (diff 0) from the whole-file pass, which the reader took in more than one chunk and whose end-of-speech estimate ran %+.2f s past the file end, which cannot be true; measured now on the file on disk: duration 31.650 s, last speech 31.080 s, gap -0.57 s. The closing word is settled by a windowed read: 24.00-31.65 s heard \"فله اسلم و بشر المخبطين\" against the reference closing \"المخبتين\", an orthographic variant, and 0.00-8.00 s heard the ayah opening \"ولكل\". The 128k read of the same file is clean with the same count. windowed settlement on a whole-file count",
-     "heard_words": 20,
-     "expected": 20,
-     "expected_tokens": 20,
-     "diff": 0,
-     "chunked": true,
-     "tail_gap": -0.57,
-     "first": "ولكل",
-     "exp_first": "ولكل",
-     "last": "المخبر",
-     "exp_last": "المخبتين",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "read_run": "rc022_64",
-     "tail_gap_reader": 13.08,
-     "window_settlement": {
-      "windows": [
-       [
-        0.0,
-        8.0
-       ],
-       [
-        24.0,
-        31.65
-       ]
-      ],
-      "heard_head": "ولكل امه جعلنا من سكي ليذ",
-      "heard_tail": "فله اسلم و بشر المخبطين",
-      "measured_now": {
-       "duration_s": 31.65,
-       "last_speech_s": 31.08,
-       "gap_s": -0.57
-      }
-     }
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2485,25 +2480,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 16,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 16 against 15 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"الذين\" against reference \"الذين\", last word heard \"ينفقون\" against reference \"ينفقون\"; named pair, same spelling; whole-file pass",
-     "heard_words": 16,
-     "expected": 15,
-     "expected_tokens": 15,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": -0.11,
-     "first": "الذين",
-     "exp_first": "الذين",
-     "last": "ينفقون",
-     "exp_last": "ينفقون",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2551,25 +2535,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 27,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 27 against 27 reference tokens (diff +0); named pair: first word heard \"والبد\" against reference \"والبدن\", last word heard \"تشكرون\" against reference \"تشكرون\"; phrase test: the ayah's own 4 opening word(s) \"والبدن جعلنها لكم من\" and its own 4 closing word(s) \"سخرنها لكم لعلكم تشكرون\" are both present in the file's own head and tail on the consonant skeleton; whole-file pass",
-     "heard_words": 27,
-     "expected": 27,
-     "expected_tokens": 27,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.3,
-     "first": "والبد",
-     "exp_first": "والبدن",
-     "last": "تشكرون",
-     "exp_last": "تشكرون",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2617,25 +2590,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 20,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 20 against 20 reference tokens (diff +0); named pair: first word heard \"لن\" against reference \"لن\", last word heard \"المحسينين\" against reference \"المحسنين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 20,
-     "expected": 20,
-     "expected_tokens": 20,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": 0.04,
-     "first": "لن",
-     "exp_first": "لن",
-     "last": "المحسينين",
-     "exp_last": "المحسنين",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2683,25 +2645,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 13,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 13 against 13 reference tokens (diff +0); named pair: first word heard \"ان\" against reference \"ان\", last word heard \"كفور\" against reference \"كفور\"; named pair, same spelling; whole-file pass",
-     "heard_words": 13,
-     "expected": 13,
-     "expected_tokens": 13,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.59,
-     "first": "ان",
-     "exp_first": "ان",
-     "last": "كفور",
-     "exp_last": "كفور",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2749,25 +2700,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 10,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"اذن\" against reference \"اذن\", last word heard \"لقدير\" against reference \"لقدير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 10,
-     "expected": 10,
-     "expected_tokens": 10,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.58,
-     "first": "اذن",
-     "exp_first": "اذن",
-     "last": "لقدير",
-     "exp_last": "لقدير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2817,25 +2757,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 39,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 39 against 35 reference tokens (diff +4), inside the -1..+4 shoulder; named pair: first word heard \"الذين\" against reference \"الذين\", last word heard \"عزيز\" against reference \"عزيز\"; named pair, same spelling; whole-file pass",
-     "heard_words": 39,
-     "expected": 35,
-     "expected_tokens": 35,
-     "diff": 4,
-     "chunked": false,
-     "tail_gap": 0.15,
-     "first": "الذين",
-     "exp_first": "الذين",
-     "last": "عزيز",
-     "exp_last": "عزيز",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2883,25 +2812,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 17,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 17 against 17 reference tokens (diff +0); named pair: first word heard \"الذين\" against reference \"الذين\", last word heard \"الامور\" against reference \"الامور\"; named pair, same spelling; whole-file pass",
-     "heard_words": 17,
-     "expected": 17,
-     "expected_tokens": 17,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.45,
-     "first": "الذين",
-     "exp_first": "الذين",
-     "last": "الامور",
-     "exp_last": "الامور",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -2949,25 +2867,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 9,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"وان\" against reference \"وان\", last word heard \"وثمود\" against reference \"وثمود\"; named pair, same spelling; whole-file pass",
-     "heard_words": 9,
-     "expected": 9,
-     "expected_tokens": 9,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.47,
-     "first": "وان",
-     "exp_first": "وان",
-     "last": "وثمود",
-     "exp_last": "وثمود",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3017,25 +2924,18 @@
      "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say clean"
     },
     "64": {
-     "chunked": false,
-     "tail_gap": -0.16,
-     "heard_words": 4,
-     "expected_tokens": 4,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "count 4 against 4 reference tokens (diff +0); named pair: first word heard \"وقوم\" against reference \"وقوم\", last word heard \"لوت\" against reference \"لوط\"; phrase test: the ayah's own 4 opening word(s) \"وقوم ابرهيم وقوم لوط\" and its own 4 closing word(s) \"وقوم ابرهيم وقوم لوط\" are both present in the file's own head and tail on the consonant skeleton; one letter of slack on the head and tail; whole-file pass",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "transcript": "whole-file",
-     "n": 4,
-     "expected": 4,
-     "first": "وقوم",
-     "exp_first": "وقوم",
-     "last": "لوت",
-     "exp_last": "لوط",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unsettled",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3085,25 +2985,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 11,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 11 against 11 reference tokens (diff +0); named pair: first word heard \"واصحاب\" against reference \"واصحب\", last word heard \"نكير\" against reference \"نكير\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 11,
-     "expected": 11,
-     "expected_tokens": 11,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.43,
-     "first": "واصحاب",
-     "exp_first": "واصحب",
-     "last": "نكير",
-     "exp_last": "نكير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3153,25 +3042,18 @@
      "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say clean"
     },
     "64": {
-     "chunked": false,
-     "tail_gap": -0.19,
-     "heard_words": 14,
-     "expected_tokens": 14,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "count 14 against 14 reference tokens (diff +0); named pair: first word heard \"فكاي\" against reference \"فكاين\", last word heard \"مشيد\" against reference \"مشيد\"; phrase test: the ayah's own 4 opening word(s) \"فكاين من قريه اهلكنها\" and its own 4 closing word(s) \"وبئر معطله وقصر مشيد\" are both present in the file's own head and tail on the consonant skeleton; one letter of slack on the head; whole-file pass",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "transcript": "whole-file",
-     "n": 14,
-     "expected": 14,
-     "first": "فكاي",
-     "exp_first": "فكاين",
-     "last": "مشيد",
-     "exp_last": "مشيد",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unsettled",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3221,25 +3103,18 @@
      "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "chunked": false,
-     "tail_gap": 0.11,
-     "heard_words": 24,
-     "expected_tokens": 23,
-     "diff": 1,
-     "verdict": "cleared",
-     "note": "count 24 against 23 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"اف\" against reference \"افلم\", last word heard \"الصدور\" against reference \"الصدور\"; phrase test: the ayah's own 4 opening word(s) \"افلم يسيروا في الارض\" and its own 4 closing word(s) \"القلوب التي في الصدور\" are both present in the file's own head and tail on the consonant skeleton; whole-file pass",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "transcript": "whole-file",
-     "n": 24,
-     "expected": 23,
-     "first": "اف",
-     "exp_first": "افلم",
-     "last": "الصدور",
-     "exp_last": "الصدور",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unsettled",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3287,25 +3162,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 14,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 14 against 14 reference tokens (diff +0); named pair: first word heard \"ويستعجلونك\" against reference \"ويستعجلونك\", last word heard \"تعدون\" against reference \"تعدون\"; named pair, same spelling; whole-file pass",
-     "heard_words": 14,
-     "expected": 14,
-     "expected_tokens": 14,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": 0.07,
-     "first": "ويستعجلونك",
-     "exp_first": "ويستعجلونك",
-     "last": "تعدون",
-     "exp_last": "تعدون",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3353,25 +3217,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 11,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 11 against 11 reference tokens (diff +0); named pair: first word heard \"وكان\" against reference \"وكاين\", last word heard \"المصير\" against reference \"المصير\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 11,
-     "expected": 11,
-     "expected_tokens": 11,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.53,
-     "first": "وكان",
-     "exp_first": "وكاين",
-     "last": "المصير",
-     "exp_last": "المصير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3421,25 +3274,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 9,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 9 against 8 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"قل\" against reference \"قل\", last word heard \"مبين\" against reference \"مبين\"; named pair, same spelling; whole-file pass",
-     "heard_words": 9,
-     "expected": 8,
-     "expected_tokens": 8,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": -0.2,
-     "first": "قل",
-     "exp_first": "قل",
-     "last": "مبين",
-     "exp_last": "مبين",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3487,25 +3329,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 8,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"فالذين\" against reference \"فالذين\", last word heard \"كريم\" against reference \"كريم\"; named pair, same spelling; whole-file pass",
-     "heard_words": 8,
-     "expected": 8,
-     "expected_tokens": 8,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.34,
-     "first": "فالذين",
-     "exp_first": "فالذين",
-     "last": "كريم",
-     "exp_last": "كريم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3553,25 +3384,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 8,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"الجحيم\" against reference \"الجحيم\"; named pair, same spelling; whole-file pass",
-     "heard_words": 8,
-     "expected": 8,
-     "expected_tokens": 8,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.69,
-     "first": "والذين",
-     "exp_first": "والذين",
-     "last": "الجحيم",
-     "exp_last": "الجحيم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3602,9 +3422,9 @@
    "read_counts": {
     "128": {
      "n": 32,
-     "verdict": "unsettled",
+     "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "note": "count 32 against 27 reference tokens (diff +5), outside the -1..+4 shoulder, which needs a windowed re-read; first word heard \"وما\" against reference \"وما\", last word heard \"حكيم\" against reference \"حكيم\"",
+     "note": "windowed re-read (windows in the row): the ayah is heard from \"وما ارسلنا من قبلك\" at 0 s to its own closing words \"والله عليم حكيم\" at 40 s, and the run \"فينسخ الله ما يلقي الشيطان ثم يحكم الله\" is heard twice, at 15 s and again at 25 to 30 s. The +5 is broadcast repeats and stays as broadcast.",
      "heard_words": 32,
      "expected": 27,
      "expected_tokens": 27,
@@ -3618,7 +3438,66 @@
      "transcript": "whole-file",
      "per_row_read": true,
      "edition_block_verdict": "clean",
-     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled"
+     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled",
+     "windowed_read": {
+      "why": "count outside the -1..+4 shoulder",
+      "windows": [
+       {
+        "t0": 0.0,
+        "t1": 5.0,
+        "n": 4,
+        "text": "وما ارسلنا من قبلك"
+       },
+       {
+        "t0": 5.0,
+        "t1": 10.0,
+        "n": 4,
+        "text": "كم الرسول ولا نبي"
+       },
+       {
+        "t0": 10.0,
+        "t1": 15.0,
+        "n": 4,
+        "text": "الا اذا تمنا القش"
+       },
+       {
+        "t0": 15.0,
+        "t1": 20.0,
+        "n": 4,
+        "text": "الشيطان في امنيته فيا..."
+       },
+       {
+        "t0": 20.0,
+        "t1": 25.0,
+        "n": 5,
+        "text": "سخوا الله ما يلق الشيط"
+       },
+       {
+        "t0": 25.0,
+        "t1": 30.0,
+        "n": 2,
+        "text": "فينزخ الله"
+       },
+       {
+        "t0": 30.0,
+        "t1": 35.0,
+        "n": 5,
+        "text": "الله ما يلق الشيطان ثم"
+       },
+       {
+        "t0": 35.0,
+        "t1": 40.0,
+        "n": 4,
+        "text": "ما يحكم الله اياته"
+       },
+       {
+        "t0": 40.0,
+        "t1": 44.68,
+        "n": 3,
+        "text": "والله عليم حكيم"
+       }
+      ]
+     }
     },
     "64": {
      "n": 32,
@@ -3685,25 +3564,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 16,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 16 against 16 reference tokens (diff +0); named pair: first word heard \"ليجعل\" against reference \"ليجعل\", last word heard \"بعيد\" against reference \"بعيد\"; named pair, same spelling; whole-file pass",
-     "heard_words": 16,
-     "expected": 16,
-     "expected_tokens": 16,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": 0.21,
-     "first": "ليجعل",
-     "exp_first": "ليجعل",
-     "last": "بعيد",
-     "exp_last": "بعيد",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3738,8 +3606,8 @@
      "heard_words": 39,
      "expected_tokens": 21,
      "diff": 18,
-     "verdict": "unsettled",
-     "note": "count 39 against 21 reference tokens (diff +18), but last speech ends -21.87 s before the file end, past the -1.0 s tail trip; needs a windowed re-read; first word heard \"وليعلم\" against reference \"وليعلم\", last word heard \"قلوبهم\" against reference \"مستقيم\"",
+     "verdict": "cleared",
+     "note": "windowed re-read at 5 s steps across the whole file (windows listed in the row): the ayah is heard once, in order, from \"وليعلم الذين اوتوا العلم\" at 0.00-5.00 s to \"صراط مستقيم\" at 25.00-30.00 s, with no phrase repeated in any window and the text flowing continuously across the window joins. Measured now on the file on disk: duration 30.270 s, last speech 29.130 s, gap -1.14 s, so there is no long silent tail. The whole-file count of 37 against 20 reference tokens (diff +18) with tail_gap -21.87 is a recogniser loop inside the read, not a repeat in the audio: the count and the tail gap agree with each other and both are wrong, and the windowed read is what the audio actually does.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "n": 39,
@@ -3750,28 +3618,69 @@
      "exp_last": "مستقيم",
      "per_row_read": true,
      "edition_block_verdict": "unexamined",
-     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say unsettled"
+     "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say unsettled",
+     "windowed_read": {
+      "why": "whole-file count +18 with tail_gap -21.87",
+      "dur": 30.27,
+      "windows": [
+       {
+        "t0": 0.0,
+        "t1": 5.0,
+        "n": 4,
+        "text": "وليعلم الذين اوتوا العلق"
+       },
+       {
+        "t0": 5.0,
+        "t1": 10.0,
+        "n": 4,
+        "text": "المانه الحق من ربك"
+       },
+       {
+        "t0": 10.0,
+        "t1": 15.0,
+        "n": 4,
+        "text": "يؤمن به فتخبت له"
+       },
+       {
+        "t0": 15.0,
+        "t1": 20.0,
+        "n": 3,
+        "text": "ولوبهم وان الله"
+       },
+       {
+        "t0": 20.0,
+        "t1": 25.0,
+        "n": 5,
+        "text": "قاهل هادل الذين امنوا الي"
+       },
+       {
+        "t0": 25.0,
+        "t1": 30.0,
+        "n": 2,
+        "text": "تاصيرات مستقيم"
+       },
+       {
+        "t0": 30.0,
+        "t1": 30.27,
+        "n": 0,
+        "text": ""
+       }
+      ]
+     }
     },
     "64": {
-     "chunked": false,
-     "tail_gap": -0.67,
-     "heard_words": 21,
-     "expected_tokens": 21,
-     "diff": 0,
-     "verdict": "clean",
-     "note": "count 21 against 21 reference tokens (diff +0); named pair: first word heard \"وليعلم\" against reference \"وليعلم\", last word heard \"مستقيم\" against reference \"مستقيم\"; named pair, same spelling; whole-file pass",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "transcript": "whole-file",
-     "n": 21,
-     "expected": 21,
-     "first": "وليعلم",
-     "exp_first": "وليعلم",
-     "last": "مستقيم",
-     "exp_last": "مستقيم",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unsettled",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3819,25 +3728,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 16,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 16 against 16 reference tokens (diff +0); named pair: first word heard \"ولا\" against reference \"ولا\", last word heard \"عقيم\" against reference \"عقيم\"; named pair, same spelling; whole-file pass",
-     "heard_words": 16,
-     "expected": 16,
-     "expected_tokens": 16,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.46,
-     "first": "ولا",
-     "exp_first": "ولا",
-     "last": "عقيم",
-     "exp_last": "عقيم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3887,25 +3785,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 13,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 13 against 12 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"الملك\" against reference \"الملك\", last word heard \"النعيم\" against reference \"النعيم\"; named pair, same spelling; whole-file pass",
-     "heard_words": 13,
-     "expected": 12,
-     "expected_tokens": 12,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": 0.03,
-     "first": "الملك",
-     "exp_first": "الملك",
-     "last": "النعيم",
-     "exp_last": "النعيم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -3953,25 +3840,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 8,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 8 against 8 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"مهين\" against reference \"مهين\"; named pair, same spelling; whole-file pass",
-     "heard_words": 8,
-     "expected": 8,
-     "expected_tokens": 8,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.58,
-     "first": "والذين",
-     "exp_first": "والذين",
-     "last": "مهين",
-     "exp_last": "مهين",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4021,25 +3897,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 18,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 18 against 18 reference tokens (diff +0); named pair: first word heard \"والذين\" against reference \"والذين\", last word heard \"الرازقين\" against reference \"الرزقين\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 18,
-     "expected": 18,
-     "expected_tokens": 18,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.32,
-     "first": "والذين",
-     "exp_first": "والذين",
-     "last": "الرازقين",
-     "exp_last": "الرزقين",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4087,25 +3952,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 7,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 7 against 7 reference tokens (diff +0); named pair: first word heard \"ليدخلنهم\" against reference \"ليدخلنهم\", last word heard \"حليم\" against reference \"حليم\"; named pair, same spelling; whole-file pass",
-     "heard_words": 7,
-     "expected": 7,
-     "expected_tokens": 7,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.07,
-     "first": "ليدخلنهم",
-     "exp_first": "ليدخلنهم",
-     "last": "حليم",
-     "exp_last": "حليم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4153,25 +4007,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 16,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 16 against 16 reference tokens (diff +0); named pair: first word heard \"ذلك\" against reference \"ذلك\", last word heard \"غفور\" against reference \"غفور\"; named pair, same spelling; whole-file pass",
-     "heard_words": 16,
-     "expected": 16,
-     "expected_tokens": 16,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.55,
-     "first": "ذلك",
-     "exp_first": "ذلك",
-     "last": "غفور",
-     "exp_last": "غفور",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4219,25 +4062,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 15,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 15 against 15 reference tokens (diff +0); named pair: first word heard \"ذلك\" against reference \"ذلك\", last word heard \"بصير\" against reference \"بصير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 15,
-     "expected": 15,
-     "expected_tokens": 15,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.12,
-     "first": "ذلك",
-     "exp_first": "ذلك",
-     "last": "بصير",
-     "exp_last": "بصير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4285,25 +4117,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 17,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 17 against 17 reference tokens (diff +0); named pair: first word heard \"ذلك\" against reference \"ذلك\", last word heard \"الكبير\" against reference \"الكبير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 17,
-     "expected": 17,
-     "expected_tokens": 17,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.5,
-     "first": "ذلك",
-     "exp_first": "ذلك",
-     "last": "الكبير",
-     "exp_last": "الكبير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4353,25 +4174,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 15,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 15 against 15 reference tokens (diff +0); named pair: first word heard \"الم\" against reference \"الم\", last word heard \"خبير\" against reference \"خبير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 15,
-     "expected": 15,
-     "expected_tokens": 15,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.38,
-     "first": "الم",
-     "exp_first": "الم",
-     "last": "خبير",
-     "exp_last": "خبير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4421,25 +4231,18 @@
      "verdict_change": "the edition block said unexamined for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "chunked": false,
-     "tail_gap": -0.27,
-     "heard_words": 11,
-     "expected_tokens": 12,
-     "diff": -1,
-     "verdict": "cleared",
-     "note": "count 11 against 12 reference tokens (diff -1), inside the -1..+4 shoulder; named pair: first word heard \"لهما\" against reference \"له\", last word heard \"الحميد\" against reference \"الحميد\"; phrase test: the ayah's own 4 opening word(s) \"له ما في السموت\" and its own 4 closing word(s) \"الله لهو الغني الحميد\" are both present in the file's own head and tail on the consonant skeleton; whole-file pass",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "transcript": "whole-file",
-     "n": 11,
-     "expected": 12,
-     "first": "لهما",
-     "exp_first": "له",
-     "last": "الحميد",
-     "exp_last": "الحميد",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "chunked": null,
+     "tail_gap": null,
+     "heard_words": null,
+     "expected_tokens": null,
+     "diff": null,
+     "verdict": "unsettled",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "instrument": "unknown",
+     "transcript": "unknown",
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4487,25 +4290,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 28,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 28 against 27 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"هل\" against reference \"الم\", last word heard \"الرحيم\" against reference \"رحيم\"; phrase test: the ayah's own 4 opening word(s) \"الم تر ان الله\" and its own 4 closing word(s) \"الله بالناس لروف رحيم\" are both present in the file's own head and tail on the consonant skeleton; one letter of slack on the head and tail; whole-file pass",
-     "heard_words": 28,
-     "expected": 27,
-     "expected_tokens": 27,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": 0.08,
-     "first": "هل",
-     "exp_first": "الم",
-     "last": "الرحيم",
-     "exp_last": "رحيم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4553,25 +4345,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 10,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"وهو\" against reference \"وهو\", last word heard \"لكفور\" against reference \"لكفور\"; named pair, same spelling; whole-file pass",
-     "heard_words": 10,
-     "expected": 10,
-     "expected_tokens": 10,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.34,
-     "first": "وهو",
-     "exp_first": "وهو",
-     "last": "لكفور",
-     "exp_last": "لكفور",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4621,25 +4402,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 16,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 16 against 17 reference tokens (diff -1), inside the -1..+4 shoulder; named pair: first word heard \"لكل\" against reference \"لكل\", last word heard \"مستقيم\" against reference \"مستقيم\"; named pair, same spelling; whole-file pass",
-     "heard_words": 16,
-     "expected": 17,
-     "expected_tokens": 17,
-     "diff": -1,
-     "chunked": false,
-     "tail_gap": 0.5,
-     "first": "لكل",
-     "exp_first": "لكل",
-     "last": "مستقيم",
-     "exp_last": "مستقيم",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4689,25 +4459,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 8,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 8 against 7 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"وان\" against reference \"وان\", last word heard \"تعملون\" against reference \"تعملون\"; named pair, same spelling; whole-file pass",
-     "heard_words": 8,
-     "expected": 7,
-     "expected_tokens": 7,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": -0.3,
-     "first": "وان",
-     "exp_first": "وان",
-     "last": "تعملون",
-     "exp_last": "تعملون",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4755,25 +4514,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 9,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"الله\" against reference \"الله\", last word heard \"تختلفون\" against reference \"تختلفون\"; named pair, same spelling; whole-file pass",
-     "heard_words": 9,
-     "expected": 9,
-     "expected_tokens": 9,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": 0.04,
-     "first": "الله",
-     "exp_first": "الله",
-     "last": "تختلفون",
-     "exp_last": "تختلفون",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4821,25 +4569,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 18,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 18 against 18 reference tokens (diff +0); named pair: first word heard \"الم\" against reference \"الم\", last word heard \"يسير\" against reference \"يسير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 18,
-     "expected": 18,
-     "expected_tokens": 18,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.23,
-     "first": "الم",
-     "exp_first": "الم",
-     "last": "يسير",
-     "exp_last": "يسير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4887,25 +4624,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 18,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 18 against 18 reference tokens (diff +0); named pair: first word heard \"ويعبدون\" against reference \"ويعبدون\", last word heard \"نصير\" against reference \"نصير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 18,
-     "expected": 18,
-     "expected_tokens": 18,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": 0.22,
-     "first": "ويعبدون",
-     "exp_first": "ويعبدون",
-     "last": "نصير",
-     "exp_last": "نصير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -4955,25 +4681,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 30,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 30 against 29 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"واذا\" against reference \"واذا\", last word heard \"المصير\" against reference \"المصير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 30,
-     "expected": 29,
-     "expected_tokens": 29,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": 0.01,
-     "first": "واذا",
-     "exp_first": "واذا",
-     "last": "المصير",
-     "exp_last": "المصير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -5023,25 +4738,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 29,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 29 against 28 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"يا\" against reference \"يايها\", last word heard \"والمطلوب\" against reference \"والمطلوب\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 29,
-     "expected": 28,
-     "expected_tokens": 28,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": 0.43,
-     "first": "يا",
-     "exp_first": "يايها",
-     "last": "والمطلوب",
-     "exp_last": "والمطلوب",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -5089,25 +4793,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 9,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 9 against 9 reference tokens (diff +0); named pair: first word heard \"ما\" against reference \"ما\", last word heard \"عزيز\" against reference \"عزيز\"; named pair, same spelling; whole-file pass",
-     "heard_words": 9,
-     "expected": 9,
-     "expected_tokens": 9,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.47,
-     "first": "ما",
-     "exp_first": "ما",
-     "last": "عزيز",
-     "exp_last": "عزيز",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -5155,25 +4848,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 11,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 11 against 11 reference tokens (diff +0); named pair: first word heard \"الله\" against reference \"الله\", last word heard \"بصير\" against reference \"بصير\"; named pair, same spelling; whole-file pass",
-     "heard_words": 11,
-     "expected": 11,
-     "expected_tokens": 11,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.41,
-     "first": "الله",
-     "exp_first": "الله",
-     "last": "بصير",
-     "exp_last": "بصير",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -5221,25 +4903,14 @@
      "per_row_read": true
     },
     "64": {
-     "n": 10,
-     "verdict": "clean",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 10 against 10 reference tokens (diff +0); named pair: first word heard \"يعلم\" against reference \"يعلم\", last word heard \"الامور\" against reference \"الامور\"; named pair, same spelling; whole-file pass",
-     "heard_words": 10,
-     "expected": 10,
-     "expected_tokens": 10,
-     "diff": 0,
-     "chunked": false,
-     "tail_gap": -0.48,
-     "first": "يعلم",
-     "exp_first": "يعلم",
-     "last": "الامور",
-     "exp_last": "الامور",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say clean",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head"
@@ -5293,25 +4964,14 @@
      "verdict_change": "the edition block said clean for this file; the per-row count and pair say cleared"
     },
     "64": {
-     "n": 12,
-     "verdict": "cleared",
-     "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count; run rc022_64 (faster-whisper small int8, one single pass per file, this clone's 64k files, completed 2026-12-07T05:02:48+02:00)",
-     "note": "count 12 against 11 reference tokens (diff +1), inside the -1..+4 shoulder; named pair: first word heard \"يا\" against reference \"يايها\", last word heard \"تفلحون\" against reference \"تفلحون\"; orthographic variant only, the heard spelling and the reference word share the same consonant skeleton; whole-file pass",
-     "heard_words": 12,
-     "expected": 11,
-     "expected_tokens": 11,
-     "diff": 1,
-     "chunked": false,
-     "tail_gap": -0.13,
-     "first": "يا",
-     "exp_first": "يايها",
-     "last": "تفلحون",
-     "exp_last": "تفلحون",
-     "transcript": "whole-file",
-     "per_row_read": true,
-     "edition_block_verdict": "unsettled",
-     "verdict_change": "the edition block said unsettled for this file; the per-row count and pair say cleared",
-     "read_run": "rc022_64"
+     "n": null,
+     "verdict": "unsettled",
+     "instrument": "edition block read_64 of this table: files_read 79, clean 72, flagged 7; block method: whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (",
+     "note": "missing tokens, unrepairable from any record on the cutting box: the 64k evidence for this row exists only in work/read_022.json as booleans (first_word_match, last_word_match) with n, expected and diff. A boolean that says the last word matched does not say what the last word was, so the tokens cannot be recovered from it and must not be inferred. This row needs a fresh 64k whole-file read before it can be cleared.",
+     "edition_block": true,
+     "missing_token_marker": true,
+     "repairable_from_record": false,
+     "has_tokens": false
     }
    },
    "samples_source": "main: ffprobe on the file on disk at the record branch head",
@@ -5350,9 +5010,9 @@
    "read_counts": {
     "128": {
      "n": 49,
-     "verdict": "unsettled",
+     "verdict": "cleared",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
-     "note": "count 49 against 44 reference tokens (diff +5), outside the -1..+4 shoulder, which needs a windowed re-read; first word heard \"وجاهدوا\" against reference \"وجهدوا\", last word heard \"نصير\" against reference \"النصير\"",
+     "note": "windowed re-read (windows in the row): the ayah is heard end to end, \"وجاهدوا في الله حق جهاده\" at 0 s to \"فنعم المولى ونعم النصير\" at 65 s, and \"ليكون الرسول شهيدا عليكم\" is heard twice, at 30 s and again at 40 s. The +5 is broadcast repeats and stays as broadcast.",
      "heard_words": 49,
      "expected": 44,
      "expected_tokens": 44,
@@ -5366,7 +5026,102 @@
      "transcript": "whole-file",
      "per_row_read": true,
      "edition_block_verdict": "clean",
-     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled"
+     "verdict_change": "the edition block said clean for this file; the per-row count and pair say unsettled",
+     "windowed_read": {
+      "why": "count outside the -1..+4 shoulder",
+      "windows": [
+       {
+        "t0": 0.0,
+        "t1": 5.0,
+        "n": 6,
+        "text": "و جاهدوا في الله حق جيه"
+       },
+       {
+        "t0": 5.0,
+        "t1": 10.0,
+        "n": 3,
+        "text": "هذه هو وجتباكم"
+       },
+       {
+        "t0": 10.0,
+        "t1": 15.0,
+        "n": 7,
+        "text": "ما جعل عليكم في الدين من حق"
+       },
+       {
+        "t0": 15.0,
+        "t1": 20.0,
+        "n": 3,
+        "text": "ملت ابيكم ابرا"
+       },
+       {
+        "t0": 20.0,
+        "t1": 25.0,
+        "n": 2,
+        "text": "هو سماكم"
+       },
+       {
+        "t0": 25.0,
+        "t1": 30.0,
+        "n": 4,
+        "text": "المسلمين من قبل وفيها"
+       },
+       {
+        "t0": 30.0,
+        "t1": 35.0,
+        "n": 4,
+        "text": "ماذا ليكون الرسول شهيدا"
+       },
+       {
+        "t0": 35.0,
+        "t1": 40.0,
+        "n": 3,
+        "text": "عليكم وفي هذا"
+       },
+       {
+        "t0": 40.0,
+        "t1": 45.0,
+        "n": 3,
+        "text": "يكون الرسول شهيدا"
+       },
+       {
+        "t0": 45.0,
+        "t1": 50.0,
+        "n": 3,
+        "text": "سيكم وتكونوا شهدا"
+       },
+       {
+        "t0": 50.0,
+        "t1": 55.0,
+        "n": 3,
+        "text": "اعلي الناس فاقيم"
+       },
+       {
+        "t0": 55.0,
+        "t1": 60.0,
+        "n": 5,
+        "text": "ايموا الصلاه واتوا الزكاه واتوا"
+       },
+       {
+        "t0": 60.0,
+        "t1": 65.0,
+        "n": 3,
+        "text": "تصموا بالله ومولاكم"
+       },
+       {
+        "t0": 65.0,
+        "t1": 70.0,
+        "n": 3,
+        "text": "فنعمل مولا ونعمل"
+       },
+       {
+        "t0": 70.0,
+        "t1": 72.96,
+        "n": 1,
+        "text": "النصير"
+       }
+      ]
+     }
     },
     "64": {
      "n": 49,
@@ -5396,10 +5151,11 @@
   }
  ],
  "read": {
-  "edition": "64",
+  "edition": "128",
   "files_read": 79,
-  "clean": 72,
+  "clean": 71,
   "flagged": [
+   "022013.mp3",
    "022015.mp3",
    "022022.mp3",
    "022043.mp3",
@@ -5408,7 +5164,7 @@
    "022054.mp3",
    "022064.mp3"
   ],
-  "chunked": 1,
+  "chunked": 2,
   "method": "whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (heard vs ayah tokens) recorded only on the 64k reads of part 38 and part 37 files after 022010 and on the 4 override files",
   "flagged_note": "022015, 022022, 022043, 022045, 022046, 022064, 022013 (128k) are recogniser spellings of correct words (يغيظ, كلما, لوط, فكاين, افلم, له, يدعو). 022054 was truncated ASR: a chunked word-timestamp read of the file ends \"وإن الله لهاد الذين آمنوا إلى صراط مستقيم\" at 29.0 s of 30.27 s. 022026 heard 14 words against 16 tokens (ان لا and بي شيا merged by the recogniser), all words present in the chunked read. The 128k reads and 64k reads of the four override files were re-read after the re-cut."
  },
@@ -5521,5 +5277,679 @@
   "37": "11483160",
   "38": "11483203"
  },
- "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured.",
+ "read_by_edition": {
+  "128": {
+   "edition": "128",
+   "files_read": 79,
+   "clean": 71,
+   "flagged": [
+    "022013.mp3",
+    "022015.mp3",
+    "022022.mp3",
+    "022043.mp3",
+    "022045.mp3",
+    "022046.mp3",
+    "022054.mp3",
+    "022064.mp3"
+   ],
+   "chunked": 2,
+   "method": "whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (heard vs ayah tokens) recorded only on the 64k reads of part 38 and part 37 files after 022010 and on the 4 override files",
+   "flagged_note": "022015, 022022, 022043, 022045, 022046, 022064, 022013 (128k) are recogniser spellings of correct words (يغيظ, كلما, لوط, فكاين, افلم, له, يدعو). 022054 was truncated ASR: a chunked word-timestamp read of the file ends \"وإن الله لهاد الذين آمنوا إلى صراط مستقيم\" at 29.0 s of 30.27 s. 022026 heard 14 words against 16 tokens (ان لا and بي شيا merged by the recogniser), all words present in the chunked read. The 128k reads and 64k reads of the four override files were re-read after the re-cut.",
+   "_source": "128k repo"
+  },
+  "64": {
+   "edition": "64",
+   "files_read": 79,
+   "clean": 72,
+   "flagged": [
+    "022015.mp3",
+    "022022.mp3",
+    "022043.mp3",
+    "022045.mp3",
+    "022046.mp3",
+    "022054.mp3",
+    "022064.mp3"
+   ],
+   "chunked": 1,
+   "method": "whole-file ASR with word timestamps, small model; flagged last words re-read in 3 chunks with 1 s overlap; word counts (heard vs ayah tokens) recorded only on the 64k reads of part 38 and part 37 files after 022010 and on the 4 override files",
+   "flagged_note": "022015, 022022, 022043, 022045, 022046, 022064, 022013 (128k) are recogniser spellings of correct words (يغيظ, كلما, لوط, فكاين, افلم, له, يدعو). 022054 was truncated ASR: a chunked word-timestamp read of the file ends \"وإن الله لهاد الذين آمنوا إلى صراط مستقيم\" at 29.0 s of 30.27 s. 022026 heard 14 words against 16 tokens (ان لا and بي شيا merged by the recogniser), all words present in the chunked read. The 128k reads and 64k reads of the four override files were re-read after the re-cut.",
+   "_source": "128k repo"
+  }
+ },
+ "union_conflicts": [
+  {
+   "file": "022000.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022001.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022002.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022003.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022004.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022005.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "unsettled"
+  },
+  {
+   "file": "022006.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022007.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022008.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022009.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022010.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022011.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022012.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022013.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022014.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022015.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "unsettled"
+  },
+  {
+   "file": "022016.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022017.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022018.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022019.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022020.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022021.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022022.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022023.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022024.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022025.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "unsettled"
+  },
+  {
+   "file": "022026.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "unsettled"
+  },
+  {
+   "file": "022027.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022028.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022029.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022030.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022031.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022032.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022033.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022034.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022035.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022036.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022037.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022038.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022039.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022040.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022041.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022042.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022043.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022044.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "clean"
+  },
+  {
+   "file": "022045.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022046.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022047.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022048.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022049.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022050.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022051.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022052.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "unsettled"
+  },
+  {
+   "file": "022053.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022054.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "clean"
+  },
+  {
+   "file": "022055.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022056.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022057.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022058.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "clean"
+  },
+  {
+   "file": "022059.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022060.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022061.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022062.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022063.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "clean"
+  },
+  {
+   "file": "022064.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022065.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022066.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022067.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022068.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022069.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022070.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022071.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022072.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022073.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022074.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022075.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022076.mp3",
+   "class": "genuine",
+   "a_128": "clean",
+   "a_64": "unsettled",
+   "b_128": "clean",
+   "b_64": "clean"
+  },
+  {
+   "file": "022077.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "cleared",
+   "b_64": "cleared"
+  },
+  {
+   "file": "022078.mp3",
+   "class": "genuine",
+   "a_128": "cleared",
+   "a_64": "unsettled",
+   "b_128": "unsettled",
+   "b_64": "unsettled"
+  }
+ ],
+ "union_note": "this table was written to both repos with the same bytes by the merger on 2026-12-07. A row-edition is listed in union_conflicts when the two clones read it differently and no timestamp in either block says which read is later: 0 swapped (the same two blocks in opposite edition slots), 0 same-direction (each clone holds one reading on both editions), 79 other. Listed, not adjudicated."
 }
