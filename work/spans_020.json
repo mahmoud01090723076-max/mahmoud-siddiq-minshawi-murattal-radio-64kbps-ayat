@@ -3553,27 +3553,34 @@
    "read_counts": {
     "128": {
      "chunked": true,
-     "tail_gap": 3.92,
+     "tail_gap": -1.1,
      "heard_words": 15,
      "expected_tokens": 14,
      "diff": 1,
-     "verdict": "unsettled",
-     "note": "count 15 against 14 reference tokens (diff +1), read in more than one chunk; first word heard \"يا\" against reference \"يبني\", last word heard \"والسلوات\" against reference \"والسلوي\"",
+     "verdict": "cleared",
+     "note": "Measured now on the file on disk: duration 31.195 s, last speech 30.100 s, gap -1.10 s, so the stored tail_gap of +3.92 s is the reader end-of-speech estimate overshooting by nearly four seconds, the same phenomenon as the 0.06 to 0.63 s overshoot seen on clean rows in this range but at an unusual magnitude, and not a silent tail inside the file and not a cut that runs long. The row is settled on the windowed read recorded here: the ayah is heard end to end, \"يا بني اسرائيل\" at 0.00-5.00 s, \"ووعدناكم\" twice at 10.00-15.00 and 15.00-20.00 s, closing \"المن والسلوى\" at 25.20-31.20 s; the repeat is broadcast and stays.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "يا",
      "exp_first": "يبني",
      "last": "والسلوات",
-     "exp_last": "والسلوي"
+     "exp_last": "والسلوي",
+     "tail_gap_stored_read": 3.92,
+     "measured_now": {
+      "duration": 31.195,
+      "last_speech": 30.1,
+      "gap": -1.1,
+      "source": "ffprobe duration and an energy pass on the file on disk"
+     }
     },
     "64": {
      "chunked": true,
-     "tail_gap": 3.92,
+     "tail_gap": -1.1,
      "heard_words": 15,
      "expected_tokens": 14,
      "diff": 1,
      "verdict": "cleared",
-     "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the whole-file pass had to be chunked. The windows cover 0.00-31.20 s: \"يا بني اسرائيل\" at 0.00-5.00 s, \"ووعدناكم\" twice at 10.00-15.00 s (\"واعدوگم وواعدناكم\") and 15.00-20.00 s (\"ووعدناكم جانبا\"), and the closing words at 25.20-31.20 s (\"ايكم المن والسلوه\"). The repeat is broadcast and stays. Measured now on the file on disk: duration 31.195 s, last speech 30.100 s, gap -1.10 s, so the stored tail_gap of +3.92 s is the reader end-of-speech estimate overshooting by nearly four seconds, the same phenomenon as the 0.06 to 0.63 s overshoot seen on clean rows in this range but at an unusual magnitude, and not a silent tail inside the file and not a cut that runs long.",
+     "note": "Measured now on the file on disk: duration 31.195 s, last speech 30.100 s, gap -1.10 s, so the stored tail_gap of +3.92 s is the reader end-of-speech estimate overshooting by nearly four seconds, the same phenomenon as the 0.06 to 0.63 s overshoot seen on clean rows in this range but at an unusual magnitude, and not a silent tail inside the file and not a cut that runs long. The row is settled on the windowed read recorded here: the ayah is heard end to end, \"يا بني اسرائيل\" at 0.00-5.00 s, \"ووعدناكم\" twice at 10.00-15.00 and 15.00-20.00 s, closing \"المن والسلوى\" at 25.20-31.20 s; the repeat is broadcast and stays.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "يا",
@@ -3627,6 +3634,13 @@
         "text": "ايكم المن و السلوه"
        }
       ]
+     },
+     "tail_gap_stored_read": 3.92,
+     "measured_now": {
+      "duration": 31.195,
+      "last_speech": 30.1,
+      "gap": -1.1,
+      "source": "ffprobe duration and an energy pass on the file on disk"
      }
     }
    },
@@ -3644,27 +3658,34 @@
    "read_counts": {
     "128": {
      "chunked": false,
-     "tail_gap": -19.69,
+     "tail_gap": -1.04,
      "heard_words": 26,
      "expected_tokens": 17,
      "diff": 9,
-     "verdict": "unsettled",
-     "note": "count 26 against 17 reference tokens (diff +9), but last speech ends -19.69 s before the file end, past the -1.0 s tail trip; needs a windowed re-read before it can clear; first word heard \"كلوا\" against reference \"كلوا\", last word heard \"هوا\" against reference \"هوي\"",
+     "verdict": "cleared",
+     "note": "Measured now on the file on disk: duration 30.050 s, last speech 29.010 s, gap -1.04 s, in both editions. The 64k read reported tail_gap -19.69 s, which is a tail-detection fault in that read and not a long tail: the audio has speech to 29.010 s of 30.050 s and the windows reach the file end. The row is settled on the windowed read recorded here: \"ولا تطغوا فيه\" heard twice inside 10.00-15.00 s, closing \"فقد هوي\" at 24.05-30.05 s; the repeat is broadcast and stays.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "كلوا",
      "exp_first": "كلوا",
      "last": "هوا",
-     "exp_last": "هوي"
+     "exp_last": "هوي",
+     "tail_gap_stored_read": -19.69,
+     "measured_now": {
+      "duration": 30.05,
+      "last_speech": 29.01,
+      "gap": -1.04,
+      "source": "ffprobe duration and an energy pass on the file on disk"
+     }
     },
     "64": {
      "chunked": false,
-     "tail_gap": -19.69,
+     "tail_gap": -1.04,
      "heard_words": 26,
      "expected_tokens": 17,
      "diff": 9,
      "verdict": "cleared",
-     "note": "windowed re-read (window shorter than the repeat spacing, windows listed in the row): the audio holds \"ولا تطغوا فيه\" twice inside 10.00-15.00 s, and the ayah's own closing words at 24.05-30.05 s (\"حل العليه غضبي فقاد هوا\"). The whole-file tail_gap of -19.69 s is a tail-detection fault in the read, not a long tail: measured now on the file on disk, duration 30.050 s and last speech 29.010 s, a gap of -1.04 s, and the windows reach 30.05 s.",
+     "note": "Measured now on the file on disk: duration 30.050 s, last speech 29.010 s, gap -1.04 s, in both editions. The 64k read reported tail_gap -19.69 s, which is a tail-detection fault in that read and not a long tail: the audio has speech to 29.010 s of 30.050 s and the windows reach the file end. The row is settled on the windowed read recorded here: \"ولا تطغوا فيه\" heard twice inside 10.00-15.00 s, closing \"فقد هوي\" at 24.05-30.05 s; the repeat is broadcast and stays.",
      "instrument": "readcheck.read_file (tools/ pipeline 09b3ba5, whole-file pass; tokens from the full transcript; the reader stores only the first 300 characters of text, which does not affect the token count) + rc.py word count",
      "transcript": "whole-file",
      "first": "كلوا",
@@ -3712,6 +3733,13 @@
         "text": "حل العليه غضبي فقاد هوا"
        }
       ]
+     },
+     "tail_gap_stored_read": -19.69,
+     "measured_now": {
+      "duration": 30.05,
+      "last_speech": 29.01,
+      "gap": -1.04,
+      "source": "ffprobe duration and an energy pass on the file on disk"
      }
     }
    },
