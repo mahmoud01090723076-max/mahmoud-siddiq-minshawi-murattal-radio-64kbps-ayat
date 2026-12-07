@@ -940,3 +940,34 @@ Read this before writing a table.
     envelope, not by a transcript. These tables are the record of how the audio reads - which rows were
     checked and what the check found - not a repair list.
 
+129. OWNER'S ADJUDICATION RULE, and it settles every edge finding by test instead of by judgement. A REAL DEFECT
+    is a word missing from a file that turns up at the start of the NEXT file: the audio itself lost the word
+    and the neighbour proves it. That is the one case anyone fixes, and it comes to the owner with the two
+    files, the word and both timestamps. NOT A DEFECT: a wrong word heard, or a word not heard, where the next
+    file still opens on its own correct first word - then nothing is missing, the word is there and the reader
+    failed it; record the class and move on. So the test is the seam, not the transcript, and it is cheaper than
+    the envelope test because the neighbour's read already exists in the tree. Stricter than 128 and it is now
+    the only grounds on which a file in this tree is touched. The mechanical form, so the gate can apply it: a
+    short row is a defect candidate only when the row that follows it in the same part carries a count at or
+    above its own ayah count, which is the shape of a word sitting at the neighbour's head; a short row whose
+    neighbour is itself short or on-count, and opens on its own reference first word, has nothing missing and is
+    a reader finding. A pair that crosses a part boundary, or whose neighbour is not readable, is
+    could-not-check, never a fault.
+
+130. GRADING BUG, and it invalidates any rate computed without the fix: the Uthmani reference writes ٱلْعَٰلَمِينَ and
+    ٱلرَّٰكِعينَ with a superscript (dagger) alef, U+0670. A normaliser that treats it as a diacritic DELETES a letter
+    the reference treats as a letter, and then every word carrying it is compared against a word the reference
+    does not spell. In data/quran-uthmani.json 9,418 of 83,161 words carry U+0670 - 11.3 percent of the text, which
+    is the size of the false-mismatch pool. The 001-002 worker measured it directly: 12.8 percent failing before
+    the fix, 4 to 5 percent after, so two thirds of its failures were its own normaliser. The fix is to map
+    U+0670 to ا BEFORE the marks are stripped, which is what mktext.py --dagger-alif does. mktext.py and
+    cut_surah.py carry it (cut_surah names the worked case: فاصحاب heard, فاصحب in the reference); asrblock.norm,
+    nonword.py, paircount.py, spangate.py, edge_effect.py, lastword.py and legal_effect.py still list U+0670 in
+    their strip set. Those are not automatically wrong: the bug only bites when the side being compared is RAW
+    Uthmani text. tools/text_tokens.json is the converted output and holds ZERO words with U+0670, so a reader
+    grading against it cannot lose a letter this way. The gate's numbers are count comparisons and its one
+    text-touching line (the repeated-ayah census) reads the converted file: recomputed both ways it prints
+    98 texts / 280 ayahs / largest 31 either way, so nothing in the gate moved. The rule for the next report: a
+    rate is only a measurement of the audio if it says which side was normalised, and a rate computed without
+    the fix is not one. Any character your normaliser drops that the reference treats as a letter is the same
+    bug waiting to be counted.
