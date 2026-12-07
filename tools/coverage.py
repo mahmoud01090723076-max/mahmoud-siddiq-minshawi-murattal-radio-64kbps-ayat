@@ -1634,10 +1634,33 @@ def gate(repo):
                             noted.append((name, f, ed, cnt, ref_n, note.strip()[:150]))
                         else:
                             over.append((name, f, ed, cnt, ref_n))
+        try:
+            _rows = sorted(({'table': a, 'file': b, 'edition': c, 'count': d, 'ayah_tokens': e,
+                             'deficit': e - d} for a, b, c, d, e in short),
+                           key=lambda r: (r['deficit'], r['table'], r['file'], r['edition']))
+            _hist = collections.Counter(r['deficit'] for r in _rows)
+            # one row per line so the file can be diffed with sort and comm, not only with a tool, and the
+            # histogram in the header so a disagreement can be located by group before any row is read
+            _out = ['{',
+                    ' "predicate": "positive verdict in clean/cleared/stands, count (n, else heard_words) at least '
+                    '3 under the ayah token count from tools/text_tokens.json, both editions, tables with '
+                    'retired:true skipped",',
+                    ' "total": %d,' % len(_rows),
+                    ' "histogram": {%s},' % ', '.join('"%d": %d' % (k, _hist[k])
+                                                      for k in sorted(_hist, reverse=True)),
+                    ' "rows": [']
+            for _i, _r in enumerate(_rows):
+                _out.append('  ' + json.dumps(_r, ensure_ascii=False) + (',' if _i < len(_rows) - 1 else ''))
+            _out += [' ]', '}']
+            open(os.path.join(repo, 'work', 'exit20_population.json'), 'w').write('\n'.join(_out) + '\n')
+            print('GATE exit 20 population written: work/exit20_population.json (%d row(s), diffable row by row)'
+                  % len(short))
+        except Exception as _e:
+            print('GATE exit 20 population NOT written: %s' % _e)
         print('GATE FAIL exit 20: %d row-edition(s) with a positive verdict and a count at least 3 below '
               'the ayah token count (the excerpt-count shape wD found - the excerpt field is not in the '
               'tree, so this is the shape, not the field)' % len(short))
-        for x in short[:12]:
+        for x in short:
             print('   %-24s %s [%s] counts %d, the ayah has %d' % x)
         if noted:
             print('GATE noted, not counted, exit 20: %d over-count(s) sit on a row a table master_repeat_note '
