@@ -2467,5 +2467,12 @@
   "clean": 96,
   "cleared": 35,
   "unsettled": 5
+ },
+ "match_classes": {
+  "muqatta letter names": 1,
+  "named pair, same spelling": 64,
+  "orthographic variant": 53,
+  "phrase test, exact on the skeleton": 9,
+  "phrase test, one letter of slack": 4
  }
 }

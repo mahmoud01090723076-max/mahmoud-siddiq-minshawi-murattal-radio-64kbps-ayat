@@ -1801,5 +1801,12 @@
   "clean": 72,
   "cleared": 22,
   "unsettled": 5
+ },
+ "match_classes": {
+  "muqatta letter names": 1,
+  "named pair, same spelling": 21,
+  "orthographic variant": 59,
+  "phrase test, exact on the skeleton": 12,
+  "phrase test, one letter of slack": 1
  }
 }
