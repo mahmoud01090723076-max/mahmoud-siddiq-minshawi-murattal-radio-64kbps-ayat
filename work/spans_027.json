@@ -6906,6 +6906,6 @@
  "reference_file": "tools/text_tokens.json",
  "reference_sha256": "8a864b98d0aee618f1623e8bd95998b242183b793b87314c6eb7e353e002fb4c",
  "open_items": [
-  "normalised the header: the top-level `read_counts` was a list of edition blocks while every row records its read under a dict keyed by edition; it is now a dict keyed by edition too, keys and values unchanged. The list form is in git history at the commit before this one."
+  "normalised the header: the top-level `read_counts` was a list of edition blocks while every row records its read under a dict keyed by edition. It is now a dict keyed by edition too, so the header and the rows speak one convention; the list form is in git history at the commit before this one. The keys and values are unchanged, only the container."
  ]
 }
