@@ -3180,9 +3180,9 @@
      "diff": 5,
      "chunked": false,
      "tail_gap": 0.2,
-     "verdict": "cleared",
+     "verdict": "open",
      "class": "recogniser",
-     "note": "count -3 against the ayah (20 heard, 23 expected) with both edges landing on the ayah's own words; head \"يا ايها الذين\" vs \"يايها الذين امنوا\", tail \"والكفار اوليا مؤمنين\" vs \"ان كنتم مؤمنين\" - a reader difference, not a cut superseded by the 22-row exit-20 re-read (tools/readcheck.py, whole-file pass): heard_words and diff above are that read and the heard token list is stored beside them; any count in this note predates it. interior coverage: reread_gaps.segments (1 ms RMS frames at 16 kHz, speech between silence runs at 0.003 RMS lasting 0.30 s or more) gave 3 segments, 2 of them 2 s or more, longest 21.55 s; find_holes found 25.020-30.000 uncovered (4.98 s) at peak rms 0.2900, which is why the windowed count is recorded. The 28 heard against 23 expected is not a repetition: tools/fusioncheck.py alignment finds no fused pair and reports five reference words omitted (ياايها, تتخذوا, اتخذوا, هزوا, كنتم), and each of those is heard split or as a recogniser variant across two tokens (يا + ايها, تتخذ + تخذوا, تخذوا, هزوي, كن + انتم), so the surplus is window-edge fragmentation, not repeated audio.",
+     "note": "count -3 against the ayah (20 heard, 23 expected) with both edges landing on the ayah's own words; head \"يا ايها الذين\" vs \"يايها الذين امنوا\", tail \"والكفار اوليا مؤمنين\" vs \"ان كنتم مؤمنين\" - a reader difference, not a cut superseded by the 22-row exit-20 re-read (tools/readcheck.py, whole-file pass): heard_words and diff above are that read and the heard token list is stored beside them; any count in this note predates it. interior coverage: reread_gaps.segments (1 ms RMS frames at 16 kHz, speech between silence runs at 0.003 RMS lasting 0.30 s or more) gave 3 segments, 2 of them 2 s or more, longest 21.55 s; find_holes found 25.020-30.000 uncovered (4.98 s) at peak rms 0.2900, which is why the windowed count is recorded. The 28 heard against 23 expected is not a repetition: tools/fusioncheck.py alignment finds no fused pair and reports five reference words omitted (ياايها, تتخذوا, اتخذوا, هزوا, كنتم), and each of those is heard split or as a recogniser variant across two tokens (يا + ايها, تتخذ + تخذوا, تخذوا, هزوي, كن + انتم), so the surplus is window-edge fragmentation, not repeated audio. OPEN: the 4.98 s at 25.020-30.000 that no heard word covers is not a madd tail. Framed at 20 ms, the level rises 6 dB or more within 30 ms 23 times inside that window (4.6/s), against 36 (7.2/s) and 26 (5.2/s) in two speech control windows of the same file and 6 (1.2/s) in a quiet one, at a mean level of -30.6 dB against -29.3 and -30.6 dB in the speech controls. Onsets mean speech the read missed, so the row stays open on that number and the windowed count is not a clearance.",
      "first_heard": "يا ايها الذين",
      "first_expected": "يايها الذين امنوا",
      "last_heard": "والكفار اوليا مؤمنين",
@@ -3224,7 +3224,13 @@
      ],
      "tokens_dropped": 0,
      "counted": "windowed",
-     "instrument_previous": "tools/readcheck.py read_file (repo reader; faster-whisper 1.2.1, ctranslate2 4.9.2, model Systran/faster-whisper-small int8 cpu, weights sha256 3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671, language ar); whole-file pass"
+     "instrument_previous": "tools/readcheck.py read_file (repo reader; faster-whisper 1.2.1, ctranslate2 4.9.2, model Systran/faster-whisper-small int8 cpu, weights sha256 3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671, language ar); whole-file pass",
+     "disposition": "OPEN",
+     "disposition_evidence": "OPEN: the 4.98 s at 25.020-30.000 that no heard word covers is not a madd tail. Framed at 20 ms, the level rises 6 dB or more within 30 ms 23 times inside that window (4.6/s), against 36 (7.2/s) and 26 (5.2/s) in two speech control windows of the same file and 6 (1.2/s) in a quiet one, at a mean level of -30.6 dB against -29.3 and -30.6 dB in the speech controls. Onsets mean speech the read missed, so the row stays open on that number and the windowed count is not a clearance.",
+     "read_branch": {
+      "branch": "wB-reads-spans_005",
+      "cut_from_main": "fc02c134"
+     }
     }
    }
   },
