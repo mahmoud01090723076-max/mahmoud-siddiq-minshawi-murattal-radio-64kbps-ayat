@@ -311,7 +311,18 @@
      "verdict": "clean",
      "note": "clean: count 10 against 10 reference tokens (diff +0); first heard 'ليجزي' against 'ليجزي' (rung exact), last heard 'كريم' against 'كريم' (rung exact); pass: whole; count matches the reference exactly, so nothing is missing by count.",
      "counted": "whole",
-     "tokens": ["ليجزي", "الذين", "امنوا", "وعملوا", "الصالحات", "اولئك", "لهم", "مغفره", "ورزق", "كريم"],
+     "tokens": [
+      "ليجزي",
+      "الذين",
+      "امنوا",
+      "وعملوا",
+      "الصالحات",
+      "اولئك",
+      "لهم",
+      "مغفره",
+      "ورزق",
+      "كريم"
+     ],
      "dropped_tokens": 0,
      "instrument": "tools/readcheck.py (chunked reader with the coverage guard) via write_exit20.py: faster-whisper small int8, whole-file pass first, then 30 s windows with 5 s overlap when the transcript stops more than 1.5 s before the end; tokens are coverage.py letter-filtered (two or more Arabic letters); expected count from tools/text_tokens.json[surah][ayah-1]"
     },
@@ -330,7 +341,18 @@
      "verdict": "clean",
      "note": "clean: count 10 against 10 reference tokens (diff +0); first heard 'ليجزي' against 'ليجزي' (rung exact), last heard 'كريم' against 'كريم' (rung exact); pass: whole; count matches the reference exactly, so nothing is missing by count.",
      "counted": "whole",
-     "tokens": ["ليجزي", "الذين", "امنوا", "وعملوا", "الصالحات", "اولئك", "لهم", "مغفره", "ورزق", "كريم"],
+     "tokens": [
+      "ليجزي",
+      "الذين",
+      "امنوا",
+      "وعملوا",
+      "الصالحات",
+      "اولئك",
+      "لهم",
+      "مغفره",
+      "ورزق",
+      "كريم"
+     ],
      "dropped_tokens": 0,
      "instrument": "tools/readcheck.py (chunked reader with the coverage guard) via write_exit20.py: faster-whisper small int8, whole-file pass first, then 30 s windows with 5 s overlap when the transcript stops more than 1.5 s before the end; tokens are coverage.py letter-filtered (two or more Arabic letters); expected count from tools/text_tokens.json[surah][ayah-1]"
     }
@@ -1101,7 +1123,24 @@
      "verdict": "clean",
      "note": "clean: count 16 against 16 reference tokens (diff +0); first heard 'فاعرضوا' against 'فاعرضوا' (rung exact), last heard 'قليل' against 'قليل' (rung exact); pass: whole; count matches the reference exactly, so nothing is missing by count.",
      "counted": "whole",
-     "tokens": ["فاعرضوا", "فارسلنا", "عليهم", "سيل", "العرم", "وبدلناهم", "بجنتهم", "جنتين", "ذواتي", "اكل", "خمط", "واثل", "وشي", "من", "صدر", "قليل"],
+     "tokens": [
+      "فاعرضوا",
+      "فارسلنا",
+      "عليهم",
+      "سيل",
+      "العرم",
+      "وبدلناهم",
+      "بجنتهم",
+      "جنتين",
+      "ذواتي",
+      "اكل",
+      "خمط",
+      "واثل",
+      "وشي",
+      "من",
+      "صدر",
+      "قليل"
+     ],
      "dropped_tokens": 0,
      "instrument": "tools/readcheck.py (chunked reader with the coverage guard) via write_exit20.py: faster-whisper small int8, whole-file pass first, then 30 s windows with 5 s overlap when the transcript stops more than 1.5 s before the end; tokens are coverage.py letter-filtered (two or more Arabic letters); expected count from tools/text_tokens.json[surah][ayah-1]"
     },
@@ -1120,7 +1159,23 @@
      "verdict": "cleared",
      "note": "cleared: count 15 against 16 reference tokens (diff -1); first heard 'فاعرضوا' against 'فاعرضوا' (rung exact), last heard 'قليل' against 'قليل' (rung exact); pass: whole; candidate omitted word(s), spelling-normalised alignment, to be confirmed by tools/fusioncheck.py: بجنتيهم.",
      "counted": "whole",
-     "tokens": ["فاعرضوا", "فارسلنا", "عليهم", "سيل", "العرم", "وبدلناهم", "بجنتين", "ذواتي", "اكل", "خمط", "واثل", "وشي", "من", "سدر", "قليل"],
+     "tokens": [
+      "فاعرضوا",
+      "فارسلنا",
+      "عليهم",
+      "سيل",
+      "العرم",
+      "وبدلناهم",
+      "بجنتين",
+      "ذواتي",
+      "اكل",
+      "خمط",
+      "واثل",
+      "وشي",
+      "من",
+      "سدر",
+      "قليل"
+     ],
      "dropped_tokens": 0,
      "instrument": "tools/readcheck.py (chunked reader with the coverage guard) via write_exit20.py: faster-whisper small int8, whole-file pass first, then 30 s windows with 5 s overlap when the transcript stops more than 1.5 s before the end; tokens are coverage.py letter-filtered (two or more Arabic letters); expected count from tools/text_tokens.json[surah][ayah-1]"
     }
@@ -3569,5 +3624,16 @@
   "48": "11483206",
   "49": "11483200"
  },
- "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured.",
+ "boundary_repeat_check": {
+  "what": "boundaries in this surah where a repeat left in the previous file could hide: every row-edition whose count is 2 or more above the ayah token count",
+  "measured": "the last 11 s of each candidate file transcribed with word timestamps, then searched for a run of 2 to 6 tokens repeated at the end of the same file",
+  "result": {
+   "candidates": 1,
+   "checked": 1,
+   "repeats_found": 0
+  },
+  "note": "a repeat left in the file adds words, so it must show as a surplus; none was found, so no boundary in this table has its cut on the wrong side of a repeat. The one repeat boundary in the range is 037152, where the cut sits BEFORE the repeat, which the owner cleared by ear on 7 December.",
+  "recorded": "7 December 2026"
+ }
 }
