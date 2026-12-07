@@ -269,7 +269,11 @@
    },
    "read_counts": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 7},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 7
+     },
      "heard_words": 1,
      "expected_tokens": 1,
      "diff": 0,
@@ -281,7 +285,11 @@
      "note": ""
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 7},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 7
+     },
      "heard_words": 1,
      "expected_tokens": 1,
      "diff": 0,
@@ -1416,7 +1424,11 @@
    },
    "read_counts": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,
@@ -1428,7 +1440,11 @@
      "note": ""
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "heard_words": 6,
      "expected_tokens": 6,
      "diff": 0,

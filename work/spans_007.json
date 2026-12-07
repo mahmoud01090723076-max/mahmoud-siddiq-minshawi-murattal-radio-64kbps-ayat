@@ -5763,8 +5763,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 6,
      "expected": 6,
      "diff": 0,
@@ -5785,8 +5788,11 @@
      "note": ""
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 6,
      "expected": 6,
      "diff": 0,
@@ -6714,8 +6720,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 2, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 2, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 2,
+      "candidates": 2
+     },
      "n": 6,
      "expected": 6,
      "diff": 0,
@@ -6736,8 +6745,11 @@
      "note": ""
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 2, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 2, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 2,
+      "candidates": 2
+     },
      "n": 6,
      "expected": 6,
      "diff": 0,
@@ -7900,8 +7912,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 4,
      "expected": 6,
      "diff": -2,
@@ -7926,8 +7941,11 @@
      "counted_from": "whole-file token list joined from the model's own segments"
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 5,
      "expected": 6,
      "diff": -1,
@@ -7983,8 +8001,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 6,
      "expected": 6,
      "diff": 0,
@@ -8005,8 +8026,11 @@
      "note": ""
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 6,
      "expected": 6,
      "diff": 0,
@@ -8910,8 +8934,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 4,
      "expected": 4,
      "diff": 0,
@@ -8932,8 +8959,11 @@
      "note": ""
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 4,
      "expected": 4,
      "diff": 0,
@@ -8985,8 +9015,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 3,
      "expected": 3,
      "diff": 0,
@@ -9007,8 +9040,11 @@
      "note": ""
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 3,
      "expected": 3,
      "diff": 0,
@@ -13431,8 +13467,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 4,
      "expected": 5,
      "diff": -1,
@@ -13455,8 +13494,11 @@
      "note": "cleared: heard 4 against 5 (-1), inside the tolerance. The first word is heard وامل against the reference واملي and the last is كيديمتين, which is كيدي متين heard as one word - the merge accounts for the -1. Ratio 0.971, 1 reference character unmatched."
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 4,
      "expected": 5,
      "diff": -1,

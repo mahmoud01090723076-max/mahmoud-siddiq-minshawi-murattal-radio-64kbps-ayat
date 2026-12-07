@@ -2354,7 +2354,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 14,
      "expected": 14,
      "diff": 0,
@@ -2376,7 +2380,11 @@
      "last_word_end": 16.0
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 14,
      "expected": 14,
      "diff": 0,
@@ -5238,7 +5246,11 @@
    },
    "read": {
     "128": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 12,
      "expected": 11,
      "diff": 1,
@@ -5260,7 +5272,11 @@
      "last_word_end": 19.0
     },
     "64": {
-     "placement": {"decided_by": "order", "occurrence": 1, "candidates": 2},
+     "placement": {
+      "decided_by": "order",
+      "occurrence": 1,
+      "candidates": 2
+     },
      "n": 12,
      "expected": 11,
      "diff": 1,
