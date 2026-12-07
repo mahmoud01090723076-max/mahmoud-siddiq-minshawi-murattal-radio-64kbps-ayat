@@ -126,7 +126,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057001.mp3",
@@ -185,7 +187,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057002.mp3",
@@ -244,7 +248,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057003.mp3",
@@ -303,7 +309,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057004.mp3",
@@ -362,7 +370,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057005.mp3",
@@ -421,7 +431,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057006.mp3",
@@ -480,7 +492,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057007.mp3",
@@ -539,7 +553,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057008.mp3",
@@ -598,7 +614,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057009.mp3",
@@ -657,7 +675,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057010.mp3",
@@ -716,7 +736,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057011.mp3",
@@ -775,7 +797,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057012.mp3",
@@ -834,7 +858,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057013.mp3",
@@ -893,7 +919,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057014.mp3",
@@ -952,7 +980,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057015.mp3",
@@ -1011,7 +1041,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057016.mp3",
@@ -1079,7 +1111,9 @@
       "transcript": "windowed-stitch"
      }
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057017.mp3",
@@ -1138,7 +1172,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057018.mp3",
@@ -1206,7 +1242,9 @@
       "transcript": "windowed-stitch"
      }
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057019.mp3",
@@ -1265,7 +1303,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057020.mp3",
@@ -1324,7 +1364,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057021.mp3",
@@ -1383,7 +1425,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057022.mp3",
@@ -1442,7 +1486,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057023.mp3",
@@ -1501,7 +1547,9 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   },
   {
    "file": "057024.mp3",
@@ -1560,7 +1608,13 @@
      "first_ok": true,
      "last_ok": true
     }
-   }
+   },
+   "part": 61,
+   "master": "12169441"
   }
- ]
+ ],
+ "master_refs": {
+  "61": "12169441"
+ },
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
 }

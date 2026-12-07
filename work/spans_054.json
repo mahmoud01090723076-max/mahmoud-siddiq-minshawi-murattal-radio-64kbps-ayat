@@ -95,7 +95,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054001.mp3",
@@ -151,7 +153,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054002.mp3",
@@ -207,7 +211,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054003.mp3",
@@ -263,7 +269,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054004.mp3",
@@ -319,7 +327,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054005.mp3",
@@ -375,7 +385,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054006.mp3",
@@ -431,7 +443,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054007.mp3",
@@ -487,7 +501,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054008.mp3",
@@ -543,7 +559,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054009.mp3",
@@ -599,7 +617,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054010.mp3",
@@ -655,7 +675,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054011.mp3",
@@ -711,7 +733,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054012.mp3",
@@ -767,7 +791,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054013.mp3",
@@ -823,7 +849,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054014.mp3",
@@ -879,7 +907,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054015.mp3",
@@ -935,7 +965,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054016.mp3",
@@ -991,7 +1023,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054017.mp3",
@@ -1047,7 +1081,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054018.mp3",
@@ -1103,7 +1139,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054019.mp3",
@@ -1159,7 +1197,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054020.mp3",
@@ -1215,7 +1255,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054021.mp3",
@@ -1271,7 +1313,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054022.mp3",
@@ -1327,7 +1371,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054023.mp3",
@@ -1383,7 +1429,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054024.mp3",
@@ -1439,7 +1487,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054025.mp3",
@@ -1495,7 +1545,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054026.mp3",
@@ -1551,7 +1603,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054027.mp3",
@@ -1607,7 +1661,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054028.mp3",
@@ -1663,7 +1719,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054029.mp3",
@@ -1719,7 +1777,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054030.mp3",
@@ -1775,7 +1835,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054031.mp3",
@@ -1831,7 +1893,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054032.mp3",
@@ -1887,7 +1951,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054033.mp3",
@@ -1943,7 +2009,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054034.mp3",
@@ -1999,7 +2067,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054035.mp3",
@@ -2055,7 +2125,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054036.mp3",
@@ -2111,7 +2183,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054037.mp3",
@@ -2167,7 +2241,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054038.mp3",
@@ -2223,7 +2299,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054039.mp3",
@@ -2279,7 +2357,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054040.mp3",
@@ -2335,7 +2415,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054041.mp3",
@@ -2391,7 +2473,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054042.mp3",
@@ -2447,7 +2531,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054043.mp3",
@@ -2503,7 +2589,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054044.mp3",
@@ -2559,7 +2647,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054045.mp3",
@@ -2615,7 +2705,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054046.mp3",
@@ -2671,7 +2763,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054047.mp3",
@@ -2727,7 +2821,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054048.mp3",
@@ -2783,7 +2879,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054049.mp3",
@@ -2839,7 +2937,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054050.mp3",
@@ -2895,7 +2995,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054051.mp3",
@@ -2951,7 +3053,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054052.mp3",
@@ -3007,7 +3111,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054053.mp3",
@@ -3063,7 +3169,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054054.mp3",
@@ -3119,7 +3227,9 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   },
   {
    "file": "054055.mp3",
@@ -3175,7 +3285,13 @@
      "instrument": "readcheck.py read_file (tools/, old reader: stored text capped at 300 chars, counted from the whole-file token list; no row in these tables reaches the cap - longest stored transcript is 283 chars) + whole-file pass only, no windowed read used for the count",
      "transcript": "whole-file"
     }
-   }
+   },
+   "part": 60,
+   "master": "11483192"
   }
- ]
+ ],
+ "master_refs": {
+  "60": "11483192"
+ },
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
 }

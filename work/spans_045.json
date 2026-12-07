@@ -77,7 +77,9 @@
      "last_word_end_s": 16.7,
      "tail_class": "ends before the file end, trailing silence 0.13 s"
     }
-   }
+   },
+   "part": 57,
+   "master": "11483224"
   },
   {
    "file": "045031.mp3",
@@ -171,7 +173,9 @@
      "last_word_end_s": 16.26,
      "tail_class": "ends before the file end, trailing silence 0.04 s"
     }
-   }
+   },
+   "part": 57,
+   "master": "11483224"
   },
   {
    "file": "045032.mp3",
@@ -285,7 +289,9 @@
      "last_word_end_s": 29.26,
      "tail_class": "ends before the file end, trailing silence 0.06 s"
     }
-   }
+   },
+   "part": 57,
+   "master": "11483224"
   },
   {
    "file": "045033.mp3",
@@ -389,7 +395,9 @@
      "last_word_end_s": 13.46,
      "tail_class": "ends before the file end, trailing silence 0.00 s"
     }
-   }
+   },
+   "part": 57,
+   "master": "11483224"
   },
   {
    "file": "045034.mp3",
@@ -453,7 +461,9 @@
      "last_word_end_s": 21.6,
      "tail_class": "ends before the file end, trailing silence 0.12 s"
     }
-   }
+   },
+   "part": 57,
+   "master": "11483224"
   },
   {
    "file": "045035.mp3",
@@ -517,7 +527,9 @@
      "last_word_end_s": 23.7,
      "tail_class": "ends before the file end, trailing silence 0.00 s"
     }
-   }
+   },
+   "part": 57,
+   "master": "11483224"
   },
   {
    "file": "045036.mp3",
@@ -581,7 +593,9 @@
      "last_word_end_s": 10.32,
      "tail_class": "ends before the file end, trailing silence 0.05 s"
     }
-   }
+   },
+   "part": 57,
+   "master": "11483224"
   },
   {
    "file": "045037.mp3",
@@ -645,7 +659,13 @@
      "last_word_end_s": 12.44,
      "tail_class": "ends before the file end, trailing silence 0.16 s"
     }
-   }
+   },
+   "part": 57,
+   "master": "11483224"
   }
- ]
+ ],
+ "master_refs": {
+  "57": "11483224"
+ },
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
 }

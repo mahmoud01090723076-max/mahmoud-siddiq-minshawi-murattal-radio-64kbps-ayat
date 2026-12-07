@@ -60,7 +60,8 @@
      "note": "stamped from the edition block, not a per-row read: this file is not among the block's 15 flagged files and the block closes (files_read 16 equals the 16 rows in this table, clean 1 equals 16 minus 15).",
      "edition_block": true
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091001.mp3",
@@ -108,7 +109,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091002.mp3",
@@ -156,7 +158,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091003.mp3",
@@ -204,7 +207,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091004.mp3",
@@ -252,7 +256,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091005.mp3",
@@ -300,7 +305,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091006.mp3",
@@ -348,7 +354,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091007.mp3",
@@ -396,7 +403,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091008.mp3",
@@ -444,7 +452,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091009.mp3",
@@ -492,7 +501,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091010.mp3",
@@ -540,7 +550,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091011.mp3",
@@ -588,7 +599,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091012.mp3",
@@ -636,7 +648,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091013.mp3",
@@ -684,7 +697,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091014.mp3",
@@ -732,7 +746,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   },
   {
    "file": "091015.mp3",
@@ -780,7 +795,8 @@
      "instrument": "unknown",
      "transcript": "unknown"
     }
-   }
+   },
+   "master": "11483208"
   }
  ],
  "read_64": {
@@ -813,5 +829,9 @@
  "read_editions": {
   "128": null,
   "64": 16
- }
+ },
+ "master_refs": {
+  "68": "11483208"
+ },
+ "master_ref_note": "master_refs maps each part this table touches to the master ref in tools/map.json field ref, the identifier the part was cut from. Stamped by join, not measured."
 }
